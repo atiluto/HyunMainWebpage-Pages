@@ -1,6 +1,69 @@
 {
   "records": [
     {
+      "title": "Watch: TXT Takes 3rd Win For “Angel Bite” On “Music Core”; Performances By ENHYPEN, TWICE’s Nayeon, And More",
+      "category": "idols",
+      "summary": "11월 29일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-11-29",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1891643wpp/watch-txt-takes-3rd-win-for-angel-bite-on-music-core-performances-by-enhypen-twices-nayeon-and-more"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-11-29T02:08:00Z",
+      "contentHash": "6203ddb3bc1388ec805480311fc78c4e6cf2562d38d612aa0f573a65974c55fc",
+      "changedAt": "2026-11-29T04:19:07Z"
+    },
+    {
+      "title": "[第177話]僕の武器は攻撃力１の針しかない",
+      "category": "comics",
+      "summary": "11월 29일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-11-29",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191257982515014"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-11-28T15:00:00Z",
+      "contentHash": "18863413d73d25a9ebe10979916934b40425b3918ff2de8576fe7f7e7a8e86f0",
+      "changedAt": "2026-11-29T04:19:07Z"
+    },
+    {
+      "title": "[第14話]ルノリータ",
+      "category": "comics",
+      "summary": "11월 29일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-11-29",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191257982515028"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-11-28T15:00:00Z",
+      "contentHash": "62b4425e36361af285af8489387b6ac6e3d395c104983cc64951bfe29acdc1ca",
+      "changedAt": "2026-11-29T04:19:07Z"
+    },
+    {
+      "title": "Boris Vujčić: Interview with Kurier",
+      "category": "stocks",
+      "summary": "11월 28일 유럽중앙은행에서 공개한 경제·금융 정책 소식입니다.",
+      "date": "2026-11-28",
+      "sources": [
+        {
+          "label": "유럽중앙은행",
+          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-11-28T08:00:00Z",
+      "changedAt": "2026-11-29T04:19:07Z"
+    },
+    {
       "title": "[第24歩目]あっ、悪魔ちゃん",
       "category": "comics",
       "summary": "11월 28일 소년 점프+에서 공개한 만화 연재 소식입니다.",
@@ -13,8 +76,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-11-27T15:00:00Z",
-      "contentHash": "d90909397c1025561ebe2cd84940fa8a4f040dd8ad95f0f58e309328d7c120bc",
-      "changedAt": "2026-11-28T05:18:02Z"
+      "changedAt": "2026-11-28T05:18:02Z",
+      "contentHash": "d90909397c1025561ebe2cd84940fa8a4f040dd8ad95f0f58e309328d7c120bc"
     },
     {
       "title": "[第5話]闇捨て穴",
@@ -29,8 +92,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-11-27T15:00:00Z",
-      "contentHash": "73c9a501d7e025b071188fd9711f525e57fe4b845186b8679df1a010fa149397",
-      "changedAt": "2026-11-28T05:18:02Z"
+      "changedAt": "2026-11-28T05:18:02Z",
+      "contentHash": "73c9a501d7e025b071188fd9711f525e57fe4b845186b8679df1a010fa149397"
     },
     {
       "title": "Forward look: 30 November - 13 December 2026",
@@ -308,11 +371,11 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-11-26T03:07:59Z",
+      "changedAt": "2026-11-26T05:44:53Z",
       "contentHash": "1cbf9fbeccc0cbec9c6213340738c03720077d9597c767c38bff0604ed0a4528",
       "titleKo": "PS플러스 12월 프리플레이 3タイトル 추가",
       "summaryKo": "PS플러스 12월 프리플레이에 『トニー・ホーク™ プロ・スケーター™ 3+4』『ドラゴンボール ゼノバース2』『BLEACH Rebirth of Souls』가 추가된다. 플레이스테이션 일본 블로그에 따르면, 12월에 3개의 신작이 프리플레이를 제공할 예정이다.",
-      "whyKo": "12월에 3개의 신작이 프리플레이를 제공함으로써 플레이스테이션 사용자에게 새로운 게임을 경험할 기회를 제공",
-      "changedAt": "2026-11-26T05:44:53Z"
+      "whyKo": "12월에 3개의 신작이 프리플레이를 제공함으로써 플레이스테이션 사용자에게 새로운 게임을 경험할 기회를 제공"
     },
     {
       "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
@@ -327,11 +390,11 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-11-25T20:00:00Z",
+      "changedAt": "2026-11-26T05:44:53Z",
       "contentHash": "bf8002899a483ed7707f93cd52b4ff751db433f8b8f756c96c89d1e57a22f701",
       "titleKo": "미국 연방준비제도, 소비자 신용 및 대여 거래에 적용되는 사실상 투명 신용 규정 한도 공고",
       "summaryKo": "미국 연방준비제도는 소비자 신용 및 대여 거래에 적용되는 사실상 투명 신용 규정의 적용 한도를 발표했습니다. 이는 소비자 신용 및 대여 거래의 금액에 따라 해당 규정이 적용되는 여부를 결정하는 기준이 됩니다.",
-      "whyKo": "소비자 신용 및 대여 거래의 규제 기준이 변경됨으로써 소비자 보호 수준이 달라질 수 있음",
-      "changedAt": "2026-11-26T05:44:53Z"
+      "whyKo": "소비자 신용 및 대여 거래의 규제 기준이 변경됨으로써 소비자 보호 수준이 달라질 수 있음"
     },
     {
       "title": "ATEEZ, NCT DREAM, RESCENE, A2O LITE, And ILLIT Top Circle Weekly Charts",
@@ -1266,68 +1329,6 @@
       "publishedAt": "2026-11-19T15:00:00Z",
       "changedAt": "2026-11-20T04:40:39Z",
       "contentHash": "e8d4bcd7e6d658d5ee1a7c055fc5a9bd1662d77c1b3a1415265e39a9dc27c02f"
-    },
-    {
-      "title": "Sustainability: Council and Parliament strike deal on simpler transparency rules for financial product",
-      "category": "world",
-      "summary": "11월 20일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
-      "date": "2026-11-20",
-      "sources": [
-        {
-          "label": "유럽연합 이사회",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/19/sustainability-council-and-parliament-strike-deal-on-simpler-transparency-rules-for-financial-product/"
-        }
-      ],
-      "kind": "brief",
-      "changedAt": "2026-11-20T04:40:39Z",
-      "contentHash": "058ed16a1a31537d23d65dd58bb0b5a82ec1ec8c5f55035457ab1a6cb6aefa6d"
-    },
-    {
-      "title": "Enlargement: EU and Montenegro close accession negotiations on taxation and regional policy",
-      "category": "world",
-      "summary": "11월 20일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
-      "date": "2026-11-20",
-      "sources": [
-        {
-          "label": "유럽연합 이사회",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/19/enlargement-eu-and-montenegro-close-accession-negotiations-on-taxation-and-regional-policy/"
-        }
-      ],
-      "kind": "brief",
-      "changedAt": "2026-11-20T04:40:39Z",
-      "contentHash": "e6886fb9cd2d18bedae6f7d4aaf2e789d87242833d954ce613d3641984f2ab26"
-    },
-    {
-      "title": "『MLB The Show 27』（英語版）の発売が決定！",
-      "category": "games",
-      "summary": "11월 19일 PlayStation 일본 블로그에서 공개한 출시·공개 소식입니다.",
-      "date": "2026-11-19",
-      "sources": [
-        {
-          "label": "PlayStation 일본 블로그",
-          "url": "https://blog.ja.playstation.com/2026/11/19/20261119-mts27-title-announcement-o/"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-19T08:00:00Z",
-      "changedAt": "2026-11-20T04:40:39Z",
-      "contentHash": "573394f99d1514363d187e615fb5d081179c83358a3bf13ed49d2cb05042599d"
-    },
-    {
-      "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-      "category": "ai",
-      "summary": "11월 19일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
-      "date": "2026-11-19",
-      "sources": [
-        {
-          "label": "OpenAI",
-          "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-19T08:00:00Z",
-      "changedAt": "2026-11-20T04:40:39Z",
-      "contentHash": "4dd634b4dd1c270ec32fe7599b5de7ab082e41211fda47ff7c348c2f2c090297"
     }
   ]
 }
