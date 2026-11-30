@@ -1,6 +1,70 @@
 {
   "records": [
     {
+      "title": "Stray Kids’ “DIVINE” Becomes Their 22nd Full-Group MV To Surpass 100 Million Views",
+      "category": "idols",
+      "summary": "11월 30일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1891903wpp/stray-kids-divine-becomes-their-22nd-full-group-mv-to-surpass-100-million-views"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-11-30T01:47:16Z",
+      "contentHash": "5416f1bce85009f566fcf5df88becbd722519849bb01a3cc4dfa425bc965b774",
+      "changedAt": "2026-11-30T04:51:35Z"
+    },
+    {
+      "title": "TXT’s “PERFECT STORM” Debuts In Top 3 Of Billboard 200",
+      "category": "idols",
+      "summary": "11월 30일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1891876wpp/txts-perfect-storm-debuts-in-top-3-of-billboard-200"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-11-29T22:18:47Z",
+      "contentHash": "ccb94f21f91e698d5162913522b0d850f985680f90de4bf85d7bc2cd0c5e7c12",
+      "changedAt": "2026-11-30T04:51:35Z"
+    },
+    {
+      "title": "[第216話]ラーメン赤猫",
+      "category": "comics",
+      "summary": "11월 30일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258174207195"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-11-29T15:00:00Z",
+      "contentHash": "909ed3641a9267f3dbfe54f157fab92d4f96e53f01c3be6b32c68758a240af3c",
+      "changedAt": "2026-11-30T04:51:35Z"
+    },
+    {
+      "title": "[11話]魔寄りの学校",
+      "category": "comics",
+      "summary": "11월 30일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258174207256"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-11-29T15:00:00Z",
+      "contentHash": "c82db851b4f65d2f5191c3ee1db675a9a5d6fb7d860c9a02ea5ea57fd3efa318",
+      "changedAt": "2026-11-30T04:51:35Z"
+    },
+    {
       "title": "Watch: TXT Takes 3rd Win For “Angel Bite” On “Music Core”; Performances By ENHYPEN, TWICE’s Nayeon, And More",
       "category": "idols",
       "summary": "11월 29일 Soompi에서 공개한 K-pop·음악 소식입니다.",
@@ -13,8 +77,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-11-29T02:08:00Z",
-      "contentHash": "6203ddb3bc1388ec805480311fc78c4e6cf2562d38d612aa0f573a65974c55fc",
-      "changedAt": "2026-11-29T04:19:07Z"
+      "changedAt": "2026-11-29T04:19:07Z",
+      "contentHash": "6203ddb3bc1388ec805480311fc78c4e6cf2562d38d612aa0f573a65974c55fc"
     },
     {
       "title": "[第177話]僕の武器は攻撃力１の針しかない",
@@ -29,8 +93,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-11-28T15:00:00Z",
-      "contentHash": "18863413d73d25a9ebe10979916934b40425b3918ff2de8576fe7f7e7a8e86f0",
-      "changedAt": "2026-11-29T04:19:07Z"
+      "changedAt": "2026-11-29T04:19:07Z",
+      "contentHash": "18863413d73d25a9ebe10979916934b40425b3918ff2de8576fe7f7e7a8e86f0"
     },
     {
       "title": "[第14話]ルノリータ",
@@ -45,8 +109,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-11-28T15:00:00Z",
-      "contentHash": "62b4425e36361af285af8489387b6ac6e3d395c104983cc64951bfe29acdc1ca",
-      "changedAt": "2026-11-29T04:19:07Z"
+      "changedAt": "2026-11-29T04:19:07Z",
+      "contentHash": "62b4425e36361af285af8489387b6ac6e3d395c104983cc64951bfe29acdc1ca"
     },
     {
       "title": "Boris Vujčić: Interview with Kurier",
@@ -153,8 +217,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-11-27T11:13:06Z",
-      "contentHash": "2cbe7f6465804dee5bb27d772727e2a7dca8195c9e52ae6160724cb30b8bfd83",
-      "changedAt": "2026-11-28T05:18:02Z"
+      "changedAt": "2026-11-28T05:18:02Z",
+      "contentHash": "2cbe7f6465804dee5bb27d772727e2a7dca8195c9e52ae6160724cb30b8bfd83"
     },
     {
       "title": "ECB Consumer Expectations Survey results – October 2026",
@@ -199,8 +263,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-11-27T03:19:02Z",
-      "contentHash": "0e6d468c83124ba5bf186fc0c77a2dd7b45748aa36eba88833a712cea5b025a5",
-      "changedAt": "2026-11-27T05:40:36Z"
+      "changedAt": "2026-11-27T05:40:36Z",
+      "contentHash": "0e6d468c83124ba5bf186fc0c77a2dd7b45748aa36eba88833a712cea5b025a5"
     },
     {
       "title": "ボケ連発!? レインの気ままなチート付与セレクション公開！「追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。」特集",
@@ -215,8 +279,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-11-27T03:00:00Z",
-      "contentHash": "8567ff17981dcf8d61cc384aaddefb39904506d92186e037509d2f449f636755",
-      "changedAt": "2026-11-27T05:40:36Z"
+      "changedAt": "2026-11-27T05:40:36Z",
+      "contentHash": "8567ff17981dcf8d61cc384aaddefb39904506d92186e037509d2f449f636755"
     },
     {
       "title": "家族や友達と楽しむ冬。Nintendo Switch 2・Nintendo Switchの新CMを公開。関連ニュースもご紹介。",
@@ -246,8 +310,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-11-26T15:00:00Z",
-      "contentHash": "c592b3a3e6990c8d4be4a62d405cf1e7515fc825810cc02a63cfa0f51df3a63d",
-      "changedAt": "2026-11-27T05:40:36Z"
+      "changedAt": "2026-11-27T05:40:36Z",
+      "contentHash": "c592b3a3e6990c8d4be4a62d405cf1e7515fc825810cc02a63cfa0f51df3a63d"
     },
     {
       "title": "[イラスト]世界を繋ぎ尽くすインターネット巫女",
@@ -355,8 +419,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-11-26T06:01:10Z",
-      "contentHash": "9a40079d5c9b27ab3ba250c2aa2d312fe537e3775ba935830028ed3337257e3c",
-      "changedAt": "2026-11-27T05:40:36Z"
+      "changedAt": "2026-11-27T05:40:36Z",
+      "contentHash": "9a40079d5c9b27ab3ba250c2aa2d312fe537e3775ba935830028ed3337257e3c"
     },
     {
       "title": "PlayStation®Plus 12月のフリープレイに『トニー・ホーク™ プロ・スケーター™ 3+4』『ドラゴンボール ゼノバース2』『BLEACH Rebirth of Souls』の3タイトルが登場！",
@@ -1265,70 +1329,6 @@
       "publishedAt": "2026-11-20T02:59:41Z",
       "changedAt": "2026-11-20T04:40:39Z",
       "contentHash": "30d42321dfedd50b88d24c25cf8b09bba5c762747618f0989277bab326827957"
-    },
-    {
-      "title": "ATEEZ Surpasses 2 Million 1st-Week Sales For 1st Time With “GOLDEN HOUR : Part.6”",
-      "category": "idols",
-      "summary": "11월 20일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-11-20",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1889008wpp/ateez-surpasses-2-million-1st-week-sales-for-1st-time-with-golden-hour-part-6"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-20T00:13:17Z",
-      "changedAt": "2026-11-20T04:40:39Z",
-      "contentHash": "41fa284c2482fb6d7f00d847409dfd1308d39b680e8fa619adae457910a0b7a0"
-    },
-    {
-      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "category": "ai",
-      "summary": "11월 20일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
-      "date": "2026-11-20",
-      "sources": [
-        {
-          "label": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/hebbia"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-20T00:00:00Z",
-      "changedAt": "2026-11-21T04:35:09Z",
-      "contentHash": "2aac48a05cd79ccc46d75205d8e904d647e03e69ff89da11809cb3c556201abf"
-    },
-    {
-      "title": "[第67話]ドラゴンクエスト ダイの大冒険 勇者アバンと獄炎の魔王",
-      "category": "comics",
-      "summary": "11월 20일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-11-20",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191257982514064"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-19T15:00:00Z",
-      "changedAt": "2026-11-20T04:40:39Z",
-      "contentHash": "f3246282a6a735a4f8ff9bdac91da63190bd5dfb838751614401c768a494c5b1"
-    },
-    {
-      "title": "[75話 後編]ONE PIECE学園",
-      "category": "comics",
-      "summary": "11월 20일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-11-20",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191257982514103"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-19T15:00:00Z",
-      "changedAt": "2026-11-20T04:40:39Z",
-      "contentHash": "e8d4bcd7e6d658d5ee1a7c055fc5a9bd1662d77c1b3a1415265e39a9dc27c02f"
     }
   ]
 }
