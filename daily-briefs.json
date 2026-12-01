@@ -1,6 +1,240 @@
 {
   "records": [
     {
+      "title": "XLOV Announces Dates And Cities For 2027 Tour “L:(O)v or (X)”",
+      "category": "idols",
+      "summary": "12월 1일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1892744wpp/xlov-announces-dates-and-cities-for-2027-tour-lov-or-x"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-01T11:48:52Z",
+      "contentHash": "f85707fbfc7ebd0572f5240afd3d2c4bb197a15349d7e7c883d0ba5144351344",
+      "changedAt": "2026-12-01T12:43:46Z"
+    },
+    {
+      "title": "“Inkigayo” Responds To Controversy Over AI Project MEOMURU’s Win",
+      "category": "idols",
+      "summary": "12월 1일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1892711wpp/inkigayo-responds-to-controversy-over-ai-project-meomurus-win"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-01T10:44:12Z",
+      "contentHash": "5e532892384c2d955274feeff42ed6ed4fcbbc52507f5c9f3c063d44152b7bba",
+      "changedAt": "2026-12-01T12:43:46Z"
+    },
+    {
+      "title": "Piero Cipollone: Interview with The Banker",
+      "category": "stocks",
+      "summary": "12월 1일 유럽중앙은행에서 공개한 경제·금융 정책 소식입니다.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "label": "유럽중앙은행",
+          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-01T08:00:00Z",
+      "changedAt": "2026-12-01T12:43:46Z"
+    },
+    {
+      "title": "「デザイン系 社員懇談会＆ポートフォリオ相談会 アートワーク制作」「デザイン系 Q&Aセミナー ソフトウェア制作」のお申し込み受付を開始しました。",
+      "category": "games",
+      "summary": "12월 1일 닌텐도 일본에서 공개한 게임·서비스 소식입니다.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "label": "닌텐도 일본",
+          "url": "https://www.nintendo.co.jp/jobs/recruit/event/index.html"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-01T05:24:57Z",
+      "changedAt": "2026-12-01T12:43:46Z"
+    },
+    {
+      "title": "12月発売のPS5®/PS4®注目ソフトはこれだ！【今月のおすすめ新作ガイド】",
+      "category": "games",
+      "summary": "12월 1일 PlayStation 일본 블로그에서 공개한 출시·공개 소식입니다.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "label": "PlayStation 일본 블로그",
+          "url": "https://blog.ja.playstation.com/2026/12/01/20261201-monthly-picks-s/"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-01T02:00:00Z",
+      "contentHash": "28d07778ab9633ac8a09be4a8416ec15e1979740bf3f181f1bc77b407fecc9e8",
+      "changedAt": "2026-12-01T12:43:46Z"
+    },
+    {
+      "title": "XTEN is available for trading!",
+      "category": "crypto",
+      "summary": "12월 1일 Kraken에서 공개한 디지털 자산 상장 소식입니다.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "label": "Kraken",
+          "url": "https://blog.kraken.com/product/asset-listings/xten-is-available-for-trading"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-11-30T15:30:24Z",
+      "contentHash": "c2813fb440d029fe56a293ce690dd619bafd74c00a1f286eb19bbd043d94d778",
+      "changedAt": "2026-12-01T12:43:46Z"
+    },
+    {
+      "title": "【新着・再配信】ザ・ファブル/3×3EYES/3×3EYES ～聖魔伝説～/王様ランキング 勇気の宝箱/うそ探偵トマント/フリクリ",
+      "category": "anime",
+      "summary": "12월 1일 d애니메스토어에서 공개한 애니메이션 배급 소식입니다.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "label": "d애니메스토어",
+          "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13800"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-11-30T15:00:00Z",
+      "contentHash": "a0e8f5607902ac1033890d003f765c73cf66f5708491ae90d5009fcc94fcbcfa",
+      "changedAt": "2026-12-01T12:43:46Z"
+    },
+    {
+      "title": "【新着・再配信】機動戦士ガンダムSEED FREEDOM/新機動戦記ガンダムＷ オペレーション・メテオ I・II/他 機動戦士ガンダム関連50作品が一挙配信開始！",
+      "category": "anime",
+      "summary": "12월 1일 d애니메스토어에서 공개한 출시·공개 소식입니다.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "label": "d애니메스토어",
+          "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13799"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-11-30T15:00:00Z",
+      "contentHash": "e09cff53d573d5317b72464c40a83f993cdc05c0f6bbc0175478994d74eba4ab",
+      "changedAt": "2026-12-01T12:43:46Z"
+    },
+    {
+      "title": "[第11話]みことはこ",
+      "category": "comics",
+      "summary": "12월 1일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258174207328"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-11-30T15:00:00Z",
+      "contentHash": "4ba5c6997ea4b19995c7743be4beb2fcdc9d2956e4981e79c7347e3c63f95d27",
+      "changedAt": "2026-12-01T12:43:46Z"
+    },
+    {
+      "title": "[第十三話]ノイズリング",
+      "category": "comics",
+      "summary": "12월 1일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258174207316"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-11-30T15:00:00Z",
+      "contentHash": "cc46634b9681d511e4f50944ce1f322effdc678cc0fa2c169b9f9aa46312f45c",
+      "changedAt": "2026-12-01T12:43:46Z"
+    },
+    {
+      "title": "EU agrees on digital travel system to make travel easier and enhance security at borders",
+      "category": "world",
+      "summary": "12월 1일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "label": "유럽연합 이사회",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/eu-agrees-on-digital-travel-system-to-make-travel-easier-and-enhance-security-at-borders/"
+        }
+      ],
+      "kind": "brief",
+      "contentHash": "4ae916ca2388931c9c90ea3f821c4144d5e7223a672a8876dbde7586403ec56b",
+      "changedAt": "2026-12-01T12:43:46Z"
+    },
+    {
+      "title": "Keynote speech by the President of the Eurogroup, Kyriakos Pierrakakis, at London Business School, 30 November 2026",
+      "category": "world",
+      "summary": "12월 1일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "label": "유럽연합 이사회",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/keynote-speech-by-the-president-of-the-eurogroup-kyriakos-pierrakakis-at-london-business-school-30-november-2026/"
+        }
+      ],
+      "kind": "brief",
+      "contentHash": "85a125770e3c7573a36a4f9a1c0298e5a1840730ada78e2a719d92d95a6f14d6",
+      "changedAt": "2026-12-01T12:43:46Z"
+    },
+    {
+      "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+      "category": "stocks",
+      "summary": "11월 30일 유럽중앙은행에서 공개한 경제·금융 정책 소식입니다.",
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "label": "유럽중앙은행",
+          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-11-30T14:30:00Z",
+      "changedAt": "2026-12-01T12:43:46Z"
+    },
+    {
+      "title": "Piero Cipollone: Interview with The Asian Banker",
+      "category": "stocks",
+      "summary": "11월 30일 유럽중앙은행에서 공개한 경제·금융 정책 소식입니다.",
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "label": "유럽중앙은행",
+          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-11-30T10:00:00Z",
+      "changedAt": "2026-12-01T12:43:46Z"
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "category": "ai",
+      "summary": "11월 30일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/netomi-2026"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "contentHash": "3f7039387482e1279f2592eb514bd480ace47c1bc5756003ac5bea613253fb78",
+      "changedAt": "2026-12-01T12:43:46Z"
+    },
+    {
       "title": "Stray Kids’ “DIVINE” Becomes Their 22nd Full-Group MV To Surpass 100 Million Views",
       "category": "idols",
       "summary": "11월 30일 Soompi에서 공개한 K-pop·음악 소식입니다.",
@@ -13,8 +247,24 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-11-30T01:47:16Z",
-      "contentHash": "5416f1bce85009f566fcf5df88becbd722519849bb01a3cc4dfa425bc965b774",
-      "changedAt": "2026-11-30T04:51:35Z"
+      "changedAt": "2026-11-30T04:51:35Z",
+      "contentHash": "5416f1bce85009f566fcf5df88becbd722519849bb01a3cc4dfa425bc965b774"
+    },
+    {
+      "title": "People must remain in control of the future",
+      "category": "ai",
+      "summary": "11월 30일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "contentHash": "0e1ff54421784b494feccc9658b0d63bb9b464896c1514819436ed0a58f713d5",
+      "changedAt": "2026-12-01T12:43:46Z"
     },
     {
       "title": "TXT’s “PERFECT STORM” Debuts In Top 3 Of Billboard 200",
@@ -29,8 +279,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-11-29T22:18:47Z",
-      "contentHash": "ccb94f21f91e698d5162913522b0d850f985680f90de4bf85d7bc2cd0c5e7c12",
-      "changedAt": "2026-11-30T04:51:35Z"
+      "changedAt": "2026-11-30T04:51:35Z",
+      "contentHash": "ccb94f21f91e698d5162913522b0d850f985680f90de4bf85d7bc2cd0c5e7c12"
     },
     {
       "title": "[第216話]ラーメン赤猫",
@@ -45,8 +295,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-11-29T15:00:00Z",
-      "contentHash": "909ed3641a9267f3dbfe54f157fab92d4f96e53f01c3be6b32c68758a240af3c",
-      "changedAt": "2026-11-30T04:51:35Z"
+      "changedAt": "2026-11-30T04:51:35Z",
+      "contentHash": "909ed3641a9267f3dbfe54f157fab92d4f96e53f01c3be6b32c68758a240af3c"
     },
     {
       "title": "[11話]魔寄りの学校",
@@ -61,8 +311,23 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-11-29T15:00:00Z",
-      "contentHash": "c82db851b4f65d2f5191c3ee1db675a9a5d6fb7d860c9a02ea5ea57fd3efa318",
-      "changedAt": "2026-11-30T04:51:35Z"
+      "changedAt": "2026-11-30T04:51:35Z",
+      "contentHash": "c82db851b4f65d2f5191c3ee1db675a9a5d6fb7d860c9a02ea5ea57fd3efa318"
+    },
+    {
+      "title": "テレビ放送開始から31周年 アニメの歴史を変えた革命作 エヴァンゲリオン 12月18日（金）より 『ヱヴァンゲリヲン新劇場版』シリーズ4作品が Netflix世界配信スタート！ TVシリーズと劇場版の全アニメ作品が結集！",
+      "category": "anime",
+      "summary": "11월 30일 Netflix 일본 뉴스룸에서 공개한 애니메이션 소식입니다.",
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "label": "Netflix 일본 뉴스룸",
+          "url": "https://about.netflix.com/ja/news/all-four-films-in-evangelion-new-theatrical-edition-series-to-be-available-on-netflix-from-december-18-2026-complete-evangelion-tv-and-film-series-will-be-on-netflix-as-franchise-just-commemorated-its-31st-anniversary"
+        }
+      ],
+      "kind": "brief",
+      "contentHash": "810adff434f624fd4141fc6dd2141db48ec8f7c9d75a2413a86e2a243b36aeb6",
+      "changedAt": "2026-12-01T12:43:46Z"
     },
     {
       "title": "Watch: TXT Takes 3rd Win For “Angel Bite” On “Music Core”; Performances By ENHYPEN, TWICE’s Nayeon, And More",
@@ -171,8 +436,8 @@
         }
       ],
       "kind": "brief",
-      "contentHash": "7f9f551b7e096d719a8cf6a60e558d718b042032e6ddb502305851979a68d284",
-      "changedAt": "2026-11-28T05:18:02Z"
+      "changedAt": "2026-11-28T05:18:02Z",
+      "contentHash": "7f9f551b7e096d719a8cf6a60e558d718b042032e6ddb502305851979a68d284"
     },
     {
       "title": "Media advisory - Transport, Telecommunications and Energy Council (Transport and Telecommunications) of 30 November and 1 December 2026",
@@ -186,8 +451,8 @@
         }
       ],
       "kind": "brief",
-      "contentHash": "e724be0da3de52da9d71253de9c6d3e8768afad4004de4980a494f5aaad85251",
-      "changedAt": "2026-11-28T05:18:02Z"
+      "changedAt": "2026-11-28T05:18:02Z",
+      "contentHash": "e724be0da3de52da9d71253de9c6d3e8768afad4004de4980a494f5aaad85251"
     },
     {
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
@@ -1060,275 +1325,6 @@
       "publishedAt": "2026-11-22T00:00:00Z",
       "changedAt": "2026-11-23T04:27:27Z",
       "contentHash": "86f350cd5c50e9bd4ea9e583815a562c53f7d12bd242dc7787a1b14f90c6ff2f"
-    },
-    {
-      "title": "Stars Light Up Red Carpet At 2026 MAMA AWARDS – CHAPTER 2",
-      "category": "idols",
-      "summary": "11월 22일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-11-22",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1889423wpp/stars-light-up-red-carpet-at-2026-mama-awards-chapter-2"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-21T15:28:23Z",
-      "changedAt": "2026-11-22T03:50:06Z",
-      "contentHash": "e651bc6d6bfbf8c94821a380bfe8eb33cb6685db0ee7b5e20241a1eaea31de4f"
-    },
-    {
-      "title": "[イラスト8]ルノリータ",
-      "category": "comics",
-      "summary": "11월 22일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-11-22",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191257982514304"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-21T15:00:00Z",
-      "changedAt": "2026-11-22T03:50:06Z",
-      "contentHash": "62b4425e36361af285af8489387b6ac6e3d395c104983cc64951bfe29acdc1ca"
-    },
-    {
-      "title": "[4445回]猫田びより",
-      "category": "comics",
-      "summary": "11월 22일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-11-22",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191257982514315"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-21T15:00:00Z",
-      "changedAt": "2026-11-22T03:50:06Z",
-      "contentHash": "780ece59b68ec0e8869c09c7b78b08f4d5e294d1b952926ffe3bb36fbd7511aa"
-    },
-    {
-      "title": "Watch: Performances From 2026 MAMA AWARDS – CHAPTER 2",
-      "category": "idols",
-      "summary": "11월 21일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-11-21",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1889393wpp/watch-performances-from-2026-mama-awards-chapter-2"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-21T12:51:17Z",
-      "changedAt": "2026-11-22T03:50:06Z",
-      "contentHash": "153c835c12409eadb7c04f58832da2ae39f67ef777e959e98ef599a3e5051346"
-    },
-    {
-      "title": "Federal Reserve announces College Fed Challenge winners",
-      "category": "stocks",
-      "summary": "11월 21일 미국 연방준비제도에서 공개한 경제·금융 정책 소식입니다.",
-      "date": "2026-11-21",
-      "sources": [
-        {
-          "label": "미국 연방준비제도",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-20T21:15:00Z",
-      "changedAt": "2026-11-21T04:35:09Z",
-      "contentHash": "7d915292f1047847d9d505189226575a7d1766d315f04ca8f28fe3b2fa128d4a"
-    },
-    {
-      "title": "Watch: Performances From 2026 MAMA AWARDS – CHAPTER 1",
-      "category": "idols",
-      "summary": "11월 21일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-11-21",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1889302wpp/watch-performances-from-2026-mama-awards-chapter-1"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-20T18:07:03Z",
-      "changedAt": "2026-11-21T04:35:09Z",
-      "contentHash": "46382973721f47fbfa3308e24040c748dd7646c206c78e0253a580459a9dc768"
-    },
-    {
-      "title": "BFI is available for trading!",
-      "category": "crypto",
-      "summary": "11월 21일 Kraken에서 공개한 디지털 자산 상장 소식입니다.",
-      "date": "2026-11-21",
-      "sources": [
-        {
-          "label": "Kraken",
-          "url": "https://blog.kraken.com/product/asset-listings/bfi-is-available-for-trading"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-20T17:22:13Z",
-      "changedAt": "2026-11-21T04:35:09Z",
-      "contentHash": "785a7b4006e444d09eb372ad479cf5eeb3d501a6b4dc64d7733fda85f0ee29a7"
-    },
-    {
-      "title": "[第23歩目]あっ、悪魔ちゃん",
-      "category": "comics",
-      "summary": "11월 21일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-11-21",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191257982514204"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-20T15:00:00Z",
-      "changedAt": "2026-11-21T04:35:09Z",
-      "contentHash": "d90909397c1025561ebe2cd84940fa8a4f040dd8ad95f0f58e309328d7c120bc"
-    },
-    {
-      "title": "[第4話]闇捨て穴",
-      "category": "comics",
-      "summary": "11월 21일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-11-21",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191257982514195"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-20T15:00:00Z",
-      "changedAt": "2026-11-21T04:35:09Z",
-      "contentHash": "73c9a501d7e025b071188fd9711f525e57fe4b845186b8679df1a010fa149397"
-    },
-    {
-      "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-      "category": "stocks",
-      "summary": "11월 21일 미국 연방준비제도에서 공개한 경제·금융 정책 소식입니다.",
-      "date": "2026-11-21",
-      "sources": [
-        {
-          "label": "미국 연방준비제도",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-20T15:00:00Z",
-      "changedAt": "2026-11-21T04:35:09Z",
-      "contentHash": "3d8ae1de515abd5ae27ccac27793bd621d6a05e93694b050362fac270cc7b332"
-    },
-    {
-      "title": "Weekly schedule of President António Costa",
-      "category": "world",
-      "summary": "11월 21일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
-      "date": "2026-11-21",
-      "sources": [
-        {
-          "label": "유럽연합 이사회",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/20/weekly-schedule-of-president-antonio-costa/"
-        }
-      ],
-      "kind": "brief",
-      "changedAt": "2026-11-21T04:35:09Z",
-      "contentHash": "b3621e4ff346ed82f02efac703179cce682cee9cc5fd988558a69a7c0d475ba8"
-    },
-    {
-      "title": "Statement by Eurogroup President Kyriakos Pierrakakis on the nominations for the post of ECB executive board members",
-      "category": "world",
-      "summary": "11월 21일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
-      "date": "2026-11-21",
-      "sources": [
-        {
-          "label": "유럽연합 이사회",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/20/statement-by-the-eurogroup-president-on-the-nominations-for-the-post-of-ecb-executive-board-members/"
-        }
-      ],
-      "kind": "brief",
-      "changedAt": "2026-11-21T04:35:09Z",
-      "contentHash": "913df0e44e53aa05555a9b5f7e71550a52829ef4b9387e226444ec6ac8715795"
-    },
-    {
-      "title": "Stars Dazzle On Red Carpet At 2026 MAMA AWARDS – CHAPTER 1",
-      "category": "idols",
-      "summary": "11월 20일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-11-20",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1889260wpp/stars-dazzle-on-red-carpet-at-2026-mama-awards-day-1"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-20T13:05:17Z",
-      "changedAt": "2026-11-21T04:35:09Z",
-      "contentHash": "ec9d56d07f255afd1438b5c52b0e04daf1b1d3811ba3286cff2a670abd34958e"
-    },
-    {
-      "title": "『ゼンレスゾーンゼロ』Ver.3.4「ついには長き、日の終わり」が12月2日（水）配信開始！",
-      "category": "games",
-      "summary": "11월 20일 PlayStation 일본 블로그에서 공개한 출시·공개 소식입니다.",
-      "date": "2026-11-20",
-      "sources": [
-        {
-          "label": "PlayStation 일본 블로그",
-          "url": "https://blog.ja.playstation.com/2026/11/20/20261120-zzz-post-launch-update-o/"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-20T11:30:00Z",
-      "changedAt": "2026-11-21T04:35:09Z",
-      "contentHash": "630a3dfe512aad828827911a23c4f73823ffc4e1e7c930fb6600b500c9a1df10"
-    },
-    {
-      "title": "Combatting adversarial distillation",
-      "category": "ai",
-      "summary": "11월 20일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
-      "date": "2026-11-20",
-      "sources": [
-        {
-          "label": "OpenAI",
-          "url": "https://openai.com/index/combatting-adversarial-distillation"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-20T10:00:00Z",
-      "changedAt": "2026-11-21T04:35:09Z",
-      "contentHash": "d0ad00f6ddc85b8daa7351c84e75b15be5c6765fcdea3cb0882a864fb51fb52c"
-    },
-    {
-      "title": "Christine Lagarde: Acting in time",
-      "category": "stocks",
-      "summary": "11월 20일 유럽중앙은행에서 공개한 경제·금융 정책 소식입니다.",
-      "date": "2026-11-20",
-      "sources": [
-        {
-          "label": "유럽중앙은행",
-          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261120~e52bcc4db2.en.html"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-20T08:30:00Z",
-      "changedAt": "2026-11-21T04:35:09Z"
-    },
-    {
-      "title": "2人の男の倒錯的な愛情を描くホラーアドベンチャー『さいはて駅 Twilight Edition』DLCとミニゲームを収録し、Nintendo Switchにて発売決定！",
-      "category": "games",
-      "summary": "11월 20일 PLAYISM에서 공개한 출시·공개 소식입니다.",
-      "date": "2026-11-20",
-      "sources": [
-        {
-          "label": "PLAYISM",
-          "url": "https://playism.com/news/2026/1120/1725/"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-20T02:59:41Z",
-      "changedAt": "2026-11-20T04:40:39Z",
-      "contentHash": "30d42321dfedd50b88d24c25cf8b09bba5c762747618f0989277bab326827957"
     }
   ]
 }
