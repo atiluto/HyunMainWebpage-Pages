@@ -1,6 +1,149 @@
 {
   "records": [
     {
+      "title": "[76話 前編]ONE PIECE学園",
+      "category": "comics",
+      "summary": "12월 4일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258174207731"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-03T15:00:00Z",
+      "contentHash": "e8d4bcd7e6d658d5ee1a7c055fc5a9bd1662d77c1b3a1415265e39a9dc27c02f",
+      "changedAt": "2026-12-03T22:36:48Z"
+    },
+    {
+      "title": "[第3話]ファイアーエムブレム 万紫千紅",
+      "category": "comics",
+      "summary": "12월 4일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258174207819"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-03T15:00:00Z",
+      "contentHash": "7919a60430a65229088b32e2e0f69c83158482cccfa0eaba44a799d7ffc31bfb",
+      "changedAt": "2026-12-03T22:36:48Z"
+    },
+    {
+      "title": "Press briefing - Employment, Social Policy, Health and Consumer Affairs Council of 7 and 8 December 2026",
+      "category": "world",
+      "summary": "12월 4일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "label": "유럽연합 이사회",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/03/press-briefing-employment-social-policy-health-and-consumer-affairs-council-of-7-and-8-december-2026/"
+        }
+      ],
+      "kind": "brief",
+      "contentHash": "f24190e8f00da94c29f4c76295debdf546a14b4d728c7db84d01cc84541c5d7a",
+      "changedAt": "2026-12-03T22:36:48Z"
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "category": "ai",
+      "summary": "12월 3일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
+      "date": "2026-12-03",
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/intuit"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-03T14:00:00Z",
+      "contentHash": "8306c9c2cfa9add3e53930befd8da611ef03b26cb71dac33be449aa6be0dbc5a",
+      "changedAt": "2026-12-03T22:36:48Z"
+    },
+    {
+      "title": "How we measure alignment",
+      "category": "ai",
+      "summary": "12월 3일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
+      "date": "2026-12-03",
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/how-we-measure-alignment"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-03T12:00:00Z",
+      "contentHash": "62d172455f4a88549905a69be88be3b450538d301609fba0dc411131b619abcb",
+      "changedAt": "2026-12-03T22:36:48Z"
+    },
+    {
+      "title": "「PlayStation® Partner Awards 2026 Japan Asia」受賞タイトル発表！",
+      "category": "games",
+      "summary": "12월 3일 PlayStation 일본 블로그에서 공개한 게임·서비스 소식입니다.",
+      "date": "2026-12-03",
+      "sources": [
+        {
+          "label": "PlayStation 일본 블로그",
+          "url": "https://blog.ja.playstation.com/2026/12/03/20261203-pspawards-event-s/"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-03T10:00:00Z",
+      "contentHash": "7d8c1cfb28039aa8136102ba019fbabad96d10ecd56c3759ec191a198c9560ff",
+      "changedAt": "2026-12-03T22:36:48Z"
+    },
+    {
+      "title": "“Inkigayo” To Not Air For 4 Weeks",
+      "category": "idols",
+      "summary": "12월 3일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-12-03",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1893461wpp/inkigayo-to-not-air-for-4-weeks"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-03T08:24:14Z",
+      "contentHash": "2a007ef8cd838ef4f2e43616b341b5753310baf90d4af03034da143c631c87e0",
+      "changedAt": "2026-12-03T22:36:48Z"
+    },
+    {
+      "title": "“Music Bank” To Go On 4-Week Hiatus",
+      "category": "idols",
+      "summary": "12월 3일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-12-03",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1893402wpp/music-bank-to-go-on-4-week-hiatus"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-03T07:05:08Z",
+      "contentHash": "281e2572e9efe6fae72b1f6fa3ec78c45587345dcf218d8efd1594c7fcd3e900",
+      "changedAt": "2026-12-03T22:36:48Z"
+    },
+    {
+      "title": "深層墜下アクションストラテジー『Million Depth』Nintendo Switch版が本日発売！",
+      "category": "games",
+      "summary": "12월 3일 PLAYISM에서 공개한 출시·공개 소식입니다.",
+      "date": "2026-12-03",
+      "sources": [
+        {
+          "label": "PLAYISM",
+          "url": "https://playism.com/news/2026/1203/1726/"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-03T05:00:43Z",
+      "contentHash": "e4adabbc4c23bd20fcdabc6ff092e81d8de350b6a275c20e4c3fe079149d3c8d",
+      "changedAt": "2026-12-03T22:36:48Z"
+    },
+    {
       "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
       "category": "stocks",
       "summary": "12월 3일 유럽중앙은행에서 공개한 경제·금융 정책 소식입니다.",
@@ -16,22 +159,6 @@
       "changedAt": "2026-12-02T18:54:06Z"
     },
     {
-      "title": "BTS Makes Spotify Wrapped’s 2026 Global Lists Of Top 10 Songs, Artists, And Albums",
-      "category": "idols",
-      "summary": "12월 3일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-12-03",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1893171wpp/bts-makes-spotify-wrappeds-2026-global-lists-of-top-10-songs-artists-and-albums"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-02T17:21:14Z",
-      "contentHash": "f6bff35ba734e7622bed556d8e9bbc0389d2d16a602a7af3a1cdbe7506aca7d7",
-      "changedAt": "2026-12-02T18:54:06Z"
-    },
-    {
       "title": "Philip R. Lane: Interview with Die Zeit",
       "category": "stocks",
       "summary": "12월 3일 유럽중앙은행에서 공개한 경제·금융 정책 소식입니다.",
@@ -44,22 +171,6 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-02T16:00:00Z",
-      "changedAt": "2026-12-02T18:54:06Z"
-    },
-    {
-      "title": "BABYMONSTER Announces New 2027 Tour Stops And Encore Concerts For “CHOOM”",
-      "category": "idols",
-      "summary": "12월 3일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-12-03",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1893172wpp/babymonster-announces-new-2027-tour-stops-and-encore-concerts-for-choom"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-02T15:33:06Z",
-      "contentHash": "97c4f74376f2b93fd5ad558875c78b1c54a4827e39383f508321e60bfe40953f",
       "changedAt": "2026-12-02T18:54:06Z"
     },
     {
@@ -91,8 +202,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-02T15:00:00Z",
-      "contentHash": "cceab76eca3c4b20e6ea9027b7ac18cf7e6bf545158aed986404c925034f99e7",
-      "changedAt": "2026-12-02T18:54:06Z"
+      "changedAt": "2026-12-02T18:54:06Z",
+      "contentHash": "cceab76eca3c4b20e6ea9027b7ac18cf7e6bf545158aed986404c925034f99e7"
     },
     {
       "title": "往生際",
@@ -107,8 +218,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-02T15:00:00Z",
-      "contentHash": "cd7d5c38801d73dfb56b07607c073c29d91f2ed604920326186375bb4314fd21",
-      "changedAt": "2026-12-02T18:54:06Z"
+      "changedAt": "2026-12-02T18:54:06Z",
+      "contentHash": "cd7d5c38801d73dfb56b07607c073c29d91f2ed604920326186375bb4314fd21"
     },
     {
       "title": "Speech by President António Costa at the EuroComment handover event",
@@ -122,8 +233,8 @@
         }
       ],
       "kind": "brief",
-      "contentHash": "b4491009e764bd56baef66d71618785e3bb56c375d3d67e5eb3bf1ccde8a9fab",
-      "changedAt": "2026-12-02T18:54:06Z"
+      "changedAt": "2026-12-02T18:54:06Z",
+      "contentHash": "b4491009e764bd56baef66d71618785e3bb56c375d3d67e5eb3bf1ccde8a9fab"
     },
     {
       "title": "Media advisory - Justice and Home Affairs Council of 3 and 4 December 2026",
@@ -137,8 +248,8 @@
         }
       ],
       "kind": "brief",
-      "contentHash": "e724be0da3de52da9d71253de9c6d3e8768afad4004de4980a494f5aaad85251",
-      "changedAt": "2026-12-02T18:54:06Z"
+      "changedAt": "2026-12-02T18:54:06Z",
+      "contentHash": "e724be0da3de52da9d71253de9c6d3e8768afad4004de4980a494f5aaad85251"
     },
     {
       "title": "Watch: BIGBANG Takes 1st Win For “GiiiRIP” On “Show Champion”; Performances By AMPERS&ONE, KIIRAS, And More",
@@ -153,8 +264,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-02T11:15:19Z",
-      "contentHash": "d3d2dfc57749456fe4dd11b806b2fbad2ebc06e2a552001ed1823b764be47651",
-      "changedAt": "2026-12-02T18:54:06Z"
+      "changedAt": "2026-12-02T18:54:06Z",
+      "contentHash": "d3d2dfc57749456fe4dd11b806b2fbad2ebc06e2a552001ed1823b764be47651"
     },
     {
       "title": "出会いは無限大！ 『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』明日12月3日発売！【特集】",
@@ -200,8 +311,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-02T00:00:00Z",
-      "contentHash": "c82f03807c9825282eec9b6c374a1cf718613b3364c36cc8110737a60288e598",
-      "changedAt": "2026-12-02T18:54:06Z"
+      "changedAt": "2026-12-02T18:54:06Z",
+      "contentHash": "c82f03807c9825282eec9b6c374a1cf718613b3364c36cc8110737a60288e598"
     },
     {
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Fe...",
@@ -232,8 +343,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-01T16:30:00Z",
-      "contentHash": "ff85c6fe4a80bd6f2c527ec50d36d9c7cd721a8fa1f4b99a171b6303336f2aac",
-      "changedAt": "2026-12-02T18:54:06Z"
+      "changedAt": "2026-12-02T18:54:06Z",
+      "contentHash": "ff85c6fe4a80bd6f2c527ec50d36d9c7cd721a8fa1f4b99a171b6303336f2aac"
     },
     {
       "title": "ITZY, 12월 22일 일본 데뷔 5주년 기념 디지털 베스트 앨범 'ALL IN' 발매!",
@@ -247,8 +358,8 @@
         }
       ],
       "kind": "brief",
-      "contentHash": "2848eaaddd9df59b043230bbbb8730de37d7085a67d068e4ae5dc8cfd5b0b038",
-      "changedAt": "2026-12-02T18:54:06Z"
+      "changedAt": "2026-12-02T18:54:06Z",
+      "contentHash": "2848eaaddd9df59b043230bbbb8730de37d7085a67d068e4ae5dc8cfd5b0b038"
     },
     {
       "title": "「Joy-Con 2 (L)/(R) 星のカービィ エディション」の情報を掲載しました。2027年3月4日（木）発売です。",
@@ -356,8 +467,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-11-30T15:00:00Z",
-      "contentHash": "a0e8f5607902ac1033890d003f765c73cf66f5708491ae90d5009fcc94fcbcfa",
-      "changedAt": "2026-12-01T12:43:46Z"
+      "changedAt": "2026-12-01T12:43:46Z",
+      "contentHash": "a0e8f5607902ac1033890d003f765c73cf66f5708491ae90d5009fcc94fcbcfa"
     },
     {
       "title": "【新着・再配信】機動戦士ガンダムSEED FREEDOM/新機動戦記ガンダムＷ オペレーション・メテオ I・II/他 機動戦士ガンダム関連50作品が一挙配信開始！",
@@ -372,8 +483,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-11-30T15:00:00Z",
-      "contentHash": "e09cff53d573d5317b72464c40a83f993cdc05c0f6bbc0175478994d74eba4ab",
-      "changedAt": "2026-12-01T12:43:46Z"
+      "changedAt": "2026-12-01T12:43:46Z",
+      "contentHash": "e09cff53d573d5317b72464c40a83f993cdc05c0f6bbc0175478994d74eba4ab"
     },
     {
       "title": "[第11話]みことはこ",
@@ -495,8 +606,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-11-30T08:00:00Z",
-      "contentHash": "3f7039387482e1279f2592eb514bd480ace47c1bc5756003ac5bea613253fb78",
-      "changedAt": "2026-12-01T12:43:46Z"
+      "changedAt": "2026-12-01T12:43:46Z",
+      "contentHash": "3f7039387482e1279f2592eb514bd480ace47c1bc5756003ac5bea613253fb78"
     },
     {
       "title": "Stray Kids’ “DIVINE” Becomes Their 22nd Full-Group MV To Surpass 100 Million Views",
@@ -1215,115 +1326,6 @@
       "kind": "brief",
       "changedAt": "2026-11-25T05:54:18Z",
       "contentHash": "ee2437fcab07e0a05c4f9693b501cbde95895f65e7994e47dddc1c9bf0d49149"
-    },
-    {
-      "title": "Devcon 8 India Recap: Four Days in Mumbai, and What's Next",
-      "category": "crypto",
-      "summary": "11월 25일 이더리움 재단에서 공개한 이더리움 생태계 소식입니다.",
-      "date": "2026-11-25",
-      "sources": [
-        {
-          "label": "이더리움 재단",
-          "url": "https://blog.ethereum.org/en/2026/11/25/devcon-mumbai-wrap"
-        }
-      ],
-      "kind": "brief",
-      "changedAt": "2026-11-26T05:44:53Z",
-      "contentHash": "1b88f1506c9e5f9ab4ec11f6abe7513f8df0840f6836526ac12fe4d269d74052"
-    },
-    {
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "category": "ai",
-      "summary": "11월 24일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
-      "date": "2026-11-24",
-      "sources": [
-        {
-          "label": "OpenAI",
-          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-24T13:00:00Z",
-      "changedAt": "2026-11-25T05:54:18Z",
-      "contentHash": "26847aaf596f24cd9ef4dbe3da5975c957687b0d4567ad856c1314aaaf6f7217"
-    },
-    {
-      "title": "Searching for distant planets with Astra",
-      "category": "ai",
-      "summary": "11월 24일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
-      "date": "2026-11-24",
-      "sources": [
-        {
-          "label": "OpenAI",
-          "url": "https://openai.com/index/searching-for-distant-planets-with-astra"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-24T11:00:00Z",
-      "changedAt": "2026-11-25T05:54:18Z",
-      "contentHash": "29b92c1f5c2e2ea91b9175563bd2047641efd938584acf0bc6a7c341fd3037ed"
-    },
-    {
-      "title": "Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe",
-      "category": "stocks",
-      "summary": "11월 24일 유럽중앙은행에서 공개한 경제·금융 정책 소식입니다.",
-      "date": "2026-11-24",
-      "sources": [
-        {
-          "label": "유럽중앙은행",
-          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-24T11:00:00Z",
-      "changedAt": "2026-11-25T05:54:18Z"
-    },
-    {
-      "title": "全世界で100万点のヒートテックを届ける「The Heart of LifeWear」元サッカー日本代表・内田篤人さんと 令和8年熊本地震の復興応援で熊本県を訪問",
-      "category": "fashion",
-      "summary": "11월 24일 유니클로 일본에서 공개한 패션·브랜드 소식입니다.",
-      "date": "2026-11-24",
-      "sources": [
-        {
-          "label": "유니클로 일본",
-          "url": "https://www.uniqlo.com/jp/ja/contents/corp/press-release/2026/11/261124_report.html"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-24T05:55:49Z",
-      "changedAt": "2026-11-24T07:23:10Z",
-      "contentHash": "eac461fe714d77198caea2d9ecd4852d0587299a137447a1a8ee293fe72b85cd"
-    },
-    {
-      "title": "『グランド・セフト・オートVI』がPlayStation®史上最大のローンチを記録！",
-      "category": "games",
-      "summary": "11월 24일 PlayStation 일본 블로그에서 공개한 게임·서비스 소식입니다.",
-      "date": "2026-11-24",
-      "sources": [
-        {
-          "label": "PlayStation 일본 블로그",
-          "url": "https://blog.ja.playstation.com/2026/11/24/20261124-gtavi-launch-highlights-o/"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-24T05:26:20Z",
-      "changedAt": "2026-11-24T07:23:10Z",
-      "contentHash": "d528854f5f56353e2eddcfa890acc5bbd34b4f5356067ceb1a2529d2ff64544c"
-    },
-    {
-      "title": "【11月24日追加】「ニンテンドー ゲームキューブ Nintendo Classics」に『ウェーブレース ブルーストーム』を追加。",
-      "category": "games",
-      "summary": "11월 24일 닌텐도 일본에서 공개한 게임·서비스 소식입니다.",
-      "date": "2026-11-24",
-      "sources": [
-        {
-          "label": "닌텐도 일본",
-          "url": "https://www.nintendo.com/jp/topics/article/8cf1e987-b681-4b53-a68e-483b8d455ee7"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-24T01:14:46Z",
-      "changedAt": "2026-11-24T07:23:10Z"
     }
   ]
 }
