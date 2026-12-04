@@ -1,6 +1,85 @@
 {
   "records": [
     {
+      "title": "Watch: ENHYPEN Takes 1st Win For “I Want You” On “Music Bank”; Performances By EXO-KASE, ONF, And More",
+      "category": "idols",
+      "summary": "12월 4일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1893868wpp/watch-txt-takes-2nd-win-for-angel-bite-on-music-bank-performances-by-nayeon-enhypen-and-more-2"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-04T11:44:34Z",
+      "contentHash": "8b4ec090a81c1be76d5b57b8beb4df93f7e82af5cd5198c757c13b2b573520ee",
+      "changedAt": "2026-12-04T11:53:11Z"
+    },
+    {
+      "title": "Girls’ Generation-TTS’s “Twinkle” Becomes Their 1st MV To Hit 100 Million Views",
+      "category": "idols",
+      "summary": "12월 4일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1893860wpp/girls-generation-ttss-twinkle-becomes-their-1st-mv-to-hit-100-million-views"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-04T11:06:55Z",
+      "contentHash": "5965dd4ceecc4c9b509554084102a9cd47105683d12fdf61b66e2704a7fc51ff",
+      "changedAt": "2026-12-04T11:53:11Z"
+    },
+    {
+      "title": "PlayStation Link™ワイヤレステクノロジーがさらに多くのゲーム周辺機器へ拡大",
+      "category": "games",
+      "summary": "12월 4일 PlayStation 일본 블로그에서 공개한 게임·서비스 소식입니다.",
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "label": "PlayStation 일본 블로그",
+          "url": "https://blog.ja.playstation.com/2026/12/04/20261204-ps-link-backbone-neo-ps-edition-announcement-o/"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-04T10:09:43Z",
+      "contentHash": "b3b0e0663de905599587e0e5228e7468c3357a09a8cb2de85cfb1e5bb9fce43a",
+      "changedAt": "2026-12-04T11:53:11Z"
+    },
+    {
+      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+      "category": "stocks",
+      "summary": "12월 4일 유럽중앙은행에서 공개한 경제·금융 정책 소식입니다.",
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "label": "유럽중앙은행",
+          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-04T08:15:00Z",
+      "changedAt": "2026-12-04T11:53:11Z"
+    },
+    {
+      "title": "『進撃の巨人３』プレイレビュー！ ひとりの調査兵として「進撃の巨人」の始まりから終わりまでを追体験【特集第1回】",
+      "category": "games",
+      "summary": "12월 4일 PlayStation 일본 블로그에서 공개한 게임·서비스 소식입니다.",
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "label": "PlayStation 일본 블로그",
+          "url": "https://blog.ja.playstation.com/2026/12/04/20261204-shingeki3-deep-dive-feature-s/"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-04T08:00:00Z",
+      "contentHash": "9d0af11b337e76920996277444d886d397d17e8c3b38cb651d616b538ff26835",
+      "changedAt": "2026-12-04T11:53:11Z"
+    },
+    {
       "title": "[76話 前編]ONE PIECE学園",
       "category": "comics",
       "summary": "12월 4일 소년 점프+에서 공개한 만화 연재 소식입니다.",
@@ -44,8 +123,23 @@
         }
       ],
       "kind": "brief",
-      "contentHash": "f24190e8f00da94c29f4c76295debdf546a14b4d728c7db84d01cc84541c5d7a",
-      "changedAt": "2026-12-03T22:36:48Z"
+      "changedAt": "2026-12-03T22:36:48Z",
+      "contentHash": "f24190e8f00da94c29f4c76295debdf546a14b4d728c7db84d01cc84541c5d7a"
+    },
+    {
+      "title": "Recognition of parenthood: Council takes first step towards possible cooperation between interested member states",
+      "category": "world",
+      "summary": "12월 4일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "label": "유럽연합 이사회",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/recognition-of-parenthood-council-takes-first-step-towards-possible-cooperation-between-interested-member-states/"
+        }
+      ],
+      "kind": "brief",
+      "contentHash": "09f7ae379733c65d0fb950d1b7d82c28c916facf52763e9e55da56eddda5b6cf",
+      "changedAt": "2026-12-04T11:53:11Z"
     },
     {
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
@@ -92,8 +186,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-03T10:00:00Z",
-      "contentHash": "7d8c1cfb28039aa8136102ba019fbabad96d10ecd56c3759ec191a198c9560ff",
-      "changedAt": "2026-12-03T22:36:48Z"
+      "changedAt": "2026-12-03T22:36:48Z",
+      "contentHash": "7d8c1cfb28039aa8136102ba019fbabad96d10ecd56c3759ec191a198c9560ff"
     },
     {
       "title": "“Inkigayo” To Not Air For 4 Weeks",
@@ -108,8 +202,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-03T08:24:14Z",
-      "contentHash": "2a007ef8cd838ef4f2e43616b341b5753310baf90d4af03034da143c631c87e0",
-      "changedAt": "2026-12-03T22:36:48Z"
+      "changedAt": "2026-12-03T22:36:48Z",
+      "contentHash": "2a007ef8cd838ef4f2e43616b341b5753310baf90d4af03034da143c631c87e0"
     },
     {
       "title": "“Music Bank” To Go On 4-Week Hiatus",
@@ -124,8 +218,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-03T07:05:08Z",
-      "contentHash": "281e2572e9efe6fae72b1f6fa3ec78c45587345dcf218d8efd1594c7fcd3e900",
-      "changedAt": "2026-12-03T22:36:48Z"
+      "changedAt": "2026-12-03T22:36:48Z",
+      "contentHash": "281e2572e9efe6fae72b1f6fa3ec78c45587345dcf218d8efd1594c7fcd3e900"
     },
     {
       "title": "深層墜下アクションストラテジー『Million Depth』Nintendo Switch版が本日発売！",
@@ -280,8 +374,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-02T03:00:00Z",
-      "contentHash": "66e98b99270851f49a9167837f8648e076da1fee73c89db2ece633688e5adf1b",
-      "changedAt": "2026-12-02T18:54:06Z"
+      "changedAt": "2026-12-02T18:54:06Z",
+      "contentHash": "66e98b99270851f49a9167837f8648e076da1fee73c89db2ece633688e5adf1b"
     },
     {
       "title": "『星のカービィ ワールドビヨンド』を2027年3月4日に発売。カービィデザインのJoy-Con 2 も同日発売。",
@@ -560,8 +654,8 @@
         }
       ],
       "kind": "brief",
-      "contentHash": "256a94ee3d1bfb2f15be035aa6f638e2d3aaa66c3c62590ccd18ac6391c02507",
-      "changedAt": "2026-12-02T18:54:06Z"
+      "changedAt": "2026-12-02T18:54:06Z",
+      "contentHash": "256a94ee3d1bfb2f15be035aa6f638e2d3aaa66c3c62590ccd18ac6391c02507"
     },
     {
       "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
@@ -1233,99 +1327,6 @@
       "kind": "brief",
       "publishedAt": "2026-11-25T10:00:00Z",
       "changedAt": "2026-11-26T05:44:53Z"
-    },
-    {
-      "title": "『マリオカート ワールド』の無料アップデートが本日配信。いつものコースをアレンジした8つの新コースや、サバイバルの新ルートを追加。",
-      "category": "games",
-      "summary": "11월 25일 닌텐도 일본에서 공개한 업데이트 소식입니다.",
-      "date": "2026-11-25",
-      "sources": [
-        {
-          "label": "닌텐도 일본",
-          "url": "https://www.nintendo.com/jp/topics/article/8ec3b6ba-2029-401f-bdf5-c4822e96db09"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-25T01:09:07Z",
-      "changedAt": "2026-11-25T05:54:18Z"
-    },
-    {
-      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-      "category": "stocks",
-      "summary": "11월 25일 미국 연방준비제도에서 공개한 경제·금융 정책 소식입니다.",
-      "date": "2026-11-25",
-      "sources": [
-        {
-          "label": "미국 연방준비제도",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-24T19:00:00Z",
-      "changedAt": "2026-11-25T05:54:18Z",
-      "contentHash": "6a2e9a729218ccb45e14ecd16fedc78799cf05ed7154384dfd0689009ad62998"
-    },
-    {
-      "title": "[第229話]ジャンケットバンク",
-      "category": "comics",
-      "summary": "11월 25일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-11-25",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191257982514591"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-24T15:00:00Z",
-      "changedAt": "2026-11-25T05:54:18Z",
-      "contentHash": "074e32074277cafc80e255e6c33d6bec26613052416b92b629ae6bc8fa336dcb"
-    },
-    {
-      "title": "[187話]マリッジトキシン",
-      "category": "comics",
-      "summary": "11월 25일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-11-25",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191257982514573"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-24T15:00:00Z",
-      "changedAt": "2026-11-25T05:54:18Z",
-      "contentHash": "f0615d8ba24e00c94bf1ebb5415f7ba3f1b59a7a43044c34f4c1399abd94a7a8"
-    },
-    {
-      "title": "Media advisory - EU-Western Balkans summit of 25 November 2026",
-      "category": "world",
-      "summary": "11월 25일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
-      "date": "2026-11-25",
-      "sources": [
-        {
-          "label": "유럽연합 이사회",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/24/media-advisory-eu-western-balkans-summit-of-25-november-2026/"
-        }
-      ],
-      "kind": "brief",
-      "changedAt": "2026-11-25T05:54:18Z",
-      "contentHash": "b8f4079f475ab9514e47a75bd5aa2fdc0fdbe892c41ea4f11da73d6fe9a9a403"
-    },
-    {
-      "title": "Health and safety at work: 8 August to become European day of remembrance for victims of accidents at work",
-      "category": "world",
-      "summary": "11월 25일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
-      "date": "2026-11-25",
-      "sources": [
-        {
-          "label": "유럽연합 이사회",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/24/health-and-safety-at-work-8-august-to-become-european-day-of-remembrance-for-victims-of-accidents-at-work/"
-        }
-      ],
-      "kind": "brief",
-      "changedAt": "2026-11-25T05:54:18Z",
-      "contentHash": "ee2437fcab07e0a05c4f9693b501cbde95895f65e7994e47dddc1c9bf0d49149"
     }
   ]
 }
