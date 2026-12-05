@@ -1,6 +1,132 @@
 {
   "records": [
     {
+      "title": "ブック＆プレゼントキャンペーン実施中♪期間限定 dアニメストア独占配信記念！「CLAMP作品」特集",
+      "category": "anime",
+      "summary": "12월 5일 d애니메스토어에서 공개한 애니메이션 배급 소식입니다.",
+      "date": "2026-12-05",
+      "sources": [
+        {
+          "label": "d애니메스토어",
+          "url": "https://animestore.docomo.ne.jp/animestore/CP/CP00002168"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-05T03:00:00Z",
+      "contentHash": "8b42adcb312715033e8e7f48c405bd2c89e969925da3192a73bd578e0294f7df",
+      "changedAt": "2026-12-05T04:57:59Z"
+    },
+    {
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "category": "stocks",
+      "summary": "12월 5일 미국 연방준비제도에서 공개한 경제·금융 정책 소식입니다.",
+      "date": "2026-12-05",
+      "sources": [
+        {
+          "label": "미국 연방준비제도",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-04T21:30:00Z",
+      "contentHash": "18c2d4533d98bba004882468301833d74f872e74f32acbec6dcd804f0973be4b",
+      "changedAt": "2026-12-05T04:57:59Z"
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "category": "ai",
+      "summary": "12월 5일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
+      "date": "2026-12-05",
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/expanding-ai-access-california-government"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "contentHash": "27890fe0d2926ff9d0a3e6c5ddf876fcabd5c713dc19910ca5e0a0d8cb8d3810",
+      "changedAt": "2026-12-05T04:57:59Z"
+    },
+    {
+      "title": "【新着】『劇場版アニメ「CLOVER」』がdアニメストアにて独占配信開始！いつでも見放題で楽しめるこの機会にチェックしよう♪",
+      "category": "anime",
+      "summary": "12월 5일 d애니메스토어에서 공개한 출시·공개 소식입니다.",
+      "date": "2026-12-05",
+      "sources": [
+        {
+          "label": "d애니메스토어",
+          "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13810"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-04T15:00:00Z",
+      "contentHash": "e19714a7bd4424e8582d324144e36125063c21dff48bcc38caac984bee26e8e7",
+      "changedAt": "2026-12-05T04:57:59Z"
+    },
+    {
+      "title": "[第25歩目]あっ、悪魔ちゃん",
+      "category": "comics",
+      "summary": "12월 5일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-05",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258174207881"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-04T15:00:00Z",
+      "contentHash": "d90909397c1025561ebe2cd84940fa8a4f040dd8ad95f0f58e309328d7c120bc",
+      "changedAt": "2026-12-05T04:57:59Z"
+    },
+    {
+      "title": "[第6話]闇捨て穴",
+      "category": "comics",
+      "summary": "12월 5일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-05",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258174207852"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-04T15:00:00Z",
+      "contentHash": "73c9a501d7e025b071188fd9711f525e57fe4b845186b8679df1a010fa149397",
+      "changedAt": "2026-12-05T04:57:59Z"
+    },
+    {
+      "title": "Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation",
+      "category": "world",
+      "summary": "12월 5일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
+      "date": "2026-12-05",
+      "sources": [
+        {
+          "label": "유럽연합 이사회",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/"
+        }
+      ],
+      "kind": "brief",
+      "contentHash": "3fddf7319cc7fcd3ab07156a3de70168967a7759870fd9360b9ed5cc7d2749a6",
+      "changedAt": "2026-12-05T04:57:59Z"
+    },
+    {
+      "title": "Ukraine: Statement by the High Representative on behalf of the EU on Russia's continued attacks against civilians and civilian infrastructure in Ukraine",
+      "category": "world",
+      "summary": "12월 5일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
+      "date": "2026-12-05",
+      "sources": [
+        {
+          "label": "유럽연합 이사회",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/ukraine-statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-continued-attacks-against-civilians-and-civilian-infrastructure-in-ukraine/"
+        }
+      ],
+      "kind": "brief",
+      "contentHash": "20b8842cf737a223480ac307232e10b7d9492a5953bc3c79cef259bf2de60b5c",
+      "changedAt": "2026-12-05T04:57:59Z"
+    },
+    {
       "title": "Watch: ENHYPEN Takes 1st Win For “I Want You” On “Music Bank”; Performances By EXO-KASE, ONF, And More",
       "category": "idols",
       "summary": "12월 4일 Soompi에서 공개한 K-pop·음악 소식입니다.",
@@ -80,6 +206,22 @@
       "changedAt": "2026-12-04T11:53:11Z"
     },
     {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "category": "ai",
+      "summary": "12월 4일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "contentHash": "4b3b4a7cd63c051449992eb79e545fa32f8028776ba00cf8fd2b33e4f8c3aaf3",
+      "changedAt": "2026-12-05T04:57:59Z"
+    },
+    {
       "title": "[76話 前編]ONE PIECE学園",
       "category": "comics",
       "summary": "12월 4일 소년 점프+에서 공개한 만화 연재 소식입니다.",
@@ -92,8 +234,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-03T15:00:00Z",
-      "contentHash": "e8d4bcd7e6d658d5ee1a7c055fc5a9bd1662d77c1b3a1415265e39a9dc27c02f",
-      "changedAt": "2026-12-03T22:36:48Z"
+      "changedAt": "2026-12-03T22:36:48Z",
+      "contentHash": "e8d4bcd7e6d658d5ee1a7c055fc5a9bd1662d77c1b3a1415265e39a9dc27c02f"
     },
     {
       "title": "[第3話]ファイアーエムブレム 万紫千紅",
@@ -108,8 +250,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-03T15:00:00Z",
-      "contentHash": "7919a60430a65229088b32e2e0f69c83158482cccfa0eaba44a799d7ffc31bfb",
-      "changedAt": "2026-12-03T22:36:48Z"
+      "changedAt": "2026-12-03T22:36:48Z",
+      "contentHash": "7919a60430a65229088b32e2e0f69c83158482cccfa0eaba44a799d7ffc31bfb"
     },
     {
       "title": "Press briefing - Employment, Social Policy, Health and Consumer Affairs Council of 7 and 8 December 2026",
@@ -138,8 +280,8 @@
         }
       ],
       "kind": "brief",
-      "contentHash": "09f7ae379733c65d0fb950d1b7d82c28c916facf52763e9e55da56eddda5b6cf",
-      "changedAt": "2026-12-04T11:53:11Z"
+      "changedAt": "2026-12-04T11:53:11Z",
+      "contentHash": "09f7ae379733c65d0fb950d1b7d82c28c916facf52763e9e55da56eddda5b6cf"
     },
     {
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
@@ -170,8 +312,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-03T12:00:00Z",
-      "contentHash": "62d172455f4a88549905a69be88be3b450538d301609fba0dc411131b619abcb",
-      "changedAt": "2026-12-03T22:36:48Z"
+      "changedAt": "2026-12-03T22:36:48Z",
+      "contentHash": "62d172455f4a88549905a69be88be3b450538d301609fba0dc411131b619abcb"
     },
     {
       "title": "「PlayStation® Partner Awards 2026 Japan Asia」受賞タイトル発表！",
@@ -280,8 +422,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-02T15:00:00Z",
-      "contentHash": "88c4f31d5058bb89313894446489d17ec81263fd4613a83c85ec0917bc2f7b77",
-      "changedAt": "2026-12-02T18:54:06Z"
+      "changedAt": "2026-12-02T18:54:06Z",
+      "contentHash": "88c4f31d5058bb89313894446489d17ec81263fd4613a83c85ec0917bc2f7b77"
     },
     {
       "title": "[第149話]幼稚園WARS",
@@ -421,8 +563,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-01T21:00:00Z",
-      "contentHash": "be4eec3afb0f6bc83271fd96900af860687168686db53d029225bd8f78a44a42",
-      "changedAt": "2026-12-02T18:54:06Z"
+      "changedAt": "2026-12-02T18:54:06Z",
+      "contentHash": "be4eec3afb0f6bc83271fd96900af860687168686db53d029225bd8f78a44a42"
     },
     {
       "title": "OpenAI and AWS expand partnership at re:Invent",
@@ -1174,159 +1316,6 @@
       "titleKo": "PS플러스 12월 프리플레이 3タイトル 추가",
       "summaryKo": "PS플러스 12월 프리플레이에 『トニー・ホーク™ プロ・スケーター™ 3+4』『ドラゴンボール ゼノバース2』『BLEACH Rebirth of Souls』가 추가된다. 플레이스테이션 일본 블로그에 따르면, 12월에 3개의 신작이 프리플레이를 제공할 예정이다.",
       "whyKo": "12월에 3개의 신작이 프리플레이를 제공함으로써 플레이스테이션 사용자에게 새로운 게임을 경험할 기회를 제공"
-    },
-    {
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "category": "stocks",
-      "summary": "11월 26일 미국 연방준비제도에서 공개한 경제·금융 정책 소식입니다.",
-      "date": "2026-11-26",
-      "sources": [
-        {
-          "label": "미국 연방준비제도",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-25T20:00:00Z",
-      "changedAt": "2026-11-26T05:44:53Z",
-      "contentHash": "bf8002899a483ed7707f93cd52b4ff751db433f8b8f756c96c89d1e57a22f701",
-      "titleKo": "미국 연방준비제도, 소비자 신용 및 대여 거래에 적용되는 사실상 투명 신용 규정 한도 공고",
-      "summaryKo": "미국 연방준비제도는 소비자 신용 및 대여 거래에 적용되는 사실상 투명 신용 규정의 적용 한도를 발표했습니다. 이는 소비자 신용 및 대여 거래의 금액에 따라 해당 규정이 적용되는 여부를 결정하는 기준이 됩니다.",
-      "whyKo": "소비자 신용 및 대여 거래의 규제 기준이 변경됨으로써 소비자 보호 수준이 달라질 수 있음"
-    },
-    {
-      "title": "ATEEZ, NCT DREAM, RESCENE, A2O LITE, And ILLIT Top Circle Weekly Charts",
-      "category": "idols",
-      "summary": "11월 26일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-11-26",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1890842wpp/ateez-nct-dream-rescene-a2o-lite-and-illit-top-circle-weekly-charts"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-25T18:30:00Z",
-      "changedAt": "2026-11-26T05:44:53Z",
-      "contentHash": "a2702a32d61524f984c26606516e423577d9c87de152ded33e7c29af4429980f",
-      "titleKo": "ATEEZ, NCT DREAM, RESCENE, A2O LITE, ILLIT 주간 차트 상위권 차지",
-      "summaryKo": "주간 차트에서 ATEEZ, NCT DREAM, RESCENE, A2O LITE, ILLIT가 상위권을 차지했다. ATEEZ의 신작 에피소드 'GOLDEN HOUR : Part.6'이 물리적 앨범 차트에서 1, 2위를 차지했다. 이는 K-pop 엔터테인먼트 산업의 강력한 경쟁력을 보여준다.",
-      "whyKo": "ATEZ의 신작이 주간 차트 상위권을 차지하며 K-pop의 강력한 경쟁력을 보여준다."
-    },
-    {
-      "title": "[第148話]幼稚園WARS",
-      "category": "comics",
-      "summary": "11월 26일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-11-26",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191257982514665"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-25T15:00:00Z",
-      "changedAt": "2026-11-26T05:44:53Z",
-      "contentHash": "cceab76eca3c4b20e6ea9027b7ac18cf7e6bf545158aed986404c925034f99e7"
-    },
-    {
-      "title": "[第9話]七等星をみつけて",
-      "category": "comics",
-      "summary": "11월 26일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-11-26",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191257982514748"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-25T15:00:00Z",
-      "changedAt": "2026-11-26T05:44:53Z",
-      "contentHash": "5f022929219166035400b430867778f4abce962cf97097994a8f1857239a7f11"
-    },
-    {
-      "title": "Brussels declaration, 25 November 2026",
-      "category": "world",
-      "summary": "11월 26일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
-      "date": "2026-11-26",
-      "sources": [
-        {
-          "label": "유럽연합 이사회",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/25/brussels-declaration-25-november-2026/"
-        }
-      ],
-      "kind": "brief",
-      "changedAt": "2026-11-26T05:44:53Z",
-      "contentHash": "67261ebba62d0de5f90eafa4b2da8c55f1a6e929c76f44e6cf7f71ebb5fa5f65",
-      "titleKo": "브뤼세尔 선언, 2026년 11월 25일",
-      "summaryKo": "유럽연합과 서유럽 백록 지역의 정상회담이 2026년 11월 25일 브뤼세尔에서 개최되었다. 브뤼세尔 선언문은 아래에서 확인할 수 있다.",
-      "whyKo": "유럽연합과 서유럽 백록 지역 간의 협력 강화를 위한 정상회담이 개최되었다."
-    },
-    {
-      "title": "Remarks by President António Costa at the press conference following the EU-Western Balkans summit of 25 November 2026",
-      "category": "world",
-      "summary": "11월 26일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
-      "date": "2026-11-26",
-      "sources": [
-        {
-          "label": "유럽연합 이사회",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/25/remarks-by-president-antonio-costa-at-the-press-conference-following-the-eu-western-balkans-summit-of-25-november-2026/"
-        }
-      ],
-      "kind": "brief",
-      "changedAt": "2026-11-26T05:44:53Z",
-      "contentHash": "a43a17f0ec3b03433388d849a834a3ac8002ad78cf36ab42493cdbc397af934c",
-      "titleKo": "유럽연합 이사회, 11월 25일 서반도 회의 후 기자회견 연설",
-      "summaryKo": "유럽연합 이사장인 안토니오 코스타가 11월 25일 서반도 회의 후 기자회견을 열어 언급했다. 이 회의는 유럽연합과 서반도 국가 간의 협력 강화를 위한 것이었다.",
-      "whyKo": "유럽연합과 서반도 국가 간의 협력 강화를 위한 회의가 진행됨"
-    },
-    {
-      "title": "New JYP Boy Group oftheblue Stars In First Concept Photos For “out of the blue” Debut",
-      "category": "idols",
-      "summary": "11월 25일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-11-25",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1890757wpp/new-jyp-boy-group-oftheblue-stars-in-first-concept-photos-for-out-of-the-blue-debut"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-25T13:39:46Z",
-      "changedAt": "2026-11-26T05:44:53Z",
-      "contentHash": "f47f1c1eda0aae5187e37a6d0077991c5b52a794638d010bcd2922510c895d52"
-    },
-    {
-      "title": "Watch: TXT Takes 1st Win For “Angel Bite” On “Show Champion”",
-      "category": "idols",
-      "summary": "11월 25일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-11-25",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1890703wpp/watch-txt-takes-1st-win-for-angel-bite-on-show-champion"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-25T10:48:09Z",
-      "changedAt": "2026-11-26T05:44:53Z",
-      "contentHash": "69990af2ca0549b8c25a0090fe79ea6e2e1d21c34488d8313c5b62e23115ff65"
-    },
-    {
-      "title": "Card payments edge past cash in shops; euro area consumers want both",
-      "category": "stocks",
-      "summary": "11월 25일 유럽중앙은행에서 공개한 경제·금융 정책 소식입니다.",
-      "date": "2026-11-25",
-      "sources": [
-        {
-          "label": "유럽중앙은행",
-          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-25T10:00:00Z",
-      "changedAt": "2026-11-26T05:44:53Z"
     }
   ]
 }
