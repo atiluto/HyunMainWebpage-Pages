@@ -1,6 +1,86 @@
 {
   "records": [
     {
+      "title": "CORTIS, KATSEYE, And ILLIT Make TikTok’s Year-End Global Lists Of Top Artists And Songs Of 2026",
+      "category": "idols",
+      "summary": "12월 6일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-12-06",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1894132wpp/cortis-katseye-and-illit-make-tiktoks-year-end-global-lists-of-top-artists-and-songs-of-2026"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-06T02:44:29Z",
+      "contentHash": "d5a4f8736bdbf2338c48dccf5b7909eaca1d90cc16ef6aac57234c5e25b2c0e0",
+      "changedAt": "2026-12-06T04:38:23Z"
+    },
+    {
+      "title": "Watch: ILLIT Takes 5th Win For “You’re Under Arrest” On “Music Core”; Performances By EXO-KASE, Mark Lee, ENHYPEN, And More",
+      "category": "idols",
+      "summary": "12월 6일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-12-06",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1894108wpp/watch-illit-takes-5th-win-for-youre-under-arrest-on-music-core-performances-by-exo-kase-mark-lee-enhypen-and-more"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-06T00:24:20Z",
+      "contentHash": "c59e983a82531a1f6e1a76440e6fce96361c79d10443ef1abfb131769768c5e4",
+      "changedAt": "2026-12-06T04:38:23Z"
+    },
+    {
+      "title": "[イラスト9]ルノリータ",
+      "category": "comics",
+      "summary": "12월 6일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-06",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258174207988"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-05T15:00:00Z",
+      "contentHash": "62b4425e36361af285af8489387b6ac6e3d395c104983cc64951bfe29acdc1ca",
+      "changedAt": "2026-12-06T04:38:23Z"
+    },
+    {
+      "title": "[3話]ファンタズマリリィ",
+      "category": "comics",
+      "summary": "12월 6일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-06",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191257982514976"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-05T15:00:00Z",
+      "contentHash": "994844d0a4169dd21039f96b7b6028566d1ca705de2f287dc0391029c57a419c",
+      "changedAt": "2026-12-06T04:38:23Z"
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "category": "ai",
+      "summary": "12월 5일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
+      "date": "2026-12-05",
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-05T09:00:00Z",
+      "contentHash": "ba6a979b165b9c1605c1d7b14b5532c9e5aeafb8a1a17cb6df65c4539e91d142",
+      "changedAt": "2026-12-06T04:38:23Z"
+    },
+    {
       "title": "ブック＆プレゼントキャンペーン実施中♪期間限定 dアニメストア独占配信記念！「CLAMP作品」特集",
       "category": "anime",
       "summary": "12월 5일 d애니메스토어에서 공개한 애니메이션 배급 소식입니다.",
@@ -77,8 +157,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-04T15:00:00Z",
-      "contentHash": "d90909397c1025561ebe2cd84940fa8a4f040dd8ad95f0f58e309328d7c120bc",
-      "changedAt": "2026-12-05T04:57:59Z"
+      "changedAt": "2026-12-05T04:57:59Z",
+      "contentHash": "d90909397c1025561ebe2cd84940fa8a4f040dd8ad95f0f58e309328d7c120bc"
     },
     {
       "title": "[第6話]闇捨て穴",
@@ -93,8 +173,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-04T15:00:00Z",
-      "contentHash": "73c9a501d7e025b071188fd9711f525e57fe4b845186b8679df1a010fa149397",
-      "changedAt": "2026-12-05T04:57:59Z"
+      "changedAt": "2026-12-05T04:57:59Z",
+      "contentHash": "73c9a501d7e025b071188fd9711f525e57fe4b845186b8679df1a010fa149397"
     },
     {
       "title": "Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation",
@@ -139,8 +219,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-04T11:44:34Z",
-      "contentHash": "8b4ec090a81c1be76d5b57b8beb4df93f7e82af5cd5198c757c13b2b573520ee",
-      "changedAt": "2026-12-04T11:53:11Z"
+      "changedAt": "2026-12-04T11:53:11Z",
+      "contentHash": "8b4ec090a81c1be76d5b57b8beb4df93f7e82af5cd5198c757c13b2b573520ee"
     },
     {
       "title": "Girls’ Generation-TTS’s “Twinkle” Becomes Their 1st MV To Hit 100 Million Views",
@@ -155,8 +235,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-04T11:06:55Z",
-      "contentHash": "5965dd4ceecc4c9b509554084102a9cd47105683d12fdf61b66e2704a7fc51ff",
-      "changedAt": "2026-12-04T11:53:11Z"
+      "changedAt": "2026-12-04T11:53:11Z",
+      "contentHash": "5965dd4ceecc4c9b509554084102a9cd47105683d12fdf61b66e2704a7fc51ff"
     },
     {
       "title": "PlayStation Link™ワイヤレステクノロジーがさらに多くのゲーム周辺機器へ拡大",
@@ -296,8 +376,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-03T14:00:00Z",
-      "contentHash": "8306c9c2cfa9add3e53930befd8da611ef03b26cb71dac33be449aa6be0dbc5a",
-      "changedAt": "2026-12-03T22:36:48Z"
+      "changedAt": "2026-12-03T22:36:48Z",
+      "contentHash": "8306c9c2cfa9add3e53930befd8da611ef03b26cb71dac33be449aa6be0dbc5a"
     },
     {
       "title": "How we measure alignment",
@@ -1235,87 +1315,6 @@
       "kind": "brief",
       "changedAt": "2026-11-27T05:40:36Z",
       "contentHash": "494ce4774205b72de349c4653667cc4d560b2cb6b45f6579199dc9041aac5291"
-    },
-    {
-      "title": "European Council puts forward Pablo Hernández de Cos as next President of the European Central Bank",
-      "category": "world",
-      "summary": "11월 27일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
-      "date": "2026-11-27",
-      "sources": [
-        {
-          "label": "유럽연합 이사회",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/26/european-council-puts-forward-pablo-hernandez-de-cos-as-next-president-of-the-european-central-bank/"
-        }
-      ],
-      "kind": "brief",
-      "changedAt": "2026-11-27T05:40:36Z",
-      "contentHash": "151a41a946ced6db3dd190360e44aeb80e73c5dde1f4995e9c301d06b30832da"
-    },
-    {
-      "title": "Meeting of 28-29 October 2026",
-      "category": "stocks",
-      "summary": "11월 26일 유럽중앙은행에서 공개한 경제·금융 정책 소식입니다.",
-      "date": "2026-11-26",
-      "sources": [
-        {
-          "label": "유럽중앙은행",
-          "url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-26T12:30:00Z",
-      "changedAt": "2026-11-27T05:40:36Z"
-    },
-    {
-      "title": "41st Golden Disc Awards Announces 1st Artist Lineup",
-      "category": "idols",
-      "summary": "11월 26일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-11-26",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1891014wpp/41st-golden-disc-awards-announces-1st-artist-lineup"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-26T06:17:31Z",
-      "changedAt": "2026-11-27T05:40:36Z",
-      "contentHash": "d326b8d269941cdc37cc0b66869f08b4ad19e90ab4c18e6f65e9cd8b034e297b"
-    },
-    {
-      "title": "深層墜下アクションストラテジー 『Million Depth』Nintendo Switchパッケージ版 初回限定特典CD盤面デザイン&オリジナル店舗特典公開",
-      "category": "games",
-      "summary": "11월 26일 PLAYISM에서 공개한 일본 인디게임 소식입니다.",
-      "date": "2026-11-26",
-      "sources": [
-        {
-          "label": "PLAYISM",
-          "url": "https://playism.com/news/2026/1126/1725-2/"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-26T06:01:10Z",
-      "changedAt": "2026-11-27T05:40:36Z",
-      "contentHash": "9a40079d5c9b27ab3ba250c2aa2d312fe537e3775ba935830028ed3337257e3c"
-    },
-    {
-      "title": "PlayStation®Plus 12月のフリープレイに『トニー・ホーク™ プロ・スケーター™ 3+4』『ドラゴンボール ゼノバース2』『BLEACH Rebirth of Souls』の3タイトルが登場！",
-      "category": "games",
-      "summary": "11월 26일 PlayStation 일본 블로그에서 공개한 게임·서비스 소식입니다.",
-      "date": "2026-11-26",
-      "sources": [
-        {
-          "label": "PlayStation 일본 블로그",
-          "url": "https://blog.ja.playstation.com/2026/11/26/20261126-psplus-freeplay-o/"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-26T03:07:59Z",
-      "changedAt": "2026-11-26T05:44:53Z",
-      "contentHash": "1cbf9fbeccc0cbec9c6213340738c03720077d9597c767c38bff0604ed0a4528",
-      "titleKo": "PS플러스 12월 프리플레이 3タイトル 추가",
-      "summaryKo": "PS플러스 12월 프리플레이에 『トニー・ホーク™ プロ・スケーター™ 3+4』『ドラゴンボール ゼノバース2』『BLEACH Rebirth of Souls』가 추가된다. 플레이스테이션 일본 블로그에 따르면, 12월에 3개의 신작이 프리플레이를 제공할 예정이다.",
-      "whyKo": "12월에 3개의 신작이 프리플레이를 제공함으로써 플레이스테이션 사용자에게 새로운 게임을 경험할 기회를 제공"
     }
   ]
 }
