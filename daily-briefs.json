@@ -1,6 +1,146 @@
 {
   "records": [
     {
+      "title": "Philip R. Lane: Interview with Le Monde",
+      "category": "stocks",
+      "summary": "12월 8일 유럽중앙은행에서 공개한 경제·금융 정책 소식입니다.",
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "label": "유럽중앙은행",
+          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-08T07:30:00Z",
+      "changedAt": "2026-12-08T08:52:45Z"
+    },
+    {
+      "title": "『ファイアーエムブレム ヒーローズ』開発チームより、第11部開幕のお知らせ",
+      "category": "games",
+      "summary": "12월 8일 닌텐도 일본에서 공개한 게임·서비스 소식입니다.",
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "label": "닌텐도 일본",
+          "url": "https://www.nintendo.com/jp/topics/article/5a2d0043-ddd9-48ef-b3dd-a114a2b67719"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-08T07:02:13Z",
+      "changedAt": "2026-12-08T08:52:45Z"
+    },
+    {
+      "title": "NewJeans Announces Plans For 2-Member Album And Upcoming Solo Activities",
+      "category": "idols",
+      "summary": "12월 8일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1895059wpp/newjeans-announces-plans-for-2-member-album-and-upcoming-solo-activities"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-08T05:02:08Z",
+      "contentHash": "aa76f0efc2d0fbe0c9a250a087dc6b203e26aafb65d1685f55ad8062e611142b",
+      "changedAt": "2026-12-08T08:52:45Z"
+    },
+    {
+      "title": "焼きたてのパンと爽快アクションが織りなす冒険譚『Aeruta（アルタ）』が12月10日（木）発売！",
+      "category": "games",
+      "summary": "12월 8일 PlayStation 일본 블로그에서 공개한 출시·공개 소식입니다.",
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "label": "PlayStation 일본 블로그",
+          "url": "https://blog.ja.playstation.com/2026/12/08/20261208-aeruta-pre-launch-update-o/"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-08T03:00:00Z",
+      "contentHash": "6e09d3014bbe236174b574dee9a5226d1e4dca9ee08cecd0e8f033222a7b0437",
+      "changedAt": "2026-12-08T08:52:45Z"
+    },
+    {
+      "title": "BIGBANG’s “WE LIKE 2 PARTY” Becomes Their 16th Group MV To Hit 100 Million Views",
+      "category": "idols",
+      "summary": "12월 8일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1894965wpp/bigbangs-we-like-2-party-becomes-their-16th-group-mv-to-hit-100-million-views"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-08T03:00:00Z",
+      "contentHash": "b88bebf8960958863292c8c35dc8b7f1d71ce53096d82ffe09be11879ac6c2f9",
+      "changedAt": "2026-12-08T08:52:45Z"
+    },
+    {
+      "title": "[第255話]ダンダダン",
+      "category": "comics",
+      "summary": "12월 8일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258174208180"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-07T15:00:00Z",
+      "contentHash": "1943f0fb5450409113945372b2fd6876c5be7947ab2df6b2d1a256292d089909",
+      "changedAt": "2026-12-08T08:52:45Z"
+    },
+    {
+      "title": "[9話]スラップショットガールズ",
+      "category": "comics",
+      "summary": "12월 8일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258174208211"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-07T15:00:00Z",
+      "contentHash": "b7fa75e4bca2b47a761d9d192eac3a82f7017ea34471f3abea186b97cb9cd04e",
+      "changedAt": "2026-12-08T08:52:45Z"
+    },
+    {
+      "title": "Fight against illicit drugs: Council and Parliament agree on new rules for chemicals used to make illegal drugs",
+      "category": "world",
+      "summary": "12월 8일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "label": "유럽연합 이사회",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/fight-against-illicit-drugs-council-and-parliament-agree-on-new-rules-for-chemicals-used-to-make-illegal-drugs/"
+        }
+      ],
+      "kind": "brief",
+      "contentHash": "43f3a6cf02678d4dba4305d5ca7a8b536c21f6a3e788e4aebfee2473d8aa7d9c",
+      "changedAt": "2026-12-08T08:52:45Z"
+    },
+    {
+      "title": "Media advisory - Health Council of 8 December 2026",
+      "category": "world",
+      "summary": "12월 8일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "label": "유럽연합 이사회",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/07/media-advisory-health-council-of-8-december-2026/"
+        }
+      ],
+      "kind": "brief",
+      "contentHash": "e724be0da3de52da9d71253de9c6d3e8768afad4004de4980a494f5aaad85251",
+      "changedAt": "2026-12-08T08:52:45Z"
+    },
+    {
       "title": "【新着】『Rio RainbowGate!』がdアニメストアにて独占配信開始！いつでも見放題で楽しめるこの機会にチェックしよう♪",
       "category": "anime",
       "summary": "12월 7일 d애니메스토어에서 공개한 출시·공개 소식입니다.",
@@ -44,8 +184,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-07T01:07:55Z",
-      "contentHash": "45a1c019b26316c64504c66bd147dc8f6e7c954ee482caf9b6cd5879c56b50ee",
-      "changedAt": "2026-12-07T04:56:38Z"
+      "changedAt": "2026-12-07T04:56:38Z",
+      "contentHash": "45a1c019b26316c64504c66bd147dc8f6e7c954ee482caf9b6cd5879c56b50ee"
     },
     {
       "title": "『ファイアーエムブレム 万紫千紅 エキスパンション・パス』追加コンテンツ第2弾の配信が12月16日に決定。新たな仲間「アンナ」の加入やコラボアクセサリーが手に入る無料アップデートも同日配信。 ※本作の対象年齢は「15歳以上」です。",
@@ -75,8 +215,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-06T22:11:07Z",
-      "contentHash": "6355d510260d0b2efa2bfce92a9341522f90743bba7cec483f53bb8c984b1504",
-      "changedAt": "2026-12-07T04:56:38Z"
+      "changedAt": "2026-12-07T04:56:38Z",
+      "contentHash": "6355d510260d0b2efa2bfce92a9341522f90743bba7cec483f53bb8c984b1504"
     },
     {
       "title": "[第217話]ラーメン赤猫",
@@ -91,8 +231,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-06T15:00:00Z",
-      "contentHash": "909ed3641a9267f3dbfe54f157fab92d4f96e53f01c3be6b32c68758a240af3c",
-      "changedAt": "2026-12-07T04:56:38Z"
+      "changedAt": "2026-12-07T04:56:38Z",
+      "contentHash": "909ed3641a9267f3dbfe54f157fab92d4f96e53f01c3be6b32c68758a240af3c"
     },
     {
       "title": "[7話]のろのろぷくぷく",
@@ -107,8 +247,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-06T15:00:00Z",
-      "contentHash": "989fb6708d64722ff7307d25c0037bf11a9bb63cf1e690bcd94708d62fff9ed9",
-      "changedAt": "2026-12-07T04:56:38Z"
+      "changedAt": "2026-12-07T04:56:38Z",
+      "contentHash": "989fb6708d64722ff7307d25c0037bf11a9bb63cf1e690bcd94708d62fff9ed9"
     },
     {
       "title": "CORTIS, KATSEYE, And ILLIT Make TikTok’s Year-End Global Lists Of Top Artists And Songs Of 2026",
@@ -218,8 +358,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-05T03:00:00Z",
-      "contentHash": "8b42adcb312715033e8e7f48c405bd2c89e969925da3192a73bd578e0294f7df",
-      "changedAt": "2026-12-05T04:57:59Z"
+      "changedAt": "2026-12-05T04:57:59Z",
+      "contentHash": "8b42adcb312715033e8e7f48c405bd2c89e969925da3192a73bd578e0294f7df"
     },
     {
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
@@ -234,8 +374,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-04T21:30:00Z",
-      "contentHash": "18c2d4533d98bba004882468301833d74f872e74f32acbec6dcd804f0973be4b",
-      "changedAt": "2026-12-05T04:57:59Z"
+      "changedAt": "2026-12-05T04:57:59Z",
+      "contentHash": "18c2d4533d98bba004882468301833d74f872e74f32acbec6dcd804f0973be4b"
     },
     {
       "title": "Expanding AI access for California’s public servants",
@@ -250,8 +390,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-04T16:00:00Z",
-      "contentHash": "27890fe0d2926ff9d0a3e6c5ddf876fcabd5c713dc19910ca5e0a0d8cb8d3810",
-      "changedAt": "2026-12-05T04:57:59Z"
+      "changedAt": "2026-12-05T04:57:59Z",
+      "contentHash": "27890fe0d2926ff9d0a3e6c5ddf876fcabd5c713dc19910ca5e0a0d8cb8d3810"
     },
     {
       "title": "【新着】『劇場版アニメ「CLOVER」』がdアニメストアにて独占配信開始！いつでも見放題で楽しめるこの機会にチェックしよう♪",
@@ -266,8 +406,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-04T15:00:00Z",
-      "contentHash": "e19714a7bd4424e8582d324144e36125063c21dff48bcc38caac984bee26e8e7",
-      "changedAt": "2026-12-05T04:57:59Z"
+      "changedAt": "2026-12-05T04:57:59Z",
+      "contentHash": "e19714a7bd4424e8582d324144e36125063c21dff48bcc38caac984bee26e8e7"
     },
     {
       "title": "[第25歩目]あっ、悪魔ちゃん",
@@ -313,8 +453,8 @@
         }
       ],
       "kind": "brief",
-      "contentHash": "3fddf7319cc7fcd3ab07156a3de70168967a7759870fd9360b9ed5cc7d2749a6",
-      "changedAt": "2026-12-05T04:57:59Z"
+      "changedAt": "2026-12-05T04:57:59Z",
+      "contentHash": "3fddf7319cc7fcd3ab07156a3de70168967a7759870fd9360b9ed5cc7d2749a6"
     },
     {
       "title": "Ukraine: Statement by the High Representative on behalf of the EU on Russia's continued attacks against civilians and civilian infrastructure in Ukraine",
@@ -328,8 +468,8 @@
         }
       ],
       "kind": "brief",
-      "contentHash": "20b8842cf737a223480ac307232e10b7d9492a5953bc3c79cef259bf2de60b5c",
-      "changedAt": "2026-12-05T04:57:59Z"
+      "changedAt": "2026-12-05T04:57:59Z",
+      "contentHash": "20b8842cf737a223480ac307232e10b7d9492a5953bc3c79cef259bf2de60b5c"
     },
     {
       "title": "Watch: ENHYPEN Takes 1st Win For “I Want You” On “Music Bank”; Performances By EXO-KASE, ONF, And More",
@@ -376,8 +516,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-04T10:09:43Z",
-      "contentHash": "b3b0e0663de905599587e0e5228e7468c3357a09a8cb2de85cfb1e5bb9fce43a",
-      "changedAt": "2026-12-04T11:53:11Z"
+      "changedAt": "2026-12-04T11:53:11Z",
+      "contentHash": "b3b0e0663de905599587e0e5228e7468c3357a09a8cb2de85cfb1e5bb9fce43a"
     },
     {
       "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
@@ -407,8 +547,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-04T08:00:00Z",
-      "contentHash": "9d0af11b337e76920996277444d886d397d17e8c3b38cb651d616b538ff26835",
-      "changedAt": "2026-12-04T11:53:11Z"
+      "changedAt": "2026-12-04T11:53:11Z",
+      "contentHash": "9d0af11b337e76920996277444d886d397d17e8c3b38cb651d616b538ff26835"
     },
     {
       "title": "Sierra completes 3 months of work in 2 days with Codex",
@@ -1176,145 +1316,6 @@
       "publishedAt": "2026-11-28T15:00:00Z",
       "changedAt": "2026-11-29T04:19:07Z",
       "contentHash": "18863413d73d25a9ebe10979916934b40425b3918ff2de8576fe7f7e7a8e86f0"
-    },
-    {
-      "title": "[第14話]ルノリータ",
-      "category": "comics",
-      "summary": "11월 29일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-11-29",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191257982515028"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-28T15:00:00Z",
-      "changedAt": "2026-11-29T04:19:07Z",
-      "contentHash": "62b4425e36361af285af8489387b6ac6e3d395c104983cc64951bfe29acdc1ca"
-    },
-    {
-      "title": "Boris Vujčić: Interview with Kurier",
-      "category": "stocks",
-      "summary": "11월 28일 유럽중앙은행에서 공개한 경제·금융 정책 소식입니다.",
-      "date": "2026-11-28",
-      "sources": [
-        {
-          "label": "유럽중앙은행",
-          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-28T08:00:00Z",
-      "changedAt": "2026-11-29T04:19:07Z"
-    },
-    {
-      "title": "[第24歩目]あっ、悪魔ちゃん",
-      "category": "comics",
-      "summary": "11월 28일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-11-28",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191257982514901"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-27T15:00:00Z",
-      "changedAt": "2026-11-28T05:18:02Z",
-      "contentHash": "d90909397c1025561ebe2cd84940fa8a4f040dd8ad95f0f58e309328d7c120bc"
-    },
-    {
-      "title": "[第5話]闇捨て穴",
-      "category": "comics",
-      "summary": "11월 28일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-11-28",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191257982514886"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-27T15:00:00Z",
-      "changedAt": "2026-11-28T05:18:02Z",
-      "contentHash": "73c9a501d7e025b071188fd9711f525e57fe4b845186b8679df1a010fa149397"
-    },
-    {
-      "title": "Forward look: 30 November - 13 December 2026",
-      "category": "world",
-      "summary": "11월 28일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
-      "date": "2026-11-28",
-      "sources": [
-        {
-          "label": "유럽연합 이사회",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/forward-look-2026/"
-        }
-      ],
-      "kind": "brief",
-      "changedAt": "2026-11-28T05:18:02Z",
-      "contentHash": "7f9f551b7e096d719a8cf6a60e558d718b042032e6ddb502305851979a68d284"
-    },
-    {
-      "title": "Media advisory - Transport, Telecommunications and Energy Council (Transport and Telecommunications) of 30 November and 1 December 2026",
-      "category": "world",
-      "summary": "11월 28일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
-      "date": "2026-11-28",
-      "sources": [
-        {
-          "label": "유럽연합 이사회",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/media-advisory-transport-telecommunications-and-energy-council-transport-and-telecommunications-of-30-november-and-1-december-2026/"
-        }
-      ],
-      "kind": "brief",
-      "changedAt": "2026-11-28T05:18:02Z",
-      "contentHash": "e724be0da3de52da9d71253de9c6d3e8768afad4004de4980a494f5aaad85251"
-    },
-    {
-      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "category": "stocks",
-      "summary": "11월 27일 유럽중앙은행에서 공개한 경제·금융 정책 소식입니다.",
-      "date": "2026-11-27",
-      "sources": [
-        {
-          "label": "유럽중앙은행",
-          "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-27T14:00:00Z",
-      "changedAt": "2026-11-28T05:18:02Z"
-    },
-    {
-      "title": "Watch: TXT Takes 2nd Win For “Angel Bite” On “Music Bank”; Performances By Nayeon, ENHYPEN, And More",
-      "category": "idols",
-      "summary": "11월 27일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-11-27",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1891451wpp/watch-txt-takes-2nd-win-for-angel-bite-on-music-bank-performances-by-nayeon-enhypen-and-more"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-27T11:13:06Z",
-      "changedAt": "2026-11-28T05:18:02Z",
-      "contentHash": "2cbe7f6465804dee5bb27d772727e2a7dca8195c9e52ae6160724cb30b8bfd83"
-    },
-    {
-      "title": "ECB Consumer Expectations Survey results – October 2026",
-      "category": "stocks",
-      "summary": "11월 27일 유럽중앙은행에서 공개한 경제·금융 정책 소식입니다.",
-      "date": "2026-11-27",
-      "sources": [
-        {
-          "label": "유럽중앙은행",
-          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-27T09:00:00Z",
-      "changedAt": "2026-11-28T05:18:02Z"
     }
   ]
 }
