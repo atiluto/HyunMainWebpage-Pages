@@ -1,6 +1,165 @@
 {
   "records": [
     {
+      "title": "『進撃の巨人３』明日12月10日発売！ 物語を最後まで収録し立体機動アクションも進化した集大成【特集第2回】",
+      "category": "games",
+      "summary": "12월 9일 PlayStation 일본 블로그에서 공개한 출시·공개 소식입니다.",
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "label": "PlayStation 일본 블로그",
+          "url": "https://blog.ja.playstation.com/2026/12/09/20261209-shingeki3-launch-reminder-s/"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-09T03:30:00Z",
+      "contentHash": "1fba0fddeca0d7badb7fc9de336fccdd6324bb2288df97ba486fdc3474ccf97b",
+      "changedAt": "2026-12-09T08:19:16Z"
+    },
+    {
+      "title": "『レイトン教授と蒸気の新世界』明日12月10日発売！ 発明の町でシリーズ最多のナゾトキに挑戦",
+      "category": "games",
+      "summary": "12월 9일 PlayStation 일본 블로그에서 공개한 출시·공개 소식입니다.",
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "label": "PlayStation 일본 블로그",
+          "url": "https://blog.ja.playstation.com/2026/12/09/20261209-layton-launch-reminder-s/"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-09T03:00:00Z",
+      "contentHash": "9c05e42e0d7257c3cc3027c0b9921b8cf315e7040a91076148b1aaa382e5fc9b",
+      "changedAt": "2026-12-09T08:19:16Z"
+    },
+    {
+      "title": "上質な素材と美しいシルエット。新しいダウンが誕生。 ユニクロと Theory が生み出す、都会的で洗練されたダウン2027 年 1 月 1 日（金）より発売",
+      "category": "fashion",
+      "summary": "12월 9일 유니클로 일본에서 공개한 출시·공개 소식입니다.",
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "label": "유니클로 일본",
+          "url": "https://www.uniqlo.com/jp/ja/contents/corp/press-release/2026/12/_theory_2027_1_1.html"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-09T02:00:00Z",
+      "contentHash": "455eb04f0d51cd866a5887f3cee8a1bfdc83ddcb5de66e651ffe5b142bc9bf38",
+      "changedAt": "2026-12-09T08:19:16Z"
+    },
+    {
+      "title": "BTS’s 2026 Tour Breaks All-Time Record For Highest Year-End Gross In Billboard Boxscore History",
+      "category": "idols",
+      "summary": "12월 9일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1895391wpp/btss-2026-tour-breaks-all-time-record-for-highest-year-end-gross-in-billboard-boxscore-history"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-08T20:55:00Z",
+      "contentHash": "cb4458fd39c489cec084f87d57ca96f4a4f502e5b5ea8a28d688997ca74c98aa",
+      "changedAt": "2026-12-09T08:19:16Z"
+    },
+    {
+      "title": "BABYMONSTER, SEVENTEEN’s JxJ, And PLAVE Earn RIAJ Gold Certifications In Japan",
+      "category": "idols",
+      "summary": "12월 9일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1895356wpp/babymonster-seventeens-jxj-and-plave-earn-riaj-gold-certifications-in-japan"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-08T20:15:00Z",
+      "contentHash": "4685affa7491ce63adba90672491153895aa0d0e9d0d3ac5d65e98bf4201f3ad",
+      "changedAt": "2026-12-09T08:19:16Z"
+    },
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "category": "ai",
+      "summary": "12월 9일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/vulnerability-response-with-ai"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-08T18:00:00Z",
+      "contentHash": "484281d2d32887c1eaa7939b9b78a17b8be280df188eb959cdb0694e06760018",
+      "changedAt": "2026-12-09T08:19:16Z"
+    },
+    {
+      "title": "[130話]エクソシストを堕とせない",
+      "category": "comics",
+      "summary": "12월 9일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258174208326"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-08T15:00:00Z",
+      "contentHash": "2f12f305bb26e6f93ff939a6e5976aa8b5750a63c0b8c977c701f61f8ef8426c",
+      "changedAt": "2026-12-09T08:19:16Z"
+    },
+    {
+      "title": "[第231話]ジャンケットバンク",
+      "category": "comics",
+      "summary": "12월 9일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258174208349"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-08T15:00:00Z",
+      "contentHash": "074e32074277cafc80e255e6c33d6bec26613052416b92b629ae6bc8fa336dcb",
+      "changedAt": "2026-12-09T08:19:16Z"
+    },
+    {
+      "title": "Council agrees targeted changes to simplify fisheries and aquaculture funding and support fleet modernisation",
+      "category": "world",
+      "summary": "12월 9일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "label": "유럽연합 이사회",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/council-agrees-targeted-changes-to-simplify-fisheries-and-aquaculture-funding-and-support-fleet-modernisation/"
+        }
+      ],
+      "kind": "brief",
+      "contentHash": "a373556c809a80386b7b8d8935ea4cefa8d66e60d8f77e114b528f9909c78dae",
+      "changedAt": "2026-12-09T08:19:16Z"
+    },
+    {
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "category": "ai",
+      "summary": "12월 8일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-08T08:00:00Z",
+      "contentHash": "d51275c2378dfc0d15f1149aca83bdec017aefecf56d61c6edd2d80d2b01fe5f",
+      "changedAt": "2026-12-09T08:19:16Z"
+    },
+    {
       "title": "Philip R. Lane: Interview with Le Monde",
       "category": "stocks",
       "summary": "12월 8일 유럽중앙은행에서 공개한 경제·금융 정책 소식입니다.",
@@ -43,8 +202,24 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-08T05:02:08Z",
-      "contentHash": "aa76f0efc2d0fbe0c9a250a087dc6b203e26aafb65d1685f55ad8062e611142b",
-      "changedAt": "2026-12-08T08:52:45Z"
+      "changedAt": "2026-12-08T08:52:45Z",
+      "contentHash": "aa76f0efc2d0fbe0c9a250a087dc6b203e26aafb65d1685f55ad8062e611142b"
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "category": "ai",
+      "summary": "12월 8일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/millennium-expands-openai-access"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-08T05:00:00Z",
+      "contentHash": "5cd6d5103503d22c90384f078148aea149fa3f97d4c0f58b4f7052042810a2e3",
+      "changedAt": "2026-12-09T08:19:16Z"
     },
     {
       "title": "焼きたてのパンと爽快アクションが織りなす冒険譚『Aeruta（アルタ）』が12月10日（木）発売！",
@@ -59,8 +234,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-08T03:00:00Z",
-      "contentHash": "6e09d3014bbe236174b574dee9a5226d1e4dca9ee08cecd0e8f033222a7b0437",
-      "changedAt": "2026-12-08T08:52:45Z"
+      "changedAt": "2026-12-08T08:52:45Z",
+      "contentHash": "6e09d3014bbe236174b574dee9a5226d1e4dca9ee08cecd0e8f033222a7b0437"
     },
     {
       "title": "BIGBANG’s “WE LIKE 2 PARTY” Becomes Their 16th Group MV To Hit 100 Million Views",
@@ -75,8 +250,24 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-08T03:00:00Z",
-      "contentHash": "b88bebf8960958863292c8c35dc8b7f1d71ce53096d82ffe09be11879ac6c2f9",
-      "changedAt": "2026-12-08T08:52:45Z"
+      "changedAt": "2026-12-08T08:52:45Z",
+      "contentHash": "b88bebf8960958863292c8c35dc8b7f1d71ce53096d82ffe09be11879ac6c2f9"
+    },
+    {
+      "title": "ANTS is available for trading!",
+      "category": "crypto",
+      "summary": "12월 8일 Kraken에서 공개한 디지털 자산 상장 소식입니다.",
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "label": "Kraken",
+          "url": "https://blog.kraken.com/product/asset-listings/ants-is-available-for-trading"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "contentHash": "8d0209aa46ab3719fd678f1d91c33c78f40975810e82f1f837de0323c7e597b7",
+      "changedAt": "2026-12-09T08:19:16Z"
     },
     {
       "title": "[第255話]ダンダダン",
@@ -91,8 +282,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-07T15:00:00Z",
-      "contentHash": "1943f0fb5450409113945372b2fd6876c5be7947ab2df6b2d1a256292d089909",
-      "changedAt": "2026-12-08T08:52:45Z"
+      "changedAt": "2026-12-08T08:52:45Z",
+      "contentHash": "1943f0fb5450409113945372b2fd6876c5be7947ab2df6b2d1a256292d089909"
     },
     {
       "title": "[9話]スラップショットガールズ",
@@ -107,8 +298,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-07T15:00:00Z",
-      "contentHash": "b7fa75e4bca2b47a761d9d192eac3a82f7017ea34471f3abea186b97cb9cd04e",
-      "changedAt": "2026-12-08T08:52:45Z"
+      "changedAt": "2026-12-08T08:52:45Z",
+      "contentHash": "b7fa75e4bca2b47a761d9d192eac3a82f7017ea34471f3abea186b97cb9cd04e"
     },
     {
       "title": "Fight against illicit drugs: Council and Parliament agree on new rules for chemicals used to make illegal drugs",
@@ -122,8 +313,8 @@
         }
       ],
       "kind": "brief",
-      "contentHash": "43f3a6cf02678d4dba4305d5ca7a8b536c21f6a3e788e4aebfee2473d8aa7d9c",
-      "changedAt": "2026-12-08T08:52:45Z"
+      "changedAt": "2026-12-08T08:52:45Z",
+      "contentHash": "43f3a6cf02678d4dba4305d5ca7a8b536c21f6a3e788e4aebfee2473d8aa7d9c"
     },
     {
       "title": "Media advisory - Health Council of 8 December 2026",
@@ -137,8 +328,23 @@
         }
       ],
       "kind": "brief",
-      "contentHash": "e724be0da3de52da9d71253de9c6d3e8768afad4004de4980a494f5aaad85251",
-      "changedAt": "2026-12-08T08:52:45Z"
+      "changedAt": "2026-12-08T08:52:45Z",
+      "contentHash": "e724be0da3de52da9d71253de9c6d3e8768afad4004de4980a494f5aaad85251"
+    },
+    {
+      "title": "PQAI #2: Cryptographic War Mode",
+      "category": "crypto",
+      "summary": "12월 8일 이더리움 재단에서 공개한 이더리움 생태계 소식입니다.",
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "label": "이더리움 재단",
+          "url": "https://blog.ethereum.org/en/2026/12/08/pqai-2"
+        }
+      ],
+      "kind": "brief",
+      "contentHash": "60491ae07ccbd28fc5348d428abe9dbc026a05b23a6dc24550ef4c3eb8b79eac",
+      "changedAt": "2026-12-09T08:19:16Z"
     },
     {
       "title": "【新着】『Rio RainbowGate!』がdアニメストアにて独占配信開始！いつでも見放題で楽しめるこの機会にチェックしよう♪",
@@ -326,8 +532,8 @@
         }
       ],
       "kind": "brief",
-      "contentHash": "bfd53be979f43d7aa72987b4501229ce357c2c99f071b917ed97daa4e341a391",
-      "changedAt": "2026-12-07T04:56:38Z"
+      "changedAt": "2026-12-07T04:56:38Z",
+      "contentHash": "bfd53be979f43d7aa72987b4501229ce357c2c99f071b917ed97daa4e341a391"
     },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -342,8 +548,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-05T09:00:00Z",
-      "contentHash": "ba6a979b165b9c1605c1d7b14b5532c9e5aeafb8a1a17cb6df65c4539e91d142",
-      "changedAt": "2026-12-06T04:38:23Z"
+      "changedAt": "2026-12-06T04:38:23Z",
+      "contentHash": "ba6a979b165b9c1605c1d7b14b5532c9e5aeafb8a1a17cb6df65c4539e91d142"
     },
     {
       "title": "ブック＆プレゼントキャンペーン実施中♪期間限定 dアニメストア独占配信記念！「CLAMP作品」特集",
@@ -1113,209 +1319,6 @@
       "kind": "brief",
       "changedAt": "2026-12-01T12:43:46Z",
       "contentHash": "4ae916ca2388931c9c90ea3f821c4144d5e7223a672a8876dbde7586403ec56b"
-    },
-    {
-      "title": "Keynote speech by the President of the Eurogroup, Kyriakos Pierrakakis, at London Business School, 30 November 2026",
-      "category": "world",
-      "summary": "12월 1일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
-      "date": "2026-12-01",
-      "sources": [
-        {
-          "label": "유럽연합 이사회",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/keynote-speech-by-the-president-of-the-eurogroup-kyriakos-pierrakakis-at-london-business-school-30-november-2026/"
-        }
-      ],
-      "kind": "brief",
-      "changedAt": "2026-12-01T12:43:46Z",
-      "contentHash": "85a125770e3c7573a36a4f9a1c0298e5a1840730ada78e2a719d92d95a6f14d6"
-    },
-    {
-      "title": "Glamsterdam Hoodi Testnet Reschedule",
-      "category": "crypto",
-      "summary": "12월 1일 이더리움 재단에서 공개한 이더리움 생태계 소식입니다.",
-      "date": "2026-12-01",
-      "sources": [
-        {
-          "label": "이더리움 재단",
-          "url": "https://blog.ethereum.org/en/2026/12/01/glamsterdam-hoodi-reschedule"
-        }
-      ],
-      "kind": "brief",
-      "changedAt": "2026-12-02T18:54:06Z",
-      "contentHash": "256a94ee3d1bfb2f15be035aa6f638e2d3aaa66c3c62590ccd18ac6391c02507"
-    },
-    {
-      "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-      "category": "stocks",
-      "summary": "11월 30일 유럽중앙은행에서 공개한 경제·금융 정책 소식입니다.",
-      "date": "2026-11-30",
-      "sources": [
-        {
-          "label": "유럽중앙은행",
-          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-30T14:30:00Z",
-      "changedAt": "2026-12-01T12:43:46Z"
-    },
-    {
-      "title": "Piero Cipollone: Interview with The Asian Banker",
-      "category": "stocks",
-      "summary": "11월 30일 유럽중앙은행에서 공개한 경제·금융 정책 소식입니다.",
-      "date": "2026-11-30",
-      "sources": [
-        {
-          "label": "유럽중앙은행",
-          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-30T10:00:00Z",
-      "changedAt": "2026-12-01T12:43:46Z"
-    },
-    {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "category": "ai",
-      "summary": "11월 30일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
-      "date": "2026-11-30",
-      "sources": [
-        {
-          "label": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/netomi-2026"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-30T08:00:00Z",
-      "changedAt": "2026-12-01T12:43:46Z",
-      "contentHash": "3f7039387482e1279f2592eb514bd480ace47c1bc5756003ac5bea613253fb78"
-    },
-    {
-      "title": "Stray Kids’ “DIVINE” Becomes Their 22nd Full-Group MV To Surpass 100 Million Views",
-      "category": "idols",
-      "summary": "11월 30일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-11-30",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1891903wpp/stray-kids-divine-becomes-their-22nd-full-group-mv-to-surpass-100-million-views"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-30T01:47:16Z",
-      "changedAt": "2026-11-30T04:51:35Z",
-      "contentHash": "5416f1bce85009f566fcf5df88becbd722519849bb01a3cc4dfa425bc965b774"
-    },
-    {
-      "title": "People must remain in control of the future",
-      "category": "ai",
-      "summary": "11월 30일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
-      "date": "2026-11-30",
-      "sources": [
-        {
-          "label": "OpenAI",
-          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "changedAt": "2026-12-01T12:43:46Z",
-      "contentHash": "0e1ff54421784b494feccc9658b0d63bb9b464896c1514819436ed0a58f713d5"
-    },
-    {
-      "title": "TXT’s “PERFECT STORM” Debuts In Top 3 Of Billboard 200",
-      "category": "idols",
-      "summary": "11월 30일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-11-30",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1891876wpp/txts-perfect-storm-debuts-in-top-3-of-billboard-200"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-29T22:18:47Z",
-      "changedAt": "2026-11-30T04:51:35Z",
-      "contentHash": "ccb94f21f91e698d5162913522b0d850f985680f90de4bf85d7bc2cd0c5e7c12"
-    },
-    {
-      "title": "[第216話]ラーメン赤猫",
-      "category": "comics",
-      "summary": "11월 30일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-11-30",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191258174207195"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-29T15:00:00Z",
-      "changedAt": "2026-11-30T04:51:35Z",
-      "contentHash": "909ed3641a9267f3dbfe54f157fab92d4f96e53f01c3be6b32c68758a240af3c"
-    },
-    {
-      "title": "[11話]魔寄りの学校",
-      "category": "comics",
-      "summary": "11월 30일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-11-30",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191258174207256"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-29T15:00:00Z",
-      "changedAt": "2026-11-30T04:51:35Z",
-      "contentHash": "c82db851b4f65d2f5191c3ee1db675a9a5d6fb7d860c9a02ea5ea57fd3efa318"
-    },
-    {
-      "title": "テレビ放送開始から31周年 アニメの歴史を変えた革命作 エヴァンゲリオン 12月18日（金）より 『ヱヴァンゲリヲン新劇場版』シリーズ4作品が Netflix世界配信スタート！ TVシリーズと劇場版の全アニメ作品が結集！",
-      "category": "anime",
-      "summary": "11월 30일 Netflix 일본 뉴스룸에서 공개한 애니메이션 소식입니다.",
-      "date": "2026-11-30",
-      "sources": [
-        {
-          "label": "Netflix 일본 뉴스룸",
-          "url": "https://about.netflix.com/ja/news/all-four-films-in-evangelion-new-theatrical-edition-series-to-be-available-on-netflix-from-december-18-2026-complete-evangelion-tv-and-film-series-will-be-on-netflix-as-franchise-just-commemorated-its-31st-anniversary"
-        }
-      ],
-      "kind": "brief",
-      "changedAt": "2026-12-01T12:43:46Z",
-      "contentHash": "810adff434f624fd4141fc6dd2141db48ec8f7c9d75a2413a86e2a243b36aeb6"
-    },
-    {
-      "title": "Watch: TXT Takes 3rd Win For “Angel Bite” On “Music Core”; Performances By ENHYPEN, TWICE’s Nayeon, And More",
-      "category": "idols",
-      "summary": "11월 29일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-11-29",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1891643wpp/watch-txt-takes-3rd-win-for-angel-bite-on-music-core-performances-by-enhypen-twices-nayeon-and-more"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-29T02:08:00Z",
-      "changedAt": "2026-11-29T04:19:07Z",
-      "contentHash": "6203ddb3bc1388ec805480311fc78c4e6cf2562d38d612aa0f573a65974c55fc"
-    },
-    {
-      "title": "[第177話]僕の武器は攻撃力１の針しかない",
-      "category": "comics",
-      "summary": "11월 29일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-11-29",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191257982515014"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-28T15:00:00Z",
-      "changedAt": "2026-11-29T04:19:07Z",
-      "contentHash": "18863413d73d25a9ebe10979916934b40425b3918ff2de8576fe7f7e7a8e86f0"
     }
   ]
 }
