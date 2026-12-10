@@ -1,6 +1,234 @@
 {
   "records": [
     {
+      "title": "『Pikmin Bloom』の新モード「ひみつの洞窟」をご紹介。",
+      "category": "games",
+      "summary": "12월 10일 닌텐도 일본에서 공개한 게임·서비스 소식입니다.",
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "label": "닌텐도 일본",
+          "url": "https://www.nintendo.com/jp/topics/article/5895e68b-4ab1-4811-8c7e-0332b9864e88"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-10T07:02:30Z",
+      "changedAt": "2026-12-10T11:51:41Z",
+      "titleKo": "피크민 블룸 신 모드 '비밀의 채굴지' 공개",
+      "summaryKo": "닌텐도 일본이 게임『Pikmin Bloom』에 새로운 모드 '비밀의 채굴지'를 추가했다. 이 모드는 게임의 재미를 높이기 위해 추가된 특별한 콘텐츠로, 플레이어에게 새로운 도전과 재미를 제공할 예정이다.",
+      "whyKo": "새로운 모드가 게임의 재미를 강화하여 플레이어의 관심을 끌 수 있다."
+    },
+    {
+      "title": "Frank Elderson: Interview with Milano Finanza",
+      "category": "stocks",
+      "summary": "12월 10일 유럽중앙은행에서 공개한 경제·금융 정책 소식입니다.",
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "label": "유럽중앙은행",
+          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-10T07:00:00Z",
+      "changedAt": "2026-12-10T11:51:41Z",
+      "titleKo": "유럽중앙은행, 마일리오 피나자나 인터뷰 발표",
+      "summaryKo": "유럽중앙은행이 마일리오 피나자나와의 인터뷰를 발표했습니다. 이 인터뷰는 유럽 경제 상황과 재정 정책에 대한 논의를 담고 있습니다. 피나자나는 유럽 경제의 미래 전망과 관련된 주요 이슈를 다루고 있습니다.",
+      "whyKo": "유럽중앙은행이 경제 전망과 정책에 대한 중요한 인터뷰를 발표함으로써 시장의 주목을 끌고 있다."
+    },
+    {
+      "title": "PS5®ProとPS Portalが対象！ PlayStation®延長保証サービス「＋6か月キャンペーン」開催中！",
+      "category": "games",
+      "summary": "12월 10일 PlayStation 일본 블로그에서 공개한 게임·서비스 소식입니다.",
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "label": "PlayStation 일본 블로그",
+          "url": "https://blog.ja.playstation.com/2026/12/10/20261210-ps5-psportal-repairs-extended-warranty-service-s/"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-10T04:00:00Z",
+      "contentHash": "2d038321d949b4c2b3f83ffce6a8722837ab239c20d0e50057f1c1ee14416922",
+      "changedAt": "2026-12-10T11:51:41Z",
+      "titleKo": "PS5 Pro와 PS Portal 대상으로 보증 기간 연장 캠페인 진행",
+      "summaryKo": "PlayStation의 보증 서비스가 PS5 Pro와 PS Portal에 적용되며, 2027년 1월 29일까지 6개월 추가 보증 제공. 정상 사용 시 고장 발생 시 무료 수리 또는 교체 서비스 제공.",
+      "whyKo": "PS5 Pro 및 PS Portal 사용자는 6개월 추가 보증을 받을 수 있어 소비자 혜택 확대"
+    },
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "category": "stocks",
+      "summary": "12월 10일 미국 연방준비제도에서 공개한 경제·금융 정책 소식입니다.",
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "label": "미국 연방준비제도",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-09T19:00:00Z",
+      "contentHash": "08600faaa1aa24c58ff36f849d3eda66adceb0bef62f00e74aece293cfbc1b18",
+      "changedAt": "2026-12-10T11:51:41Z",
+      "titleKo": "미국 연방준비제도 FOMC 성명 발표",
+      "summaryKo": "미국 연방준비제도는 FOMC 성명을 발표했다. 이 성명은 경제 상황과 향후 정책 방향에 대한 정보를 제공하며, 시장의 기대와 반응에 영향을 줄 수 있다.",
+      "whyKo": "FOMC 성명은 시장의 기대와 금리 정책 방향에 직접적인 영향을 미친다."
+    },
+    {
+      "title": "BTS, Jennie, And Lisa Make Rolling Stone’s “The 100 Best Songs Of 2026” List",
+      "category": "idols",
+      "summary": "12월 10일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1895789wpp/bts-jennie-and-lisa-make-rolling-stones-the-100-best-songs-of-2026-list"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-09T18:55:00Z",
+      "contentHash": "64e137518ce857e3d4790884c3d46c807a36360b3139cedd1b382c205d1926eb",
+      "changedAt": "2026-12-10T11:51:41Z"
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "category": "ai",
+      "summary": "12월 10일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-09T18:00:00Z",
+      "contentHash": "62c7221dcc1c4de2cbc55751251b81d4275416056e1260a3a8270346823e7360",
+      "changedAt": "2026-12-10T11:51:41Z",
+      "titleKo": "OpenAI와 Moonshot, 폭력 피해 방지 위한 조치 강화",
+      "summaryKo": "OpenAI와 Moonshot이 ChatGPT의 보안을 강화해 대화 중 경고 메시지와 임시 계정 일시 중지 기능을 도입해 폭력 피해를 방지하기 위한 조치를 강화했다.",
+      "whyKo": "폭력 피해 예방을 위한 기능 강화로 사용자 보호 수준이 높아졌다."
+    },
+    {
+      "title": "BESTie, ENHYPEN, ATEEZ, ILLIT, And MEOMURU Top Circle Weekly Charts",
+      "category": "idols",
+      "summary": "12월 10일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1895800wpp/bestie-enhypen-ateez-illit-and-meomuru-top-circle-weekly-charts"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-09T17:32:00Z",
+      "contentHash": "73fdb46fe567dfd563b5ffce0169590a1453789e858862304428088207e15fff",
+      "changedAt": "2026-12-10T11:51:41Z"
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "category": "ai",
+      "summary": "12월 10일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-09T16:00:00Z",
+      "contentHash": "1eae5514da3bc0fe047ebd1d3d0e5bcfd13fb190d65ed358c197e0131ed1caa9",
+      "changedAt": "2026-12-10T11:51:41Z",
+      "titleKo": "Mazda, OpenAI, Astra로 자동차 디자인 혁신",
+      "summaryKo": "Mazda와 OpenAI는 AI 기반의 Astra를 통해 자동차 디자인을 재정의하고, 충돌 부품 테스트 및 공기역학 개선을 위한 시뮬레이션을 활용하고 있다. 이는 미래 연구에 기여할 수 있는 기술 개발을 촉진할 것으로 기대된다.",
+      "whyKo": "AI 기반 시뮬레이션을 통해 자동차 디자인의 효율성과 안전성 향상이 기대된다."
+    },
+    {
+      "title": "[第150話]幼稚園WARS",
+      "category": "comics",
+      "summary": "12월 10일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258174208495"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-09T15:00:00Z",
+      "contentHash": "cceab76eca3c4b20e6ea9027b7ac18cf7e6bf545158aed986404c925034f99e7",
+      "changedAt": "2026-12-10T11:51:41Z"
+    },
+    {
+      "title": "[第10話]七等星をみつけて",
+      "category": "comics",
+      "summary": "12월 10일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258174208578"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-09T15:00:00Z",
+      "contentHash": "5f022929219166035400b430867778f4abce962cf97097994a8f1857239a7f11",
+      "changedAt": "2026-12-10T11:51:41Z"
+    },
+    {
+      "title": "Affordable electricity: Council agrees position on network charges",
+      "category": "world",
+      "summary": "12월 10일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "label": "유럽연합 이사회",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/affordable-electricity-council-agrees-position-on-network-charges/"
+        }
+      ],
+      "kind": "brief",
+      "contentHash": "ec34e1e74d4f47a0ee94c461158dd84877f451f2347baeb2cff172816743f221",
+      "changedAt": "2026-12-10T11:51:41Z",
+      "titleKo": "공정한 전기요금 논의에 합의",
+      "summaryKo": "유럽연합 이사회는 전력망 요금 규제에 대한 협상 입장을 합의했다. 이는 시스템 비용 절감과 전기화, 디지털화 촉진을 목표로 한다.",
+      "whyKo": "전력망 요금 규제가 시스템 비용 절감과 전기화 촉진을 위한 합의를 이끌어낸다."
+    },
+    {
+      "title": "Organic farming: Council adopts updated rules to simplify requirements and support EU producers",
+      "category": "world",
+      "summary": "12월 10일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "label": "유럽연합 이사회",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/organic-farming-council-adopts-updated-rules-to-simplify-requirements-and-support-eu-producers/"
+        }
+      ],
+      "kind": "brief",
+      "contentHash": "40e05e56cc4317709c69316a3f4a2fb02fee8e6d0b1c6ba0894523d9a71ae732",
+      "changedAt": "2026-12-10T11:51:41Z",
+      "titleKo": "유럽연합, 유기농업 규제 갱신으로 생산·판매 간소화",
+      "summaryKo": "유럽연합 이사회가 유기농산품의 생산, 라벨링, 인증 및 거래에 대한 규칙을 갱신해 간소화하고, 유럽 내 유기농업 생산자의 경쟁력을 높이기 위해 고부가가치를 유지하며 소비자 신뢰를 유지하려는 목적이다.",
+      "whyKo": "유기농업 생산자의 경쟁력 강화와 소비자 신뢰 유지을 위한 규제 갱신"
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "category": "ai",
+      "summary": "12월 9일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-09T09:00:00Z",
+      "contentHash": "686f503ae2d2fbef5ed4cb8cb799958c644923260e51b4f2f45f94d75fa22faf",
+      "changedAt": "2026-12-10T11:51:41Z"
+    },
+    {
       "title": "『進撃の巨人３』明日12月10日発売！ 物語を最後まで収録し立体機動アクションも進化した集大成【特集第2回】",
       "category": "games",
       "summary": "12월 9일 PlayStation 일본 블로그에서 공개한 출시·공개 소식입니다.",
@@ -13,8 +241,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-09T03:30:00Z",
-      "contentHash": "1fba0fddeca0d7badb7fc9de336fccdd6324bb2288df97ba486fdc3474ccf97b",
-      "changedAt": "2026-12-09T08:19:16Z"
+      "changedAt": "2026-12-09T08:19:16Z",
+      "contentHash": "1fba0fddeca0d7badb7fc9de336fccdd6324bb2288df97ba486fdc3474ccf97b"
     },
     {
       "title": "『レイトン教授と蒸気の新世界』明日12月10日発売！ 発明の町でシリーズ最多のナゾトキに挑戦",
@@ -29,8 +257,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-09T03:00:00Z",
-      "contentHash": "9c05e42e0d7257c3cc3027c0b9921b8cf315e7040a91076148b1aaa382e5fc9b",
-      "changedAt": "2026-12-09T08:19:16Z"
+      "changedAt": "2026-12-09T08:19:16Z",
+      "contentHash": "9c05e42e0d7257c3cc3027c0b9921b8cf315e7040a91076148b1aaa382e5fc9b"
     },
     {
       "title": "上質な素材と美しいシルエット。新しいダウンが誕生。 ユニクロと Theory が生み出す、都会的で洗練されたダウン2027 年 1 月 1 日（金）より発売",
@@ -49,6 +277,22 @@
       "changedAt": "2026-12-09T08:19:16Z"
     },
     {
+      "title": "STRN is available for trading!",
+      "category": "crypto",
+      "summary": "12월 9일 Kraken에서 공개한 디지털 자산 상장 소식입니다.",
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "label": "Kraken",
+          "url": "https://blog.kraken.com/product/asset-listings/strn-is-available-for-trading"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "contentHash": "914a9f1e66063f794e855a300ecd0b3213dc0b789da63a4897dcb043d527d48f",
+      "changedAt": "2026-12-10T11:51:41Z"
+    },
+    {
       "title": "BTS’s 2026 Tour Breaks All-Time Record For Highest Year-End Gross In Billboard Boxscore History",
       "category": "idols",
       "summary": "12월 9일 Soompi에서 공개한 K-pop·음악 소식입니다.",
@@ -61,8 +305,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-08T20:55:00Z",
-      "contentHash": "cb4458fd39c489cec084f87d57ca96f4a4f502e5b5ea8a28d688997ca74c98aa",
-      "changedAt": "2026-12-09T08:19:16Z"
+      "changedAt": "2026-12-09T08:19:16Z",
+      "contentHash": "cb4458fd39c489cec084f87d57ca96f4a4f502e5b5ea8a28d688997ca74c98aa"
     },
     {
       "title": "BABYMONSTER, SEVENTEEN’s JxJ, And PLAVE Earn RIAJ Gold Certifications In Japan",
@@ -77,8 +321,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-08T20:15:00Z",
-      "contentHash": "4685affa7491ce63adba90672491153895aa0d0e9d0d3ac5d65e98bf4201f3ad",
-      "changedAt": "2026-12-09T08:19:16Z"
+      "changedAt": "2026-12-09T08:19:16Z",
+      "contentHash": "4685affa7491ce63adba90672491153895aa0d0e9d0d3ac5d65e98bf4201f3ad"
     },
     {
       "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -93,8 +337,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-08T18:00:00Z",
-      "contentHash": "484281d2d32887c1eaa7939b9b78a17b8be280df188eb959cdb0694e06760018",
-      "changedAt": "2026-12-09T08:19:16Z"
+      "changedAt": "2026-12-09T08:19:16Z",
+      "contentHash": "484281d2d32887c1eaa7939b9b78a17b8be280df188eb959cdb0694e06760018"
     },
     {
       "title": "[130話]エクソシストを堕とせない",
@@ -109,8 +353,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-08T15:00:00Z",
-      "contentHash": "2f12f305bb26e6f93ff939a6e5976aa8b5750a63c0b8c977c701f61f8ef8426c",
-      "changedAt": "2026-12-09T08:19:16Z"
+      "changedAt": "2026-12-09T08:19:16Z",
+      "contentHash": "2f12f305bb26e6f93ff939a6e5976aa8b5750a63c0b8c977c701f61f8ef8426c"
     },
     {
       "title": "[第231話]ジャンケットバンク",
@@ -125,8 +369,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-08T15:00:00Z",
-      "contentHash": "074e32074277cafc80e255e6c33d6bec26613052416b92b629ae6bc8fa336dcb",
-      "changedAt": "2026-12-09T08:19:16Z"
+      "changedAt": "2026-12-09T08:19:16Z",
+      "contentHash": "074e32074277cafc80e255e6c33d6bec26613052416b92b629ae6bc8fa336dcb"
     },
     {
       "title": "Council agrees targeted changes to simplify fisheries and aquaculture funding and support fleet modernisation",
@@ -140,8 +384,23 @@
         }
       ],
       "kind": "brief",
-      "contentHash": "a373556c809a80386b7b8d8935ea4cefa8d66e60d8f77e114b528f9909c78dae",
-      "changedAt": "2026-12-09T08:19:16Z"
+      "changedAt": "2026-12-09T08:19:16Z",
+      "contentHash": "a373556c809a80386b7b8d8935ea4cefa8d66e60d8f77e114b528f9909c78dae"
+    },
+    {
+      "title": "Introducing the Ethereum Kernel",
+      "category": "crypto",
+      "summary": "12월 9일 이더리움 재단에서 공개한 이더리움 생태계 소식입니다.",
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "label": "이더리움 재단",
+          "url": "https://blog.ethereum.org/en/2026/12/09/introducing-kernel"
+        }
+      ],
+      "kind": "brief",
+      "contentHash": "8a9362a8349d298da27d1425c59b4e6e9c21f9482c41ef57e841ece6aa64bea2",
+      "changedAt": "2026-12-10T11:51:41Z"
     },
     {
       "title": "Perplexity builds and secures AI search with Codex and Daybreak",
@@ -156,8 +415,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-08T08:00:00Z",
-      "contentHash": "d51275c2378dfc0d15f1149aca83bdec017aefecf56d61c6edd2d80d2b01fe5f",
-      "changedAt": "2026-12-09T08:19:16Z"
+      "changedAt": "2026-12-09T08:19:16Z",
+      "contentHash": "d51275c2378dfc0d15f1149aca83bdec017aefecf56d61c6edd2d80d2b01fe5f"
     },
     {
       "title": "Philip R. Lane: Interview with Le Monde",
@@ -218,8 +477,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-08T05:00:00Z",
-      "contentHash": "5cd6d5103503d22c90384f078148aea149fa3f97d4c0f58b4f7052042810a2e3",
-      "changedAt": "2026-12-09T08:19:16Z"
+      "changedAt": "2026-12-09T08:19:16Z",
+      "contentHash": "5cd6d5103503d22c90384f078148aea149fa3f97d4c0f58b4f7052042810a2e3"
     },
     {
       "title": "焼きたてのパンと爽快アクションが織りなす冒険譚『Aeruta（アルタ）』が12月10日（木）発売！",
@@ -359,8 +618,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-07T03:00:00Z",
-      "contentHash": "180a85b92b5bd29280959dc71b0389abc8f9998f5221d4f41ea57f09fe34e518",
-      "changedAt": "2026-12-07T04:56:38Z"
+      "changedAt": "2026-12-07T04:56:38Z",
+      "contentHash": "180a85b92b5bd29280959dc71b0389abc8f9998f5221d4f41ea57f09fe34e518"
     },
     {
       "title": "Nintendo Switch 2 ソフト『ゼルダの伝説 時のオカリナ』のCM「時の勇者篇」を公開しました。",
@@ -1084,241 +1343,6 @@
       "kind": "brief",
       "publishedAt": "2026-12-02T01:02:15Z",
       "changedAt": "2026-12-02T18:54:06Z"
-    },
-    {
-      "title": "Bringing dots to more people in ChatGPT",
-      "category": "ai",
-      "summary": "12월 2일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
-      "date": "2026-12-02",
-      "sources": [
-        {
-          "label": "OpenAI",
-          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-02T00:00:00Z",
-      "changedAt": "2026-12-02T18:54:06Z",
-      "contentHash": "c82f03807c9825282eec9b6c374a1cf718613b3364c36cc8110737a60288e598"
-    },
-    {
-      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Fe...",
-      "category": "stocks",
-      "summary": "12월 2일 미국 연방준비제도에서 공개한 경제·금융 정책 소식입니다.",
-      "date": "2026-12-02",
-      "sources": [
-        {
-          "label": "미국 연방준비제도",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-01T21:00:00Z",
-      "changedAt": "2026-12-02T18:54:06Z",
-      "contentHash": "be4eec3afb0f6bc83271fd96900af860687168686db53d029225bd8f78a44a42"
-    },
-    {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "category": "ai",
-      "summary": "12월 2일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
-      "date": "2026-12-02",
-      "sources": [
-        {
-          "label": "OpenAI",
-          "url": "https://openai.com/index/openai-aws-reinvent-2026"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-01T16:30:00Z",
-      "changedAt": "2026-12-02T18:54:06Z",
-      "contentHash": "ff85c6fe4a80bd6f2c527ec50d36d9c7cd721a8fa1f4b99a171b6303336f2aac"
-    },
-    {
-      "title": "ITZY, 12월 22일 일본 데뷔 5주년 기념 디지털 베스트 앨범 'ALL IN' 발매!",
-      "category": "idols",
-      "summary": "12월 2일 KBS WORLD Radio에서 공개한 K-pop·연예 소식입니다.",
-      "date": "2026-12-02",
-      "sources": [
-        {
-          "label": "KBS WORLD Radio",
-          "url": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=473189&id=&lang=k&menu_cate=enternews"
-        }
-      ],
-      "kind": "brief",
-      "changedAt": "2026-12-02T18:54:06Z",
-      "contentHash": "2848eaaddd9df59b043230bbbb8730de37d7085a67d068e4ae5dc8cfd5b0b038"
-    },
-    {
-      "title": "「Joy-Con 2 (L)/(R) 星のカービィ エディション」の情報を掲載しました。2027年3月4日（木）発売です。",
-      "category": "games",
-      "summary": "12월 1일 닌텐도 일본에서 공개한 출시·공개 소식입니다.",
-      "date": "2026-12-01",
-      "sources": [
-        {
-          "label": "닌텐도 일본",
-          "url": "https://www.nintendo.com/jp/hardware/switch2/accessories/index.html"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-01T14:01:50Z",
-      "changedAt": "2026-12-02T18:54:06Z"
-    },
-    {
-      "title": "Nintendo Switch 2 ソフト『星のカービィ ワールドビヨンド』の発売日が、2027年3月4日（木）に決定。2ndトレーラーを公開しました。 謎の少女「セレシア」と出会ったカービィが、ポップスターを救う冒険に旅立ちます。",
-      "category": "games",
-      "summary": "12월 1일 닌텐도 일본에서 공개한 출시·공개 소식입니다.",
-      "date": "2026-12-01",
-      "sources": [
-        {
-          "label": "닌텐도 일본",
-          "url": "https://www.nintendo.com/jp/games/switch2/aamqa/index.html"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-01T14:00:51Z",
-      "changedAt": "2026-12-02T18:54:06Z"
-    },
-    {
-      "title": "XLOV Announces Dates And Cities For 2027 Tour “L:(O)v or (X)”",
-      "category": "idols",
-      "summary": "12월 1일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-12-01",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1892744wpp/xlov-announces-dates-and-cities-for-2027-tour-lov-or-x"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-01T11:48:52Z",
-      "changedAt": "2026-12-01T12:43:46Z",
-      "contentHash": "f85707fbfc7ebd0572f5240afd3d2c4bb197a15349d7e7c883d0ba5144351344"
-    },
-    {
-      "title": "“Inkigayo” Responds To Controversy Over AI Project MEOMURU’s Win",
-      "category": "idols",
-      "summary": "12월 1일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-12-01",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1892711wpp/inkigayo-responds-to-controversy-over-ai-project-meomurus-win"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-01T10:44:12Z",
-      "changedAt": "2026-12-01T12:43:46Z",
-      "contentHash": "5e532892384c2d955274feeff42ed6ed4fcbbc52507f5c9f3c063d44152b7bba"
-    },
-    {
-      "title": "Piero Cipollone: Interview with The Banker",
-      "category": "stocks",
-      "summary": "12월 1일 유럽중앙은행에서 공개한 경제·금융 정책 소식입니다.",
-      "date": "2026-12-01",
-      "sources": [
-        {
-          "label": "유럽중앙은행",
-          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-01T08:00:00Z",
-      "changedAt": "2026-12-01T12:43:46Z"
-    },
-    {
-      "title": "XTEN is available for trading!",
-      "category": "crypto",
-      "summary": "12월 1일 Kraken에서 공개한 디지털 자산 상장 소식입니다.",
-      "date": "2026-12-01",
-      "sources": [
-        {
-          "label": "Kraken",
-          "url": "https://blog.kraken.com/product/asset-listings/xten-is-available-for-trading"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-30T15:30:24Z",
-      "changedAt": "2026-12-01T12:43:46Z",
-      "contentHash": "c2813fb440d029fe56a293ce690dd619bafd74c00a1f286eb19bbd043d94d778"
-    },
-    {
-      "title": "【新着・再配信】ザ・ファブル/3×3EYES/3×3EYES ～聖魔伝説～/王様ランキング 勇気の宝箱/うそ探偵トマント/フリクリ",
-      "category": "anime",
-      "summary": "12월 1일 d애니메스토어에서 공개한 애니메이션 배급 소식입니다.",
-      "date": "2026-12-01",
-      "sources": [
-        {
-          "label": "d애니메스토어",
-          "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13800"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-30T15:00:00Z",
-      "changedAt": "2026-12-01T12:43:46Z",
-      "contentHash": "a0e8f5607902ac1033890d003f765c73cf66f5708491ae90d5009fcc94fcbcfa"
-    },
-    {
-      "title": "【新着・再配信】機動戦士ガンダムSEED FREEDOM/新機動戦記ガンダムＷ オペレーション・メテオ I・II/他 機動戦士ガンダム関連50作品が一挙配信開始！",
-      "category": "anime",
-      "summary": "12월 1일 d애니메스토어에서 공개한 출시·공개 소식입니다.",
-      "date": "2026-12-01",
-      "sources": [
-        {
-          "label": "d애니메스토어",
-          "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13799"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-30T15:00:00Z",
-      "changedAt": "2026-12-01T12:43:46Z",
-      "contentHash": "e09cff53d573d5317b72464c40a83f993cdc05c0f6bbc0175478994d74eba4ab"
-    },
-    {
-      "title": "[第11話]みことはこ",
-      "category": "comics",
-      "summary": "12월 1일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-12-01",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191258174207328"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-30T15:00:00Z",
-      "changedAt": "2026-12-01T12:43:46Z",
-      "contentHash": "4ba5c6997ea4b19995c7743be4beb2fcdc9d2956e4981e79c7347e3c63f95d27"
-    },
-    {
-      "title": "[第十三話]ノイズリング",
-      "category": "comics",
-      "summary": "12월 1일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-12-01",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191258174207316"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-11-30T15:00:00Z",
-      "changedAt": "2026-12-01T12:43:46Z",
-      "contentHash": "cc46634b9681d511e4f50944ce1f322effdc678cc0fa2c169b9f9aa46312f45c"
-    },
-    {
-      "title": "EU agrees on digital travel system to make travel easier and enhance security at borders",
-      "category": "world",
-      "summary": "12월 1일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
-      "date": "2026-12-01",
-      "sources": [
-        {
-          "label": "유럽연합 이사회",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/eu-agrees-on-digital-travel-system-to-make-travel-easier-and-enhance-security-at-borders/"
-        }
-      ],
-      "kind": "brief",
-      "changedAt": "2026-12-01T12:43:46Z",
-      "contentHash": "4ae916ca2388931c9c90ea3f821c4144d5e7223a672a8876dbde7586403ec56b"
     }
   ]
 }
