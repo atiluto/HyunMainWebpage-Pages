@@ -1,6 +1,132 @@
 {
   "records": [
     {
+      "title": "Introducing GPT‑6.3 Astra",
+      "category": "ai",
+      "summary": "12월 12일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
+      "date": "2026-12-12",
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-11T19:00:00Z",
+      "contentHash": "fe860cf9365bbe36f8c62a3f261987e50620d3a4220f405c45f46e143c285ba3",
+      "changedAt": "2026-12-12T12:45:57Z"
+    },
+    {
+      "title": "NouerA Announces Comeback Date With “TOAST” Teaser",
+      "category": "idols",
+      "summary": "12월 12일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-12-12",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1896483wpp/nouera-announces-comeback-date-with-toast-teaser"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-11T16:01:25Z",
+      "contentHash": "c7bb32d68dd09a77180ee698988950c043ec43d3da918f903b459605ee4b709d",
+      "changedAt": "2026-12-12T12:45:57Z"
+    },
+    {
+      "title": "【新着】美味しんぼ シリーズ【デジタルリマスター版】2作品/生徒会役員共 シリーズ（パッケージ版）2作品",
+      "category": "anime",
+      "summary": "12월 12일 d애니메스토어에서 공개한 애니메이션 배급 소식입니다.",
+      "date": "2026-12-12",
+      "sources": [
+        {
+          "label": "d애니메스토어",
+          "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13835"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-11T15:00:00Z",
+      "contentHash": "a3b66a8cf8d21cd3efb262e494ab9b4abed1bdf5d60946c8a7292d5130f2658b",
+      "changedAt": "2026-12-12T12:45:57Z"
+    },
+    {
+      "title": "【新着・再配信】銀河漂流バイファム シリーズ3作品/戦闘メカ ザブングル シリーズ2作品/最強ロボダイオージャ/無敵ロボ トライダーG7/無敵鋼人ダイターン3/無敵超人ザンボット3",
+      "category": "anime",
+      "summary": "12월 12일 d애니메스토어에서 공개한 애니메이션 배급 소식입니다.",
+      "date": "2026-12-12",
+      "sources": [
+        {
+          "label": "d애니메스토어",
+          "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13834"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-11T15:00:00Z",
+      "contentHash": "017080e3dc66c5137b98b60fa09a50cc2a52a6abe9286c2fb4d6036582bb882b",
+      "changedAt": "2026-12-12T12:45:57Z"
+    },
+    {
+      "title": "[4話]ハーレム勇者伝説",
+      "category": "comics",
+      "summary": "12월 12일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-12",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258174208800"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-11T15:00:00Z",
+      "contentHash": "11a4202c88ff3826e8081dfd60217add88792ae8f6ee07985f1648c2435cdbec",
+      "changedAt": "2026-12-12T12:45:57Z"
+    },
+    {
+      "title": "[第1話]極東魔導戦区",
+      "category": "comics",
+      "summary": "12월 12일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-12",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258174208725"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-11T15:00:00Z",
+      "contentHash": "568c26f5664bec2b43ee20d59b5d5f514d3b40556d0b9b75c30312080acfad49",
+      "changedAt": "2026-12-12T12:45:57Z"
+    },
+    {
+      "title": "Weekly schedule of President António Costa",
+      "category": "world",
+      "summary": "12월 12일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
+      "date": "2026-12-12",
+      "sources": [
+        {
+          "label": "유럽연합 이사회",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/weekly-schedule-of-president-antonio-costa/"
+        }
+      ],
+      "kind": "brief",
+      "contentHash": "20e1daa71b03c8c1fadf67695394ef5154c11e24f13d604f913c7618eeed7d1c",
+      "changedAt": "2026-12-12T12:45:57Z"
+    },
+    {
+      "title": "Forward look: 14 - 27 December 2026",
+      "category": "world",
+      "summary": "12월 12일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
+      "date": "2026-12-12",
+      "sources": [
+        {
+          "label": "유럽연합 이사회",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/forward-look-2026/"
+        }
+      ],
+      "kind": "brief",
+      "contentHash": "7f9f551b7e096d719a8cf6a60e558d718b042032e6ddb502305851979a68d284",
+      "changedAt": "2026-12-12T12:45:57Z"
+    },
+    {
       "title": "配信終了のお知らせ 小さなバイキング ビッケ/スーパーウィングス シリーズ2作品",
       "category": "anime",
       "summary": "12월 11일 d애니메스토어에서 공개한 애니메이션 배급 소식입니다.",
@@ -91,8 +217,40 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-11T03:20:00Z",
-      "contentHash": "4c3c4448da9e380eee5d442a5f5505b96bb0c6ed4155584a9d6553b7829e3c95",
-      "changedAt": "2026-12-11T12:36:21Z"
+      "changedAt": "2026-12-11T12:36:21Z",
+      "contentHash": "4c3c4448da9e380eee5d442a5f5505b96bb0c6ed4155584a9d6553b7829e3c95"
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "category": "ai",
+      "summary": "12월 11일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
+      "date": "2026-12-11",
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "contentHash": "30d5ccfbc3a76f8d5de1db763d91937890746f7d4903cc2b83d2d9f39fa05312",
+      "changedAt": "2026-12-12T12:45:57Z"
+    },
+    {
+      "title": "VERONA is available for trading!",
+      "category": "crypto",
+      "summary": "12월 11일 Kraken에서 공개한 디지털 자산 상장 소식입니다.",
+      "date": "2026-12-11",
+      "sources": [
+        {
+          "label": "Kraken",
+          "url": "https://blog.kraken.com/product/asset-listings/verona-is-available-for-trading"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "contentHash": "34f1715380f5deedb484a21f39a9cfc14c0a0efd19fd2e91d19bc179c2295242",
+      "changedAt": "2026-12-12T12:45:57Z"
     },
     {
       "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
@@ -123,8 +281,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-10T15:00:00Z",
-      "contentHash": "ade5451ac08ce5f196d2676896854c86ce2f8ebf757a8b010c2d5ae5712181c8",
-      "changedAt": "2026-12-11T12:36:21Z"
+      "changedAt": "2026-12-11T12:36:21Z",
+      "contentHash": "ade5451ac08ce5f196d2676896854c86ce2f8ebf757a8b010c2d5ae5712181c8"
     },
     {
       "title": "[第7話]うつろうカノジョたち",
@@ -139,8 +297,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-10T15:00:00Z",
-      "contentHash": "e92e5f6fc92704effa81dd3c6e336ae4671c6e22eeb7a7a20e0fdc48212f8900",
-      "changedAt": "2026-12-11T12:36:21Z"
+      "changedAt": "2026-12-11T12:36:21Z",
+      "contentHash": "e92e5f6fc92704effa81dd3c6e336ae4671c6e22eeb7a7a20e0fdc48212f8900"
     },
     {
       "title": "Investing in San Francisco",
@@ -170,8 +328,8 @@
         }
       ],
       "kind": "brief",
-      "contentHash": "bf879d884df203294c4a6751a33a248a1acc4a9dde7692d04b50d0e6725ba34f",
-      "changedAt": "2026-12-11T12:36:21Z"
+      "changedAt": "2026-12-11T12:36:21Z",
+      "contentHash": "bf879d884df203294c4a6751a33a248a1acc4a9dde7692d04b50d0e6725ba34f"
     },
     {
       "title": "Taxation: Council agrees to strengthen and simplify tax cooperation between EU member states",
@@ -185,8 +343,8 @@
         }
       ],
       "kind": "brief",
-      "contentHash": "62576c3bc49d45037a1e633c8f6c900260cd60eef056e6ee1945c2492f837fbe",
-      "changedAt": "2026-12-11T12:36:21Z"
+      "changedAt": "2026-12-11T12:36:21Z",
+      "contentHash": "62576c3bc49d45037a1e633c8f6c900260cd60eef056e6ee1945c2492f837fbe"
     },
     {
       "title": "Stray Kids Unveils Tracklist For Digital Album “SKZ-REPLAY 2026 Pt.2”",
@@ -201,8 +359,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-10T14:22:50Z",
-      "contentHash": "76164a7b3cdaa9edc57f6af0ab5b9953078abfb663708c43690f680718f34b62",
-      "changedAt": "2026-12-11T12:36:21Z"
+      "changedAt": "2026-12-11T12:36:21Z",
+      "contentHash": "76164a7b3cdaa9edc57f6af0ab5b9953078abfb663708c43690f680718f34b62"
     },
     {
       "title": "Honoring human rights defenders",
@@ -217,8 +375,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-10T14:00:00Z",
-      "contentHash": "1826e14b37d9f4684b7f54fc912855a4d2ffc4f92945353ee17e7216c8f601fa",
-      "changedAt": "2026-12-11T12:36:21Z"
+      "changedAt": "2026-12-11T12:36:21Z",
+      "contentHash": "1826e14b37d9f4684b7f54fc912855a4d2ffc4f92945353ee17e7216c8f601fa"
     },
     {
       "title": "Additional privacy information for Australian users",
@@ -233,8 +391,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-10T12:00:00Z",
-      "contentHash": "c62866b6ca33ad1f50f672b6efc0266594322d18b959e57385dcb4e6927e07b2",
-      "changedAt": "2026-12-11T12:36:21Z"
+      "changedAt": "2026-12-11T12:36:21Z",
+      "contentHash": "c62866b6ca33ad1f50f672b6efc0266594322d18b959e57385dcb4e6927e07b2"
     },
     {
       "title": "『Pikmin Bloom』の新モード「ひみつの洞窟」をご紹介。",
@@ -455,8 +613,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-09T02:00:00Z",
-      "contentHash": "455eb04f0d51cd866a5887f3cee8a1bfdc83ddcb5de66e651ffe5b142bc9bf38",
-      "changedAt": "2026-12-09T08:19:16Z"
+      "changedAt": "2026-12-09T08:19:16Z",
+      "contentHash": "455eb04f0d51cd866a5887f3cee8a1bfdc83ddcb5de66e651ffe5b142bc9bf38"
     },
     {
       "title": "STRN is available for trading!",
@@ -471,8 +629,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-09T00:00:00Z",
-      "contentHash": "914a9f1e66063f794e855a300ecd0b3213dc0b789da63a4897dcb043d527d48f",
-      "changedAt": "2026-12-10T11:51:41Z"
+      "changedAt": "2026-12-10T11:51:41Z",
+      "contentHash": "914a9f1e66063f794e855a300ecd0b3213dc0b789da63a4897dcb043d527d48f"
     },
     {
       "title": "BTS’s 2026 Tour Breaks All-Time Record For Highest Year-End Gross In Billboard Boxscore History",
@@ -581,8 +739,8 @@
         }
       ],
       "kind": "brief",
-      "contentHash": "8a9362a8349d298da27d1425c59b4e6e9c21f9482c41ef57e841ece6aa64bea2",
-      "changedAt": "2026-12-10T11:51:41Z"
+      "changedAt": "2026-12-10T11:51:41Z",
+      "contentHash": "8a9362a8349d298da27d1425c59b4e6e9c21f9482c41ef57e841ece6aa64bea2"
     },
     {
       "title": "Perplexity builds and secures AI search with Codex and Daybreak",
@@ -1180,164 +1338,6 @@
       "kind": "brief",
       "publishedAt": "2026-12-04T08:15:00Z",
       "changedAt": "2026-12-04T11:53:11Z"
-    },
-    {
-      "title": "『進撃の巨人３』プレイレビュー！ ひとりの調査兵として「進撃の巨人」の始まりから終わりまでを追体験【特集第1回】",
-      "category": "games",
-      "summary": "12월 4일 PlayStation 일본 블로그에서 공개한 게임·서비스 소식입니다.",
-      "date": "2026-12-04",
-      "sources": [
-        {
-          "label": "PlayStation 일본 블로그",
-          "url": "https://blog.ja.playstation.com/2026/12/04/20261204-shingeki3-deep-dive-feature-s/"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-04T08:00:00Z",
-      "changedAt": "2026-12-04T11:53:11Z",
-      "contentHash": "9d0af11b337e76920996277444d886d397d17e8c3b38cb651d616b538ff26835"
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "category": "ai",
-      "summary": "12월 4일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
-      "date": "2026-12-04",
-      "sources": [
-        {
-          "label": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "changedAt": "2026-12-05T04:57:59Z",
-      "contentHash": "4b3b4a7cd63c051449992eb79e545fa32f8028776ba00cf8fd2b33e4f8c3aaf3"
-    },
-    {
-      "title": "[76話 前編]ONE PIECE学園",
-      "category": "comics",
-      "summary": "12월 4일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-12-04",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191258174207731"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-03T15:00:00Z",
-      "changedAt": "2026-12-03T22:36:48Z",
-      "contentHash": "e8d4bcd7e6d658d5ee1a7c055fc5a9bd1662d77c1b3a1415265e39a9dc27c02f"
-    },
-    {
-      "title": "[第3話]ファイアーエムブレム 万紫千紅",
-      "category": "comics",
-      "summary": "12월 4일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-12-04",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191258174207819"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-03T15:00:00Z",
-      "changedAt": "2026-12-03T22:36:48Z",
-      "contentHash": "7919a60430a65229088b32e2e0f69c83158482cccfa0eaba44a799d7ffc31bfb"
-    },
-    {
-      "title": "Press briefing - Employment, Social Policy, Health and Consumer Affairs Council of 7 and 8 December 2026",
-      "category": "world",
-      "summary": "12월 4일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
-      "date": "2026-12-04",
-      "sources": [
-        {
-          "label": "유럽연합 이사회",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/03/press-briefing-employment-social-policy-health-and-consumer-affairs-council-of-7-and-8-december-2026/"
-        }
-      ],
-      "kind": "brief",
-      "changedAt": "2026-12-03T22:36:48Z",
-      "contentHash": "f24190e8f00da94c29f4c76295debdf546a14b4d728c7db84d01cc84541c5d7a"
-    },
-    {
-      "title": "Recognition of parenthood: Council takes first step towards possible cooperation between interested member states",
-      "category": "world",
-      "summary": "12월 4일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
-      "date": "2026-12-04",
-      "sources": [
-        {
-          "label": "유럽연합 이사회",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/recognition-of-parenthood-council-takes-first-step-towards-possible-cooperation-between-interested-member-states/"
-        }
-      ],
-      "kind": "brief",
-      "changedAt": "2026-12-04T11:53:11Z",
-      "contentHash": "09f7ae379733c65d0fb950d1b7d82c28c916facf52763e9e55da56eddda5b6cf"
-    },
-    {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "category": "ai",
-      "summary": "12월 3일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
-      "date": "2026-12-03",
-      "sources": [
-        {
-          "label": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/intuit"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-03T14:00:00Z",
-      "changedAt": "2026-12-03T22:36:48Z",
-      "contentHash": "8306c9c2cfa9add3e53930befd8da611ef03b26cb71dac33be449aa6be0dbc5a"
-    },
-    {
-      "title": "How we measure alignment",
-      "category": "ai",
-      "summary": "12월 3일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
-      "date": "2026-12-03",
-      "sources": [
-        {
-          "label": "OpenAI",
-          "url": "https://openai.com/index/how-we-measure-alignment"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-03T12:00:00Z",
-      "changedAt": "2026-12-03T22:36:48Z",
-      "contentHash": "62d172455f4a88549905a69be88be3b450538d301609fba0dc411131b619abcb"
-    },
-    {
-      "title": "「PlayStation® Partner Awards 2026 Japan Asia」受賞タイトル発表！",
-      "category": "games",
-      "summary": "12월 3일 PlayStation 일본 블로그에서 공개한 게임·서비스 소식입니다.",
-      "date": "2026-12-03",
-      "sources": [
-        {
-          "label": "PlayStation 일본 블로그",
-          "url": "https://blog.ja.playstation.com/2026/12/03/20261203-pspawards-event-s/"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-03T10:00:00Z",
-      "changedAt": "2026-12-03T22:36:48Z",
-      "contentHash": "7d8c1cfb28039aa8136102ba019fbabad96d10ecd56c3759ec191a198c9560ff"
-    },
-    {
-      "title": "“Inkigayo” To Not Air For 4 Weeks",
-      "category": "idols",
-      "summary": "12월 3일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-12-03",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1893461wpp/inkigayo-to-not-air-for-4-weeks"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-03T08:24:14Z",
-      "changedAt": "2026-12-03T22:36:48Z",
-      "contentHash": "2a007ef8cd838ef4f2e43616b341b5753310baf90d4af03034da143c631c87e0"
     }
   ]
 }
