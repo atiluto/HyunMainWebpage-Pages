@@ -1,6 +1,86 @@
 {
   "records": [
     {
+      "title": "Stray Kids’ “THIS & THAT” Re-Enters Top 50 Of Billboard 200 + Becomes Their 2nd Longest-Charting Album",
+      "category": "idols",
+      "summary": "12월 13일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-12-13",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1896701wpp/stray-kids-this-that-re-enters-top-50-of-billboard-200-becomes-their-2nd-longest-charting-album"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-13T08:07:45Z",
+      "contentHash": "e041c813c05f933859e9349be3cf7bf183be60e420ac8ecc00598aae261c09be",
+      "changedAt": "2026-12-13T10:35:27Z"
+    },
+    {
+      "title": "ENHYPEN’s “THE SIN : BLISS” Re-Enters Billboard 200 Nearly 4 Months After Release",
+      "category": "idols",
+      "summary": "12월 13일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-12-13",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1896671wpp/enhypens-the-sin-bliss-re-enters-billboard-200-nearly-4-months-after-release"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-13T05:45:09Z",
+      "contentHash": "d869db5c43766b45f4a8e84a51023592a3a81ee2cff293ee259fff030a6d2c60",
+      "changedAt": "2026-12-13T10:35:27Z"
+    },
+    {
+      "title": "【新着】劇場版「僕の心のヤバイやつ」",
+      "category": "anime",
+      "summary": "12월 13일 d애니메스토어에서 공개한 애니메이션 배급 소식입니다.",
+      "date": "2026-12-13",
+      "sources": [
+        {
+          "label": "d애니메스토어",
+          "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13836"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-12T15:00:00Z",
+      "contentHash": "18de7076e575ef092ca8c993f55eb32f2f6ebc72674742cd63d3a6ffe4e0011c",
+      "changedAt": "2026-12-13T10:35:27Z"
+    },
+    {
+      "title": "[第178話]僕の武器は攻撃力１の針しかない",
+      "category": "comics",
+      "summary": "12월 13일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-13",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258174208895"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-12T15:00:00Z",
+      "contentHash": "18863413d73d25a9ebe10979916934b40425b3918ff2de8576fe7f7e7a8e86f0",
+      "changedAt": "2026-12-13T10:35:27Z"
+    },
+    {
+      "title": "[第15話]ルノリータ",
+      "category": "comics",
+      "summary": "12월 13일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-13",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258174208910"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-12T15:00:00Z",
+      "contentHash": "62b4425e36361af285af8489387b6ac6e3d395c104983cc64951bfe29acdc1ca",
+      "changedAt": "2026-12-13T10:35:27Z"
+    },
+    {
       "title": "Introducing GPT‑6.3 Astra",
       "category": "ai",
       "summary": "12월 12일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
@@ -29,8 +109,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-11T16:01:25Z",
-      "contentHash": "c7bb32d68dd09a77180ee698988950c043ec43d3da918f903b459605ee4b709d",
-      "changedAt": "2026-12-12T12:45:57Z"
+      "changedAt": "2026-12-12T12:45:57Z",
+      "contentHash": "c7bb32d68dd09a77180ee698988950c043ec43d3da918f903b459605ee4b709d"
     },
     {
       "title": "【新着】美味しんぼ シリーズ【デジタルリマスター版】2作品/生徒会役員共 シリーズ（パッケージ版）2作品",
@@ -77,8 +157,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-11T15:00:00Z",
-      "contentHash": "11a4202c88ff3826e8081dfd60217add88792ae8f6ee07985f1648c2435cdbec",
-      "changedAt": "2026-12-12T12:45:57Z"
+      "changedAt": "2026-12-12T12:45:57Z",
+      "contentHash": "11a4202c88ff3826e8081dfd60217add88792ae8f6ee07985f1648c2435cdbec"
     },
     {
       "title": "[第1話]極東魔導戦区",
@@ -93,8 +173,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-11T15:00:00Z",
-      "contentHash": "568c26f5664bec2b43ee20d59b5d5f514d3b40556d0b9b75c30312080acfad49",
-      "changedAt": "2026-12-12T12:45:57Z"
+      "changedAt": "2026-12-12T12:45:57Z",
+      "contentHash": "568c26f5664bec2b43ee20d59b5d5f514d3b40556d0b9b75c30312080acfad49"
     },
     {
       "title": "Weekly schedule of President António Costa",
@@ -139,8 +219,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-11T11:45:00Z",
-      "contentHash": "8e358a8dc26539527b97220b7aaa0ad4aba466063914823154b268f8f5d06a08",
-      "changedAt": "2026-12-11T12:36:21Z"
+      "changedAt": "2026-12-11T12:36:21Z",
+      "contentHash": "8e358a8dc26539527b97220b7aaa0ad4aba466063914823154b268f8f5d06a08"
     },
     {
       "title": "EXO-KASE Takes 1st Win For “Waking Up The City” On “Music Bank”",
@@ -155,8 +235,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-11T10:05:08Z",
-      "contentHash": "15af686c4d81fa535f964fcde08353811ab64c6299ba3b71287caa9666500190",
-      "changedAt": "2026-12-11T12:36:21Z"
+      "changedAt": "2026-12-11T12:36:21Z",
+      "contentHash": "15af686c4d81fa535f964fcde08353811ab64c6299ba3b71287caa9666500190"
     },
     {
       "title": "月の涙は、唯一人のために流れる。マルチプレイアクション『The Duskbloods』の発売日が2027年3月18日に決定。特別本体やamiiboもご紹介。 ※本作の対象年齢は「17歳以上」です。",
@@ -201,8 +281,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-11T04:06:00Z",
-      "contentHash": "1354670f5c6fb57e59337416f7c0959265889a19acd3cbeceafc40bfc12df02a",
-      "changedAt": "2026-12-11T12:36:21Z"
+      "changedAt": "2026-12-11T12:36:21Z",
+      "contentHash": "1354670f5c6fb57e59337416f7c0959265889a19acd3cbeceafc40bfc12df02a"
     },
     {
       "title": "あなたが選ぶ！dアニメストアアワード2026 アンケート募集開始",
@@ -425,10 +505,10 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-10T07:00:00Z",
+      "changedAt": "2026-12-10T11:51:41Z",
       "titleKo": "유럽중앙은행, 마일리오 피나자나 인터뷰 발표",
       "summaryKo": "유럽중앙은행이 마일리오 피나자나와의 인터뷰를 발표했습니다. 이 인터뷰는 유럽 경제 상황과 재정 정책에 대한 논의를 담고 있습니다. 피나자나는 유럽 경제의 미래 전망과 관련된 주요 이슈를 다루고 있습니다.",
-      "whyKo": "유럽중앙은행이 경제 전망과 정책에 대한 중요한 인터뷰를 발표함으로써 시장의 주목을 끌고 있다.",
-      "changedAt": "2026-12-10T11:51:41Z"
+      "whyKo": "유럽중앙은행이 경제 전망과 정책에 대한 중요한 인터뷰를 발표함으로써 시장의 주목을 끌고 있다."
     },
     {
       "title": "PS5®ProとPS Portalが対象！ PlayStation®延長保証サービス「＋6か月キャンペーン」開催中！",
@@ -462,11 +542,11 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-09T19:00:00Z",
+      "changedAt": "2026-12-10T11:51:41Z",
       "contentHash": "08600faaa1aa24c58ff36f849d3eda66adceb0bef62f00e74aece293cfbc1b18",
       "titleKo": "미국 연방준비제도 FOMC 성명 발표",
       "summaryKo": "미국 연방준비제도는 FOMC 성명을 발표했다. 이 성명은 경제 상황과 향후 정책 방향에 대한 정보를 제공하며, 시장의 기대와 반응에 영향을 줄 수 있다.",
-      "whyKo": "FOMC 성명은 시장의 기대와 금리 정책 방향에 직접적인 영향을 미친다.",
-      "changedAt": "2026-12-10T11:51:41Z"
+      "whyKo": "FOMC 성명은 시장의 기대와 금리 정책 방향에 직접적인 영향을 미친다."
     },
     {
       "title": "BTS, Jennie, And Lisa Make Rolling Stone’s “The 100 Best Songs Of 2026” List",
@@ -1260,84 +1340,6 @@
       "kind": "brief",
       "changedAt": "2026-12-05T04:57:59Z",
       "contentHash": "3fddf7319cc7fcd3ab07156a3de70168967a7759870fd9360b9ed5cc7d2749a6"
-    },
-    {
-      "title": "Ukraine: Statement by the High Representative on behalf of the EU on Russia's continued attacks against civilians and civilian infrastructure in Ukraine",
-      "category": "world",
-      "summary": "12월 5일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
-      "date": "2026-12-05",
-      "sources": [
-        {
-          "label": "유럽연합 이사회",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/ukraine-statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-continued-attacks-against-civilians-and-civilian-infrastructure-in-ukraine/"
-        }
-      ],
-      "kind": "brief",
-      "changedAt": "2026-12-05T04:57:59Z",
-      "contentHash": "20b8842cf737a223480ac307232e10b7d9492a5953bc3c79cef259bf2de60b5c"
-    },
-    {
-      "title": "Watch: ENHYPEN Takes 1st Win For “I Want You” On “Music Bank”; Performances By EXO-KASE, ONF, And More",
-      "category": "idols",
-      "summary": "12월 4일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-12-04",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1893868wpp/watch-txt-takes-2nd-win-for-angel-bite-on-music-bank-performances-by-nayeon-enhypen-and-more-2"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-04T11:44:34Z",
-      "changedAt": "2026-12-04T11:53:11Z",
-      "contentHash": "8b4ec090a81c1be76d5b57b8beb4df93f7e82af5cd5198c757c13b2b573520ee"
-    },
-    {
-      "title": "Girls’ Generation-TTS’s “Twinkle” Becomes Their 1st MV To Hit 100 Million Views",
-      "category": "idols",
-      "summary": "12월 4일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-12-04",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1893860wpp/girls-generation-ttss-twinkle-becomes-their-1st-mv-to-hit-100-million-views"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-04T11:06:55Z",
-      "changedAt": "2026-12-04T11:53:11Z",
-      "contentHash": "5965dd4ceecc4c9b509554084102a9cd47105683d12fdf61b66e2704a7fc51ff"
-    },
-    {
-      "title": "PlayStation Link™ワイヤレステクノロジーがさらに多くのゲーム周辺機器へ拡大",
-      "category": "games",
-      "summary": "12월 4일 PlayStation 일본 블로그에서 공개한 게임·서비스 소식입니다.",
-      "date": "2026-12-04",
-      "sources": [
-        {
-          "label": "PlayStation 일본 블로그",
-          "url": "https://blog.ja.playstation.com/2026/12/04/20261204-ps-link-backbone-neo-ps-edition-announcement-o/"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-04T10:09:43Z",
-      "changedAt": "2026-12-04T11:53:11Z",
-      "contentHash": "b3b0e0663de905599587e0e5228e7468c3357a09a8cb2de85cfb1e5bb9fce43a"
-    },
-    {
-      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-      "category": "stocks",
-      "summary": "12월 4일 유럽중앙은행에서 공개한 경제·금융 정책 소식입니다.",
-      "date": "2026-12-04",
-      "sources": [
-        {
-          "label": "유럽중앙은행",
-          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-04T08:15:00Z",
-      "changedAt": "2026-12-04T11:53:11Z"
     }
   ]
 }
