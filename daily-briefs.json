@@ -1,6 +1,70 @@
 {
   "records": [
     {
+      "title": "【レンタル開始】野生のラスボスが現れた！ 第2期",
+      "category": "anime",
+      "summary": "12월 20일 d애니메스토어에서 공개한 애니메이션 배급 소식입니다.",
+      "date": "2026-12-20",
+      "sources": [
+        {
+          "label": "d애니메스토어",
+          "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13856"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-19T15:00:00Z",
+      "contentHash": "3ff0e88f8c397457d8c406b1958eb069f7f3e707fdc4bfee887afc4740f84115",
+      "changedAt": "2026-12-20T02:40:26Z"
+    },
+    {
+      "title": "【新着】風都探偵 仮面ライダースカルの肖像",
+      "category": "anime",
+      "summary": "12월 20일 d애니메스토어에서 공개한 애니메이션 배급 소식입니다.",
+      "date": "2026-12-20",
+      "sources": [
+        {
+          "label": "d애니메스토어",
+          "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13855"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-19T15:00:00Z",
+      "contentHash": "748c9e301fb158dc7dc5d7f213085bbde37f0e32bc60f5c64d4c62957db32872",
+      "changedAt": "2026-12-20T02:40:26Z"
+    },
+    {
+      "title": "[イラスト10]ルノリータ",
+      "category": "comics",
+      "summary": "12월 20일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-20",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258425837626"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-19T15:00:00Z",
+      "contentHash": "62b4425e36361af285af8489387b6ac6e3d395c104983cc64951bfe29acdc1ca",
+      "changedAt": "2026-12-20T02:40:26Z"
+    },
+    {
+      "title": "[4話]ファンタズマリリィ",
+      "category": "comics",
+      "summary": "12월 20일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-20",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258425837607"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-19T15:00:00Z",
+      "contentHash": "994844d0a4169dd21039f96b7b6028566d1ca705de2f287dc0391029c57a419c",
+      "changedAt": "2026-12-20T02:40:26Z"
+    },
+    {
       "title": "Watch: Performances From 2026 KBS Song Festival",
       "category": "idols",
       "summary": "12월 19일 Soompi에서 공개한 K-pop·음악 소식입니다.",
@@ -29,8 +93,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-18T15:00:00Z",
-      "contentHash": "1bbf1420152b5b4e20dcaca4e6b49428660240a9d6295028ee20b16d01bdc12a",
-      "changedAt": "2026-12-19T02:54:56Z"
+      "changedAt": "2026-12-19T02:54:56Z",
+      "contentHash": "1bbf1420152b5b4e20dcaca4e6b49428660240a9d6295028ee20b16d01bdc12a"
     },
     {
       "title": "【レンタル開始】劇場版 前橋ウィッチーズ～魔女見習いのエモエモリーズ～",
@@ -45,8 +109,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-18T15:00:00Z",
-      "contentHash": "dccd9221d9084b820405d2d62721e22256c3bcbf193d4af9216a36136495291f",
-      "changedAt": "2026-12-19T02:54:56Z"
+      "changedAt": "2026-12-19T02:54:56Z",
+      "contentHash": "dccd9221d9084b820405d2d62721e22256c3bcbf193d4af9216a36136495291f"
     },
     {
       "title": "[第26歩目]あっ、悪魔ちゃん",
@@ -61,8 +125,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-18T15:00:00Z",
-      "contentHash": "d90909397c1025561ebe2cd84940fa8a4f040dd8ad95f0f58e309328d7c120bc",
-      "changedAt": "2026-12-19T02:54:56Z"
+      "changedAt": "2026-12-19T02:54:56Z",
+      "contentHash": "d90909397c1025561ebe2cd84940fa8a4f040dd8ad95f0f58e309328d7c120bc"
     },
     {
       "title": "[第7話]闇捨て穴",
@@ -77,8 +141,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-18T15:00:00Z",
-      "contentHash": "73c9a501d7e025b071188fd9711f525e57fe4b845186b8679df1a010fa149397",
-      "changedAt": "2026-12-19T02:54:56Z"
+      "changedAt": "2026-12-19T02:54:56Z",
+      "contentHash": "73c9a501d7e025b071188fd9711f525e57fe4b845186b8679df1a010fa149397"
     },
     {
       "title": "Council approves EU-UK fishing deal for 2027",
@@ -234,8 +298,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-18T04:00:00Z",
-      "contentHash": "fb311c9928cdc5c39e07a10c405ce4ccf6f6e16429981561a89c23281582ba43",
-      "changedAt": "2026-12-19T02:54:56Z"
+      "changedAt": "2026-12-19T02:54:56Z",
+      "contentHash": "fb311c9928cdc5c39e07a10c405ce4ccf6f6e16429981561a89c23281582ba43"
     },
     {
       "title": "[76話 後編]ONE PIECE学園",
@@ -1255,68 +1319,6 @@
       "publishedAt": "2026-12-10T15:00:00Z",
       "changedAt": "2026-12-11T12:36:21Z",
       "contentHash": "ade5451ac08ce5f196d2676896854c86ce2f8ebf757a8b010c2d5ae5712181c8"
-    },
-    {
-      "title": "[第7話]うつろうカノジョたち",
-      "category": "comics",
-      "summary": "12월 11일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-12-11",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191258174208624"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-10T15:00:00Z",
-      "changedAt": "2026-12-11T12:36:21Z",
-      "contentHash": "e92e5f6fc92704effa81dd3c6e336ae4671c6e22eeb7a7a20e0fdc48212f8900"
-    },
-    {
-      "title": "Investing in San Francisco",
-      "category": "ai",
-      "summary": "12월 11일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
-      "date": "2026-12-11",
-      "sources": [
-        {
-          "label": "OpenAI",
-          "url": "https://openai.com/index/investing-in-san-francisco-housing"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-10T15:00:00Z",
-      "changedAt": "2026-12-11T12:36:21Z",
-      "contentHash": "02389f761d324d4b2815d7b12341ab06a6f459c53175cb6ea443872412ab9c72"
-    },
-    {
-      "title": "Ukraine Facility: Council approves a tenth payment of just under €3 billion to support Kyiv’s recovery and modernisation",
-      "category": "world",
-      "summary": "12월 11일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
-      "date": "2026-12-11",
-      "sources": [
-        {
-          "label": "유럽연합 이사회",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/"
-        }
-      ],
-      "kind": "brief",
-      "changedAt": "2026-12-11T12:36:21Z",
-      "contentHash": "bf879d884df203294c4a6751a33a248a1acc4a9dde7692d04b50d0e6725ba34f"
-    },
-    {
-      "title": "Taxation: Council agrees to strengthen and simplify tax cooperation between EU member states",
-      "category": "world",
-      "summary": "12월 11일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
-      "date": "2026-12-11",
-      "sources": [
-        {
-          "label": "유럽연합 이사회",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/taxation-council-agrees-to-strengthen-and-simplify-tax-cooperation-between-eu-member-states/"
-        }
-      ],
-      "kind": "brief",
-      "changedAt": "2026-12-11T12:36:21Z",
-      "contentHash": "62576c3bc49d45037a1e633c8f6c900260cd60eef056e6ee1945c2492f837fbe"
     }
   ]
 }
