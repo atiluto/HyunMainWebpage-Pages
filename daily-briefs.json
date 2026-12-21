@@ -1,6 +1,117 @@
 {
   "records": [
     {
+      "title": "PS Store「BIG WINTER SALE」が本日12月21日より開催！ PS5®/PS4®の人気ゲームが最大80％OFF！",
+      "category": "games",
+      "summary": "12월 21일 PlayStation 일본 블로그에서 공개한 게임·서비스 소식입니다.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "label": "PlayStation 일본 블로그",
+          "url": "https://blog.ja.playstation.com/2026/12/21/20261221-big-winter-ps-store-sale-s/"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-21T02:00:00Z",
+      "contentHash": "64294471dd08bd7de2bb77921fec31f8223ffa0df72c0de8c09f67f97e2934de",
+      "changedAt": "2026-12-21T02:55:52Z"
+    },
+    {
+      "title": "「ピクミン」シリーズのポータルサイト「ピクミンガーデン ～ピクミンのいる庭～」を更新しました。 「原生生物図鑑」に「ハゲダマグモ」「ベニショイグモ」「コガネモチ」「エレキムシ」「マリグモ」の情報を掲載しています。",
+      "category": "games",
+      "summary": "12월 21일 닌텐도 일본에서 공개한 게임·서비스 소식입니다.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "label": "닌텐도 일본",
+          "url": "https://www.nintendo.com/jp/character/pikmin/index.html"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-21T01:14:02Z",
+      "changedAt": "2026-12-21T02:55:52Z"
+    },
+    {
+      "title": "BTS And Silica Gel Make NME’s “The 50 Best Albums Of 2026” List",
+      "category": "idols",
+      "summary": "12월 21일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1898852wpp/bts-and-silica-gel-make-nmes-the-50-best-albums-of-2026-list"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-20T22:17:08Z",
+      "contentHash": "87796c8caf826d3720d8b99c3dc1a5a80ad2da434c74664b612a7197e6a20955",
+      "changedAt": "2026-12-21T02:55:52Z"
+    },
+    {
+      "title": "TXT, Stray Kids, ATEEZ, aespa, ILLIT, CORTIS, ENHYPEN, BTS, P1Harmony, And More Sweep Top Spots On Billboard World Albums Chart",
+      "category": "idols",
+      "summary": "12월 21일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1898796wpp/txt-stray-kids-ateez-aespa-illit-cortis-enhypen-bts-p1harmony-and-more-sweep-top-spots-on-billboard-world-albums-chart"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-20T16:46:36Z",
+      "contentHash": "1d19d859d7daccf3dc176ffb4a3c49bf965ebe5333b1d95ebcbf94148bf2815d",
+      "changedAt": "2026-12-21T02:55:52Z"
+    },
+    {
+      "title": "【新着】ギガビルダー",
+      "category": "anime",
+      "summary": "12월 21일 d애니메스토어에서 공개한 애니메이션 배급 소식입니다.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "label": "d애니메스토어",
+          "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13857"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-20T15:00:00Z",
+      "contentHash": "e08a732c5df2c0077ad429658e4226dec1acdbdf9bec0072f6563aee181e24f3",
+      "changedAt": "2026-12-21T02:55:52Z"
+    },
+    {
+      "title": "[第219話]ラーメン赤猫",
+      "category": "comics",
+      "summary": "12월 21일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258425837751"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-20T15:00:00Z",
+      "contentHash": "909ed3641a9267f3dbfe54f157fab92d4f96e53f01c3be6b32c68758a240af3c",
+      "changedAt": "2026-12-21T02:55:52Z"
+    },
+    {
+      "title": "[第68話]ドラゴンクエスト ダイの大冒険 勇者アバンと獄炎の魔王",
+      "category": "comics",
+      "summary": "12월 21일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258425837795"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-20T15:00:00Z",
+      "contentHash": "f3246282a6a735a4f8ff9bdac91da63190bd5dfb838751614401c768a494c5b1",
+      "changedAt": "2026-12-21T02:55:52Z"
+    },
+    {
       "title": "【レンタル開始】野生のラスボスが現れた！ 第2期",
       "category": "anime",
       "summary": "12월 20일 d애니메스토어에서 공개한 애니메이션 배급 소식입니다.",
@@ -45,8 +156,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-19T15:00:00Z",
-      "contentHash": "62b4425e36361af285af8489387b6ac6e3d395c104983cc64951bfe29acdc1ca",
-      "changedAt": "2026-12-20T02:40:26Z"
+      "changedAt": "2026-12-20T02:40:26Z",
+      "contentHash": "62b4425e36361af285af8489387b6ac6e3d395c104983cc64951bfe29acdc1ca"
     },
     {
       "title": "[4話]ファンタズマリリィ",
@@ -61,8 +172,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-19T15:00:00Z",
-      "contentHash": "994844d0a4169dd21039f96b7b6028566d1ca705de2f287dc0391029c57a419c",
-      "changedAt": "2026-12-20T02:40:26Z"
+      "changedAt": "2026-12-20T02:40:26Z",
+      "contentHash": "994844d0a4169dd21039f96b7b6028566d1ca705de2f287dc0391029c57a419c"
     },
     {
       "title": "Watch: Performances From 2026 KBS Song Festival",
@@ -77,8 +188,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-18T17:55:01Z",
-      "contentHash": "f1aedafcc0397096d10b6f1f1ae63a8b8c4dcfd43926484c48a34754ecb6bfdd",
-      "changedAt": "2026-12-19T02:54:56Z"
+      "changedAt": "2026-12-19T02:54:56Z",
+      "contentHash": "f1aedafcc0397096d10b6f1f1ae63a8b8c4dcfd43926484c48a34754ecb6bfdd"
     },
     {
       "title": "【新着・再配信】「ONE PIECE FILM RED」他、劇場版ONE PIECE5作品が一挙配信開始♪",
@@ -203,8 +314,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-18T13:00:00Z",
-      "contentHash": "eb2e8fd5c9d2f1368c0998259476bdb584effacf32d271339229ee362cc558b8",
-      "changedAt": "2026-12-19T02:54:56Z"
+      "changedAt": "2026-12-19T02:54:56Z",
+      "contentHash": "eb2e8fd5c9d2f1368c0998259476bdb584effacf32d271339229ee362cc558b8"
     },
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -235,8 +346,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-18T09:53:55Z",
-      "contentHash": "7bb60bb387cd36cb341847930cb57b02c09fa7fc9be0ab1c6b1cfa234a49f18f",
-      "changedAt": "2026-12-19T02:54:56Z"
+      "changedAt": "2026-12-19T02:54:56Z",
+      "contentHash": "7bb60bb387cd36cb341847930cb57b02c09fa7fc9be0ab1c6b1cfa234a49f18f"
     },
     {
       "title": "ECB wage tracker at 2.7% in 2027",
@@ -282,8 +393,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-18T07:54:53Z",
-      "contentHash": "e94377dc548a28a6a0c7f4e35e56191c2fef9f381497ee5cf4c100684dada5b3",
-      "changedAt": "2026-12-19T02:54:56Z"
+      "changedAt": "2026-12-19T02:54:56Z",
+      "contentHash": "e94377dc548a28a6a0c7f4e35e56191c2fef9f381497ee5cf4c100684dada5b3"
     },
     {
       "title": "【レンタル開始】パリに咲くエトワール 新価格で再販売開始！",
@@ -1208,117 +1319,6 @@
       "publishedAt": "2026-12-11T10:05:08Z",
       "changedAt": "2026-12-11T12:36:21Z",
       "contentHash": "15af686c4d81fa535f964fcde08353811ab64c6299ba3b71287caa9666500190"
-    },
-    {
-      "title": "月の涙は、唯一人のために流れる。マルチプレイアクション『The Duskbloods』の発売日が2027年3月18日に決定。特別本体やamiiboもご紹介。 ※本作の対象年齢は「17歳以上」です。",
-      "category": "games",
-      "summary": "12월 11일 닌텐도 일본에서 공개한 출시·공개 소식입니다.",
-      "date": "2026-12-11",
-      "sources": [
-        {
-          "label": "닌텐도 일본",
-          "url": "https://www.nintendo.com/jp/topics/article/b9d4c45d-0bb6-4fe8-b5b2-af40195958a5"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-11T09:05:19Z",
-      "changedAt": "2026-12-11T12:36:21Z"
-    },
-    {
-      "title": "Billboard Reveals Top 10 Highest-Grossing K-Pop Tours Of 2026",
-      "category": "idols",
-      "summary": "12월 11일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-12-11",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1896306wpp/billboard-reveals-top-10-highest-grossing-k-pop-tours-of-2026"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-11T04:06:00Z",
-      "changedAt": "2026-12-11T12:36:21Z",
-      "contentHash": "1354670f5c6fb57e59337416f7c0959265889a19acd3cbeceafc40bfc12df02a"
-    },
-    {
-      "title": "あなたが選ぶ！dアニメストアアワード2026 アンケート募集開始",
-      "category": "anime",
-      "summary": "12월 11일 d애니메스토어에서 공개한 애니메이션 배급 소식입니다.",
-      "date": "2026-12-11",
-      "sources": [
-        {
-          "label": "d애니메스토어",
-          "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13837"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-11T03:20:00Z",
-      "changedAt": "2026-12-11T12:36:21Z",
-      "contentHash": "4c3c4448da9e380eee5d442a5f5505b96bb0c6ed4155584a9d6553b7829e3c95"
-    },
-    {
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "category": "ai",
-      "summary": "12월 11일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
-      "date": "2026-12-11",
-      "sources": [
-        {
-          "label": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "changedAt": "2026-12-12T12:45:57Z",
-      "contentHash": "30d5ccfbc3a76f8d5de1db763d91937890746f7d4903cc2b83d2d9f39fa05312"
-    },
-    {
-      "title": "VERONA is available for trading!",
-      "category": "crypto",
-      "summary": "12월 11일 Kraken에서 공개한 디지털 자산 상장 소식입니다.",
-      "date": "2026-12-11",
-      "sources": [
-        {
-          "label": "Kraken",
-          "url": "https://blog.kraken.com/product/asset-listings/verona-is-available-for-trading"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "changedAt": "2026-12-12T12:45:57Z",
-      "contentHash": "34f1715380f5deedb484a21f39a9cfc14c0a0efd19fd2e91d19bc179c2295242"
-    },
-    {
-      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "category": "stocks",
-      "summary": "12월 11일 미국 연방준비제도에서 공개한 경제·금융 정책 소식입니다.",
-      "date": "2026-12-11",
-      "sources": [
-        {
-          "label": "미국 연방준비제도",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-10T16:45:00Z",
-      "changedAt": "2026-12-11T12:36:21Z",
-      "contentHash": "948c6c8be5b2762c2260cd3c5b88baddec3490ccbec21951ad5758e3dccf79fb"
-    },
-    {
-      "title": "[22話]世界を繋ぎ尽くすインターネット巫女",
-      "category": "comics",
-      "summary": "12월 11일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-12-11",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191258174208709"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-10T15:00:00Z",
-      "changedAt": "2026-12-11T12:36:21Z",
-      "contentHash": "ade5451ac08ce5f196d2676896854c86ce2f8ebf757a8b010c2d5ae5712181c8"
     }
   ]
 }
