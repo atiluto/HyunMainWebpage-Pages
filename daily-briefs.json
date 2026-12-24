@@ -1,35 +1,178 @@
 {
   "records": [
     {
-      "title": "年末年始にじっくり冒険。Nintendo Switch 2 で遊べる「ゼルダの伝説」をまとめてご紹介。",
+      "title": "好きなキャラクターのアイコンを作ってみませんか？ これまで配布したアイコンパーツが日替わりで再登場。",
       "category": "games",
-      "summary": "12월 23일 닌텐도 일본에서 공개한 게임·서비스 소식입니다.",
-      "date": "2026-12-23",
+      "summary": "12월 24일 닌텐도 일본에서 공개한 게임·서비스 소식입니다.",
+      "date": "2026-12-24",
       "sources": [
         {
           "label": "닌텐도 일본",
-          "url": "https://www.nintendo.com/jp/topics/article/a183126d-002f-4618-bd0e-f205b155be4f"
+          "url": "https://www.nintendo.com/jp/topics/article/9412dc37-7c9c-4608-89fe-c6c583b731c2"
         }
       ],
       "kind": "brief",
-      "publishedAt": "2026-12-23T01:02:48Z",
-      "changedAt": "2026-12-23T03:53:04Z"
+      "publishedAt": "2026-12-24T01:06:04Z",
+      "changedAt": "2026-12-24T03:56:18Z"
     },
     {
-      "title": "『バイオハザード レクイエム』追加ストーリー「エコーズ オブ スペンサー」の予約受付が本日12月23日（水）開始！",
+      "title": "「Hello! インディー」ZUN × トビー・フォックス インタビュー（第3回）",
       "category": "games",
-      "summary": "12월 23일 PlayStation 일본 블로그에서 공개한 게임·서비스 소식입니다.",
+      "summary": "12월 24일 닌텐도 일본에서 공개한 게임·서비스 소식입니다.",
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "label": "닌텐도 일본",
+          "url": "https://www.nintendo.com/jp/topics/article/65ab8a0b-83f5-4c5e-b4bf-486c030a7ba5"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-24T01:03:44Z",
+      "changedAt": "2026-12-24T03:56:18Z"
+    },
+    {
+      "title": "Hearts2Hearts And KiiiKiii Make NME’s “The 50 Best Songs Of 2026” List",
+      "category": "idols",
+      "summary": "12월 24일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1900036wpp/hearts2hearts-and-kiiikiii-make-nmes-the-50-best-songs-of-2026-list"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-23T19:37:20Z",
+      "contentHash": "d2ece7c39f2f0a3f30933d2ced7f517426a46f26d9cd99f5b3a134c8efbc3b85",
+      "changedAt": "2026-12-24T03:56:18Z"
+    },
+    {
+      "title": "CORTIS, BESTie, ILLIT, MEOMURU, And More Top Circle Weekly Charts",
+      "category": "idols",
+      "summary": "12월 24일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1900024wpp/cortis-bestie-illit-meomuru-and-more-top-circle-weekly-charts"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-23T19:01:32Z",
+      "contentHash": "3b9f43e40bb7d61e2d83168465d0f6c17f6d1e0539dcd714ad23dc0faa519c1a",
+      "changedAt": "2026-12-24T03:56:18Z"
+    },
+    {
+      "title": "[第151話]幼稚園WARS",
+      "category": "comics",
+      "summary": "12월 24일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258425838274"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-23T15:00:00Z",
+      "contentHash": "cceab76eca3c4b20e6ea9027b7ac18cf7e6bf545158aed986404c925034f99e7",
+      "changedAt": "2026-12-24T03:56:18Z"
+    },
+    {
+      "title": "[第11話]七等星をみつけて",
+      "category": "comics",
+      "summary": "12월 24일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-24",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258425838356"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-23T15:00:00Z",
+      "contentHash": "5f022929219166035400b430867778f4abce962cf97097994a8f1857239a7f11",
+      "changedAt": "2026-12-24T03:56:18Z"
+    },
+    {
+      "title": "BESTie Confirms Comeback Plans; Reportedly Returning In March",
+      "category": "idols",
+      "summary": "12월 23일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-12-23",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1899947wpp/bestie-confirms-comeback-plans-reportedly-returning-in-march"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-23T14:37:48Z",
+      "contentHash": "2f0094ee33fdebde44b99ebd78c13e38fc7bcd18847538984c2c9077496d19ac",
+      "changedAt": "2026-12-24T03:56:18Z"
+    },
+    {
+      "title": "星々を旅する少年たちの成長を描く、SFジュブナイルアクションRPG 『星のハルカ』 2027年発売に向けたクラウドファンディング開催が決定",
+      "category": "games",
+      "summary": "12월 23일 PLAYISM에서 공개한 출시·공개 소식입니다.",
+      "date": "2026-12-23",
+      "sources": [
+        {
+          "label": "PLAYISM",
+          "url": "https://playism.com/news/2026/1223/1729-2/"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-23T08:01:54Z",
+      "contentHash": "a440c8338db73a60c85656058aea88bf45aed2d39f2d41ff4b680565568c599b",
+      "changedAt": "2026-12-24T03:56:18Z"
+    },
+    {
+      "title": "2026年発売のPS5®ソフトをジャンル別に総まとめ！──③アドベンチャー／シミュレーションほか編",
+      "category": "games",
+      "summary": "12월 23일 PlayStation 일본 블로그에서 공개한 출시·공개 소식입니다.",
       "date": "2026-12-23",
       "sources": [
         {
           "label": "PlayStation 일본 블로그",
-          "url": "https://blog.ja.playstation.com/2026/12/23/20261223-requiem-eos-interview-feature-o/"
+          "url": "https://blog.ja.playstation.com/2026/12/23/20261223-adventure-simulation-etc-editorial-feature-s/"
         }
       ],
       "kind": "brief",
-      "publishedAt": "2026-12-23T01:00:00Z",
-      "contentHash": "bb38b8eb9cdf88004747fb58742986c71d0e68dfdd568d9c7642c3e5a5e84674",
-      "changedAt": "2026-12-23T03:53:04Z"
+      "publishedAt": "2026-12-23T08:00:00Z",
+      "contentHash": "c355be7b237eb44f5cf894d66300aa0060a04e977e6c13db2b60ef6e4bed1531",
+      "changedAt": "2026-12-24T03:56:18Z"
+    },
+    {
+      "title": "Animating worlds",
+      "category": "ai",
+      "summary": "12월 23일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
+      "date": "2026-12-23",
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/animating-worlds"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "contentHash": "4326fb1f90e3e8951b3e2366489ce0ebdf6986b45fd5cf67373d2108ec1ef5e9",
+      "changedAt": "2026-12-24T03:56:18Z"
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "category": "ai",
+      "summary": "12월 23일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
+      "date": "2026-12-23",
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "contentHash": "b69a200bdc28ce38088d1a35840106981d7a22e60c43123282d16a7f90982b83",
+      "changedAt": "2026-12-24T03:56:18Z"
     },
     {
       "title": "Cube Confirms Plans To Debut New Girl Group In Early 2027",
@@ -44,40 +187,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-22T21:32:26Z",
-      "contentHash": "8463e5220011c646e3441bf550e33696f91b5b651bf4a302b21855bc6cb1865a",
-      "changedAt": "2026-12-23T03:53:04Z"
-    },
-    {
-      "title": "UNB Announces Comeback Date And Details For First Return In 8 Years",
-      "category": "idols",
-      "summary": "12월 23일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-12-23",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1899513wpp/unb-announces-comeback-date-and-details-for-first-return-in-8-years"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-22T19:04:00Z",
-      "contentHash": "c7c62399579306c787dfefe5475269fe429e5635a921fc2a811cb1e4901abed2",
-      "changedAt": "2026-12-23T03:53:04Z"
-    },
-    {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "category": "ai",
-      "summary": "12월 23일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
-      "date": "2026-12-23",
-      "sources": [
-        {
-          "label": "OpenAI",
-          "url": "https://openai.com/index/chatgpt-financial-services-updates"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-22T19:00:00Z",
-      "contentHash": "292e11cbabe1f0cb33499bc67d149ffd32e9d432d6957a807d58bdd9aa55df56",
-      "changedAt": "2026-12-23T03:53:04Z"
+      "changedAt": "2026-12-23T03:53:04Z",
+      "contentHash": "8463e5220011c646e3441bf550e33696f91b5b651bf4a302b21855bc6cb1865a"
     },
     {
       "title": "[131話]エクソシストを堕とせない",
@@ -92,8 +203,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-22T15:00:00Z",
-      "contentHash": "2f12f305bb26e6f93ff939a6e5976aa8b5750a63c0b8c977c701f61f8ef8426c",
-      "changedAt": "2026-12-23T03:53:04Z"
+      "changedAt": "2026-12-23T03:53:04Z",
+      "contentHash": "2f12f305bb26e6f93ff939a6e5976aa8b5750a63c0b8c977c701f61f8ef8426c"
     },
     {
       "title": "[第232話]ジャンケットバンク",
@@ -108,8 +219,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-22T15:00:00Z",
-      "contentHash": "074e32074277cafc80e255e6c33d6bec26613052416b92b629ae6bc8fa336dcb",
-      "changedAt": "2026-12-23T03:53:04Z"
+      "changedAt": "2026-12-23T03:53:04Z",
+      "contentHash": "074e32074277cafc80e255e6c33d6bec26613052416b92b629ae6bc8fa336dcb"
     },
     {
       "title": "Yemen: EU 27 statement on the humanitarian situation",
@@ -123,8 +234,38 @@
         }
       ],
       "kind": "brief",
-      "contentHash": "5da4eefebe37456472926f83b03ee4d6a09600ae9d1aab828b08a6c384a9f724",
-      "changedAt": "2026-12-23T03:53:04Z"
+      "changedAt": "2026-12-23T03:53:04Z",
+      "contentHash": "5da4eefebe37456472926f83b03ee4d6a09600ae9d1aab828b08a6c384a9f724"
+    },
+    {
+      "title": "EthBench: how well does AI understand Ethereum?",
+      "category": "crypto",
+      "summary": "12월 23일 이더리움 재단에서 공개한 이더리움 생태계 소식입니다.",
+      "date": "2026-12-23",
+      "sources": [
+        {
+          "label": "이더리움 재단",
+          "url": "https://blog.ethereum.org/en/2026/12/23/ethbench"
+        }
+      ],
+      "kind": "brief",
+      "contentHash": "87fd87da4f4e1d76a647fd46915acfb6a864bd8e4fabdf4fff10b02592e5aeeb",
+      "changedAt": "2026-12-24T03:56:18Z"
+    },
+    {
+      "title": "Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures in view of Russia’s destabilis...",
+      "category": "world",
+      "summary": "12월 23일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
+      "date": "2026-12-23",
+      "sources": [
+        {
+          "label": "유럽연합 이사회",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-russia-s-destabilising-activities/"
+        }
+      ],
+      "kind": "brief",
+      "contentHash": "dedbe7a3c83a674a508de4008a585657c804a5ced89940d394f5507e1b288393",
+      "changedAt": "2026-12-24T03:56:18Z"
     },
     {
       "title": "ニュースリリース「映画『ゼルダの伝説』のオフィシャルトレーラーおよび新たなキャストを公開」を公開しました。",
@@ -154,8 +295,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-22T12:00:00Z",
-      "contentHash": "7bb00484bb43c6a2e903b819cb052ede489617e1d97251a4070d452e5dba9939",
-      "changedAt": "2026-12-23T03:53:04Z"
+      "changedAt": "2026-12-23T03:53:04Z",
+      "contentHash": "7bb00484bb43c6a2e903b819cb052ede489617e1d97251a4070d452e5dba9939"
     },
     {
       "title": "2026年発売のPS5®ソフトをジャンル別に総まとめ！──②アクション／シューティング編",
@@ -170,8 +311,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-22T08:00:00Z",
-      "contentHash": "8e441bc707056dd355cb28bc88b30c8d2912cc5fc1383aed27708804e643df8a",
-      "changedAt": "2026-12-23T03:53:04Z"
+      "changedAt": "2026-12-23T03:53:04Z",
+      "contentHash": "8e441bc707056dd355cb28bc88b30c8d2912cc5fc1383aed27708804e643df8a"
     },
     {
       "title": "UTme!×「ONE PIECE熊本復興プロジェクト」コラボレーション 熊本県内の9店舗で、熊本復興支援Tシャツを12月25日（金）から発売",
@@ -218,8 +359,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-22T00:00:00Z",
-      "contentHash": "cea652730f1292653dfa110ff8a7bf39c97a03d911a62b35a782f45978716246",
-      "changedAt": "2026-12-23T03:53:04Z"
+      "changedAt": "2026-12-23T03:53:04Z",
+      "contentHash": "cea652730f1292653dfa110ff8a7bf39c97a03d911a62b35a782f45978716246"
     },
     {
       "title": "WTIC is available for trading!",
@@ -297,8 +438,8 @@
         }
       ],
       "kind": "brief",
-      "contentHash": "edc82c58a24559dfc38780384f85d009ea1f1d3fe3c3652dda2e98fb9556eeec",
-      "changedAt": "2026-12-22T04:40:40Z"
+      "changedAt": "2026-12-22T04:40:40Z",
+      "contentHash": "edc82c58a24559dfc38780384f85d009ea1f1d3fe3c3652dda2e98fb9556eeec"
     },
     {
       "title": "아이들, 단체·솔로 전방위 맹활약…글로벌 톱티어 위상 입증",
@@ -312,8 +453,8 @@
         }
       ],
       "kind": "brief",
-      "contentHash": "8a68f59b5fe9f7a58cef3f79dd7fb3a7db6920b2e664d738060a1949443a5520",
-      "changedAt": "2026-12-23T03:53:04Z"
+      "changedAt": "2026-12-23T03:53:04Z",
+      "contentHash": "8a68f59b5fe9f7a58cef3f79dd7fb3a7db6920b2e664d738060a1949443a5520"
     },
     {
       "title": "Introducing OpenAI Voyager",
@@ -454,8 +595,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-20T15:00:00Z",
-      "contentHash": "e08a732c5df2c0077ad429658e4226dec1acdbdf9bec0072f6563aee181e24f3",
-      "changedAt": "2026-12-21T02:55:52Z"
+      "changedAt": "2026-12-21T02:55:52Z",
+      "contentHash": "e08a732c5df2c0077ad429658e4226dec1acdbdf9bec0072f6563aee181e24f3"
     },
     {
       "title": "[第219話]ラーメン赤猫",
@@ -1180,146 +1321,6 @@
       "kind": "brief",
       "changedAt": "2026-12-16T10:28:26Z",
       "contentHash": "3735f5927efc65883823656e3931dd8edfe560b0e08f2fe1aa5e2fe29113fa18"
-    },
-    {
-      "title": "G20 summit - Doral Declaration - Miami, United States, 14-15 December 2026",
-      "category": "world",
-      "summary": "12월 16일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
-      "date": "2026-12-16",
-      "sources": [
-        {
-          "label": "유럽연합 이사회",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/g20-summit-doral-declaration-miami-united-states-14-15-december-2026/"
-        }
-      ],
-      "kind": "brief",
-      "changedAt": "2026-12-16T10:28:26Z",
-      "contentHash": "d5482d302243bb08bd176bc428a47056c6e21a21299bca4df391d61b3e936a9f"
-    },
-    {
-      "title": "ENHYPEN Enters Billboard Hot 100 For 1st Time With “I Want You”",
-      "category": "idols",
-      "summary": "12월 15일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-12-15",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1897580wpp/enhypen-enters-billboard-hot-100-for-1st-time-with-i-want-you"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-15T14:28:55Z",
-      "changedAt": "2026-12-15T17:22:48Z",
-      "contentHash": "bf774e5cb2dce8932e4d3eef62b0b597b7c764dc38f6e5c965f1ab24740a67fa"
-    },
-    {
-      "title": "『Until Dawn 2 -祟り島の惨劇-』のサウンドトラックに迫る！",
-      "category": "games",
-      "summary": "12월 15일 PlayStation 일본 블로그에서 공개한 게임·서비스 소식입니다.",
-      "date": "2026-12-15",
-      "sources": [
-        {
-          "label": "PlayStation 일본 블로그",
-          "url": "https://blog.ja.playstation.com/2026/12/15/20261215-untildawn2-deep-dive-feature-o/"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-15T06:39:57Z",
-      "changedAt": "2026-12-15T17:22:48Z",
-      "contentHash": "a0a2c057daebf95d0100dc693a5b6aa859eed81aeb083749b974cd65fc6db4ed"
-    },
-    {
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "category": "ai",
-      "summary": "12월 15일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
-      "date": "2026-12-15",
-      "sources": [
-        {
-          "label": "OpenAI",
-          "url": "https://openai.com/index/enterprise-ai-in-2027"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-15T06:00:00Z",
-      "changedAt": "2026-12-15T17:22:48Z",
-      "contentHash": "a08916a35db268addd6ccdf3c8ea0c17ff53eaa0893982246effb0962ce2e04d"
-    },
-    {
-      "title": "【12月15日追加】「ファミリーコンピュータ＆スーパーファミコン＆ゲームボーイ Nintendo Classics」に追加タイトルを配信開始。",
-      "category": "games",
-      "summary": "12월 15일 닌텐도 일본에서 공개한 출시·공개 소식입니다.",
-      "date": "2026-12-15",
-      "sources": [
-        {
-          "label": "닌텐도 일본",
-          "url": "https://www.nintendo.com/jp/topics/article/dce40de7-e347-4291-8dff-ccff8667c001"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-15T01:16:39Z",
-      "changedAt": "2026-12-15T17:22:48Z"
-    },
-    {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "category": "ai",
-      "summary": "12월 15일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
-      "date": "2026-12-15",
-      "sources": [
-        {
-          "label": "OpenAI",
-          "url": "https://openai.com/index/norad-tracks-santa-2026"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-14T20:00:00Z",
-      "changedAt": "2026-12-15T17:22:48Z",
-      "contentHash": "6cf7c15a46a18d16b975a9be5b03ce3e1b51e6955d0cc1235d7d8f426331c507"
-    },
-    {
-      "title": "ECB selects design for new euro banknotes",
-      "category": "stocks",
-      "summary": "12월 15일 유럽중앙은행에서 공개한 경제·금융 정책 소식입니다.",
-      "date": "2026-12-15",
-      "sources": [
-        {
-          "label": "유럽중앙은행",
-          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-14T16:40:00Z",
-      "changedAt": "2026-12-15T17:22:48Z"
-    },
-    {
-      "title": "【新着】クレヨンしんちゃん外伝/美人な妹と、私 （ショートアニメ）",
-      "category": "anime",
-      "summary": "12월 15일 d애니메스토어에서 공개한 애니메이션 배급 소식입니다.",
-      "date": "2026-12-15",
-      "sources": [
-        {
-          "label": "d애니메스토어",
-          "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13842"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-14T15:00:00Z",
-      "changedAt": "2026-12-15T17:22:48Z",
-      "contentHash": "52d90dd73fde716b39667ec4a6724d471a2dad59db64efe1d0de6d55073280c2"
-    },
-    {
-      "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
-      "category": "stocks",
-      "summary": "12월 15일 유럽중앙은행에서 공개한 경제·금융 정책 소식입니다.",
-      "date": "2026-12-15",
-      "sources": [
-        {
-          "label": "유럽중앙은행",
-          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-14T15:00:00Z",
-      "changedAt": "2026-12-15T17:22:48Z"
     }
   ]
 }
