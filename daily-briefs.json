@@ -1,6 +1,44 @@
 {
   "records": [
     {
+      "title": "[第179話]僕の武器は攻撃力１の針しかない",
+      "category": "comics",
+      "summary": "12월 27일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-27",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258425838818"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-26T15:00:00Z",
+      "contentHash": "18863413d73d25a9ebe10979916934b40425b3918ff2de8576fe7f7e7a8e86f0",
+      "changedAt": "2026-12-27T03:10:15Z",
+      "titleKo": "내 무기만 공격력 1의 뒤집는 데다",
+      "summaryKo": "소년 점프+에서 게시된 콘텐츠에서 주인공의 무기만 공격력 1의 뒤집는 데다라는 내용이 게시되었다. 이는 주인공의 전반적인 능력과 전략에 영향을 미칠 수 있는 중요한 요소이다.",
+      "whyKo": "주인공의 무기 강도가 낮아 전략적 대응이 필요하다"
+    },
+    {
+      "title": "[第16話]ルノリータ",
+      "category": "comics",
+      "summary": "12월 27일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-27",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/9253191258425838837"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-26T15:00:00Z",
+      "contentHash": "62b4425e36361af285af8489387b6ac6e3d395c104983cc64951bfe29acdc1ca",
+      "changedAt": "2026-12-27T03:10:15Z",
+      "titleKo": "루노리타",
+      "summaryKo": "소년 점프+에서 새로운 에피소드가 발매되었다. 이 에피소드는 루노리타라는 제목을 가지고 있으며, 코미кс 채널에서 제공된다.",
+      "whyKo": "새로운 코미кс 에피소드가 발매되어 관심을 끌고 있다."
+    },
+    {
       "title": "【新着】銀河漂流バイファム 消えた12人/銀河漂流バイファム “ケイトの記憶“涙の奪回作戦",
       "category": "anime",
       "summary": "12월 26일 d애니메스토어에서 공개한 애니메이션 배급 소식입니다.",
@@ -14,7 +52,10 @@
       "kind": "brief",
       "publishedAt": "2026-12-25T15:00:00Z",
       "contentHash": "71ebdbcadc4ae77ae23da0b30763b5e7bfb5dffb035320b33ee290f742a6cd95",
-      "changedAt": "2026-12-26T03:39:58Z"
+      "changedAt": "2026-12-26T03:39:58Z",
+      "titleKo": "银河漂流バイファム 新作작품 발표",
+      "summaryKo": "银河漂流バイファム이 'ケイトの記憶'라는 제목의 새로운 작품을 발표했습니다. 이 작품은 12명의 사라진 인물들의 이야기를 다루며, 감동을 주는 이야기를 전달할 예정입니다. 이 작품은 애니메이션 채널인 d애니메스토어에서 공개되었습니다.",
+      "whyKo": "새로운 작품이 발표되어 관심을 끌고 있습니다."
     },
     {
       "title": "【再配信】ダーティペア/魔動王グランゾート/魔動王グランゾート 最後のマジカル大戦/絶対無敵ライジンオー/勇者エクスカイザー/疾風！アイアンリーガー/覇王大系リューナイト/獣神ライガー",
@@ -30,7 +71,10 @@
       "kind": "brief",
       "publishedAt": "2026-12-25T15:00:00Z",
       "contentHash": "44504b265f87681005dc8c4f5867a8cde7929a4f9b3c02237494fda883d9d80b",
-      "changedAt": "2026-12-26T03:39:58Z"
+      "changedAt": "2026-12-26T03:39:58Z",
+      "titleKo": "다시 배포되는 애니메이션 제목 리스트",
+      "summaryKo": "다시 배포되는 애니메이션 제목 리스트로, 다이 편피어, 마동왕 그랜조트, 마동왕 그랜조트 마지막 마지컬 대전, 절대 무제 라이진 오, 용자 엑스카이저, 흉풍! 아이언 리ーガ이, 바왕 대계 리루나이트, 동신 라이가르가 포함된다.",
+      "whyKo": "다시 배포되는 애니메이션 제목 리스트로, 새로운 시청자들에게 유명한 작품을 다시 제공한다."
     },
     {
       "title": "[第27歩目]あっ、悪魔ちゃん",
@@ -45,8 +89,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-25T15:00:00Z",
-      "contentHash": "d90909397c1025561ebe2cd84940fa8a4f040dd8ad95f0f58e309328d7c120bc",
-      "changedAt": "2026-12-26T03:39:58Z"
+      "changedAt": "2026-12-26T03:39:58Z",
+      "contentHash": "d90909397c1025561ebe2cd84940fa8a4f040dd8ad95f0f58e309328d7c120bc"
     },
     {
       "title": "[6話]ハーレム勇者伝説",
@@ -61,8 +105,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-25T15:00:00Z",
-      "contentHash": "11a4202c88ff3826e8081dfd60217add88792ae8f6ee07985f1648c2435cdbec",
-      "changedAt": "2026-12-26T03:39:58Z"
+      "changedAt": "2026-12-26T03:39:58Z",
+      "contentHash": "11a4202c88ff3826e8081dfd60217add88792ae8f6ee07985f1648c2435cdbec"
     },
     {
       "title": "Watch: Performances From 2026 SBS Gayo Daejeon – Day 2",
@@ -78,7 +122,10 @@
       "kind": "brief",
       "publishedAt": "2026-12-25T12:55:24Z",
       "contentHash": "23c21cc68ce587c84ecfb6d6c4a244a4d3a519ac30274c32414d1d568d4e9c27",
-      "changedAt": "2026-12-26T03:39:58Z"
+      "changedAt": "2026-12-26T03:39:58Z",
+      "titleKo": "2026 SBS Gayo Daejeon 날짜 공개",
+      "summaryKo": "2026 SBS Gayo Daejeon이 12월 25일에 개최되었으며, TWS의 Shinyu, BLACKPINK의 Jisoo, BOYNEXTDOOR의 Woonhak이 주연을 맡았습니다. 이날 공연에서는 Jisoo가 'Mistletoe'를 연주했습니다. 이 이벤트는 KINTEX에서 진행되었으며, 소소피에서 최초로 공개되었습니다.",
+      "whyKo": "2026 SBS Gayo Daejeon이 12월 25일에 개최되었음을 확인할 수 있다."
     },
     {
       "title": "CORTIS Takes 13th Win For “REDRED” On “Music Bank”",
@@ -94,7 +141,10 @@
       "kind": "brief",
       "publishedAt": "2026-12-25T11:05:59Z",
       "contentHash": "22d9716e5fef5c624434ab1c512997b4f4704359686d5bc1b39b9db0403483b5",
-      "changedAt": "2026-12-26T03:39:58Z"
+      "changedAt": "2026-12-26T03:39:58Z",
+      "titleKo": "CORTIS 13번째 수상 'REDRED'로 '음악뱅크' 승리",
+      "summaryKo": "CORTIS가 '음악뱅크'에서 'REDRED'로 13번째 수상했다. KBS 2TV의 '음악뱅크'는 12월 25일 새로운 에피소드를 방영하지 않았지만, 이주일에 수상자 발표를 진행했다. CORTIS는 'REDRED'로 6,464점의 점수를 얻어 승리를 차지했다.",
+      "whyKo": "CORTIS가 '음악뱅크'에서 13번째 수상하며 'REDRED'로 성공을 이어간다."
     },
     {
       "title": "配信終了のお知らせ 時光代理人 -LINK CLICK-/乙女ゲームの破滅フラグしかない悪役令嬢に転生してしまった… シリーズ2作品/神達に拾われた男/異世界はスマートフォンとともに。/他 全42作品",
@@ -110,7 +160,10 @@
       "kind": "brief",
       "publishedAt": "2026-12-25T10:30:00Z",
       "contentHash": "3f70e7388e96240938fe62e476a87d2170abc22e26e7391ea5548034ed2d8835",
-      "changedAt": "2026-12-26T03:39:58Z"
+      "changedAt": "2026-12-26T03:39:58Z",
+      "titleKo": "시공 대원 - LINK CLICK - 서비스 종료 공지",
+      "summaryKo": "시공 대원 - LINK CLICK -는 애니메스토어에서 서비스 종료를 알렸습니다. 이 작품은 42개의 작품 중 하나로, 애니메스토어 채널에서 제공되었습니다. 서비스 종료는 사용자들에게 중요한 변화를 가져올 수 있습니다.",
+      "whyKo": "서비스 종료로 사용자들에게 중요한 변화를 가져올 수 있습니다."
     },
     {
       "title": "PlayStation®Plus「ゲームカタログ」最新おすすめガイド 2026 Winter",
@@ -126,7 +179,10 @@
       "kind": "brief",
       "publishedAt": "2026-12-25T08:00:00Z",
       "contentHash": "bcac4251296eb34912ec791b4e1ddf593d14b1f087a687b94bc066f41de4482f",
-      "changedAt": "2026-12-26T03:39:58Z"
+      "changedAt": "2026-12-26T03:39:58Z",
+      "titleKo": "PS 플러스 게임 카탈로그 2026 겨울 최신 추천",
+      "summaryKo": "PS 플러스가 2026 겨울에 게임 카탈로그를 업데이트하여 300개 이상의 PS5 및 PS4 게임을 추천합니다. 이 서비스는 PS 플러스 에ク스트라와 프리미엄을 대상으로 하며, 사용자에게 최신 게임을 제공합니다.",
+      "whyKo": "2026 겨울에 최신 게임을 제공하는 PS 플러스 게임 카탈로그가 업데이트됨"
     },
     {
       "title": "【2.5次元舞台】舞台『ジョーカー・ゲームⅢ』",
@@ -157,7 +213,10 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-25T01:04:32Z",
-      "changedAt": "2026-12-25T03:42:17Z"
+      "changedAt": "2026-12-25T03:42:17Z",
+      "titleKo": "레ゴ 슈퍼마리오 신상품 2027년 1월 1일 발매",
+      "summaryKo": "니 Nintendo 일본에서 2027년 1월 1일 발매 예정인 레고 슈퍼마리오 신상품은 마리오 인형이 포함된 신상품이다. 이 제품은 레고 브랜드의 새로운 제품으로, 마리오 인형이 포함된 신상품이다.",
+      "whyKo": "2027년 1월 1일 발매 예정인 레고 슈퍼마리오 신상품이 마리오 인형이 포함된 제품으로 주목받고 있다."
     },
     {
       "title": "[24話]世界を繋ぎ尽くすインターネット巫女",
@@ -204,7 +263,10 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-24T07:00:00Z",
-      "changedAt": "2026-12-25T03:42:17Z"
+      "changedAt": "2026-12-25T03:42:17Z",
+      "titleKo": "이사벨 스펜발: 프랑크푸르트 일간지 인터뷰",
+      "summaryKo": "이사벨 스펜발이 프랑크푸르트 일간지와의 인터뷰를 진행했다. 이 인터뷰는 유럽중앙은행에서 제공한 자료에 따르면, 이사벨 스펜발은 유럽중앙은행의 중요한 역할을 수행하고 있는 인물로 알려져 있다.",
+      "whyKo": "이사벨 스펜발이 프랑크푸르트 일간지와의 인터뷰를 진행함으로써 유럽중앙은행의 중요한 인물이 주목받게 되었다."
     },
     {
       "title": "好きなキャラクターのアイコンを作ってみませんか？ これまで配布したアイコンパーツが日替わりで再登場。",
@@ -313,7 +375,10 @@
       ],
       "kind": "brief",
       "contentHash": "e3dde808ae53a9b11bfaf56fc73389ce998c0db0a685330288b6811c49af4a3d",
-      "changedAt": "2026-12-25T03:42:17Z"
+      "changedAt": "2026-12-25T03:42:17Z",
+      "titleKo": "유럽연합 지도자들, 공동선언 발표",
+      "summaryKo": "유럽연합 이사회에서 유럽연합 이사회의 의장, 유럽Commission 의장, 프랑스 대통령, 독일 연방 총리, 이탈리아 총리, 폴란드 총리, 영국 총리가 공동으로 선언을 발표했다. 이 선언은 유럽연합의 협력과 미래 전망을 다루고 있다.",
+      "whyKo": "유럽연합의 주요 국가 지도자들이 협력과 미래 전망에 대한 공동선언을 발표함으로써 유럽의 방향성을 제시했다."
     },
     {
       "title": "BESTie Confirms Comeback Plans; Reportedly Returning In March",
@@ -344,8 +409,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-23T08:01:54Z",
-      "contentHash": "a440c8338db73a60c85656058aea88bf45aed2d39f2d41ff4b680565568c599b",
-      "changedAt": "2026-12-24T03:56:18Z"
+      "changedAt": "2026-12-24T03:56:18Z",
+      "contentHash": "a440c8338db73a60c85656058aea88bf45aed2d39f2d41ff4b680565568c599b"
     },
     {
       "title": "2026年発売のPS5®ソフトをジャンル別に総まとめ！──③アドベンチャー／シミュレーションほか編",
@@ -360,8 +425,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-23T08:00:00Z",
-      "contentHash": "c355be7b237eb44f5cf894d66300aa0060a04e977e6c13db2b60ef6e4bed1531",
-      "changedAt": "2026-12-24T03:56:18Z"
+      "changedAt": "2026-12-24T03:56:18Z",
+      "contentHash": "c355be7b237eb44f5cf894d66300aa0060a04e977e6c13db2b60ef6e4bed1531"
     },
     {
       "title": "Animating worlds",
@@ -485,8 +550,8 @@
         }
       ],
       "kind": "brief",
-      "contentHash": "dedbe7a3c83a674a508de4008a585657c804a5ced89940d394f5507e1b288393",
-      "changedAt": "2026-12-24T03:56:18Z"
+      "changedAt": "2026-12-24T03:56:18Z",
+      "contentHash": "dedbe7a3c83a674a508de4008a585657c804a5ced89940d394f5507e1b288393"
     },
     {
       "title": "ニュースリリース「映画『ゼルダの伝説』のオフィシャルトレーラーおよび新たなキャストを公開」を公開しました。",
@@ -1291,38 +1356,6 @@
       "publishedAt": "2026-12-17T05:32:47Z",
       "changedAt": "2026-12-18T02:58:29Z",
       "contentHash": "0292051ffca3035eda216fc7916bc1f770de3b8e50cec1ee3bfe3971fae7e141"
-    },
-    {
-      "title": "『仁王３』DLC第二弾「天草大乱」が本日12月17日（木）発売開始！",
-      "category": "games",
-      "summary": "12월 17일 PlayStation 일본 블로그에서 공개한 출시·공개 소식입니다.",
-      "date": "2026-12-17",
-      "sources": [
-        {
-          "label": "PlayStation 일본 블로그",
-          "url": "https://blog.ja.playstation.com/2026/12/17/20261217-nioh3-post-launch-update-o/"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-17T05:00:00Z",
-      "changedAt": "2026-12-18T02:58:29Z",
-      "contentHash": "8a2ad0d67c1cc75bd816a5f97dffcafa66913ea5d670601a5c759127328367d3"
-    },
-    {
-      "title": "Bae Jin Young Announces 1st-Ever Solo Comeback With Teaser For “26”",
-      "category": "idols",
-      "summary": "12월 17일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-12-17",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1898058wpp/bae-jin-young-announces-1st-ever-solo-comeback-with-teaser-for-26"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-17T03:59:23Z",
-      "changedAt": "2026-12-18T02:58:29Z",
-      "contentHash": "2959f9c324df6a676d44e9e72e90a32de2f2c0080d950b6a2fa972e1b6fff414"
     }
   ]
 }
