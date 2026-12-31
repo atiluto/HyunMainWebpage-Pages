@@ -1,6 +1,118 @@
 {
   "records": [
     {
+      "title": "CORTIS, BESTie, ILLIT, And More Top Circle Weekly Charts",
+      "category": "idols",
+      "summary": "12월 31일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1901686wpp/cortis-bestie-illit-and-more-top-circle-weekly-charts"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-30T21:37:42Z",
+      "contentHash": "b454d3e9e8b62e8edbe9e94052980236d2f99241537a35d46c03e346bc0f4149",
+      "changedAt": "2026-12-31T04:05:58Z"
+    },
+    {
+      "title": "Watch: Performances From 2026 Music Bank Global Festival In Japan Day 2",
+      "category": "idols",
+      "summary": "12월 31일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1901679wpp/watch-performances-from-2026-music-bank-global-festival-in-japan-day-2"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-30T20:07:00Z",
+      "contentHash": "6ee32c5c103e72bac1cea1884bfb0558db88f6675689f93a1f1535c70a09a4cd",
+      "changedAt": "2026-12-31T04:05:58Z"
+    },
+    {
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "category": "stocks",
+      "summary": "12월 31일 미국 연방준비제도에서 공개한 경제·금융 정책 소식입니다.",
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "label": "미국 연방준비제도",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-30T19:00:00Z",
+      "contentHash": "8360eddbf25b61ca7584004ee3949cdc663fc9c8aafb4b3ea05700f97bf2bbb3",
+      "changedAt": "2026-12-31T04:05:58Z"
+    },
+    {
+      "title": "PlayStation®Plus 1月のフリープレイに『Ghost of Yōtei Legends／冥人奇譚』『Kena: Bridge of Spirits』『Party Animals』『Tails of Iron 2: Whiskers of Winter』の4タイトルが登場！",
+      "category": "games",
+      "summary": "12월 31일 PlayStation 일본 블로그에서 공개한 게임·서비스 소식입니다.",
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "label": "PlayStation 일본 블로그",
+          "url": "https://blog.ja.playstation.com/2026/12/31/20261231-psplus-freeplay-o/"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-30T17:59:23Z",
+      "contentHash": "cedd743811411e0a86223dfe87a7b9ef203cdea1ebc7b0e78b7c1473176c5287",
+      "changedAt": "2026-12-31T04:05:58Z"
+    },
+    {
+      "title": "【冬アニメ新着】「魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる」がdアニメストア他にて2社独占見放題配信スタート!!",
+      "category": "anime",
+      "summary": "12월 31일 d애니메스토어에서 공개한 애니메이션 배급 소식입니다.",
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "label": "d애니메스토어",
+          "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13889"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-30T15:00:00Z",
+      "contentHash": "681d37740d6583bcc1f2da9cb1eede35a34c85ed05a941bef9e9d858007376c6",
+      "changedAt": "2026-12-31T04:05:58Z"
+    },
+    {
+      "title": "[第152話]幼稚園WARS",
+      "category": "comics",
+      "summary": "12월 31일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/14369603304938009964"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-30T15:00:00Z",
+      "contentHash": "cceab76eca3c4b20e6ea9027b7ac18cf7e6bf545158aed986404c925034f99e7",
+      "changedAt": "2026-12-31T04:05:58Z"
+    },
+    {
+      "title": "[4484回]猫田びより",
+      "category": "comics",
+      "summary": "12월 31일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/14369603304938010112"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-30T15:00:00Z",
+      "contentHash": "780ece59b68ec0e8869c09c7b78b08f4d5e294d1b952926ffe3bb36fbd7511aa",
+      "changedAt": "2026-12-31T04:05:58Z"
+    },
+    {
       "title": "QUIZ: It’s Almost 2027—Tell Us Your Favorite K-Pop Tracks From 2026 And We’ll Predict Your Future Year",
       "category": "idols",
       "summary": "12월 30일 Soompi에서 공개한 K-pop·음악 소식입니다.",
@@ -29,8 +141,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-30T00:39:47Z",
-      "contentHash": "4e2b935e964ce2784f4f2b1c17c0849d426ed758a8526665c4ac843bc5cafe0a",
       "changedAt": "2026-12-30T03:58:09Z",
+      "contentHash": "4e2b935e964ce2784f4f2b1c17c0849d426ed758a8526665c4ac843bc5cafe0a",
       "titleKo": "YG, 2027년에 남녀 그룹 동시에 데뷔 계획 발표",
       "summaryKo": "YG 엔터테인먼트는 역사상 처음으로 2027년에 남녀 그룹을 동시에 데뷔하게 될 계획을 발표했다. 12월 30일 공식적으로 이 계획을 발표하며, 2027년에 두 그룹이 동시에 출시될 예정이다.",
       "whyKo": "YG가 역사상 처음으로 2027년에 남녀 그룹을 동시에 데뷔하게 되어 주목받고 있다."
@@ -49,10 +161,10 @@
       "kind": "brief",
       "publishedAt": "2026-12-29T19:00:00Z",
       "contentHash": "c8baab7d169f4ea3708c66b6b0b556ff6949086fe0deab6e832df1394e4b5ed4",
-      "changedAt": "2026-12-30T03:58:09Z",
       "titleKo": "연방준비제도, 연간 자산 규모 기준 공개",
       "summaryKo": "미국 연방준비제도는 커뮤니티 재정복구법에 따라 연간 자산 규모 기준을 공식 발표했다. 이 기준은 금융기관이 지역 사회에 제공해야 하는 최소 자산 수준을 정의하며, 금융 서비스의 접근성과 평등성을 강화하는 데 기여할 것으로 기대된다.",
-      "whyKo": "금융기관의 지역 사회 지원 수준을 평가하는 기준이 업데이트됨으로써 금융 접근성 향상이 기대된다."
+      "whyKo": "금융기관의 지역 사회 지원 수준을 평가하는 기준이 업데이트됨으로써 금융 접근성 향상이 기대된다.",
+      "changedAt": "2026-12-30T03:58:09Z"
     },
     {
       "title": "[第233話]ジャンケットバンク",
@@ -67,8 +179,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-29T15:00:00Z",
-      "contentHash": "074e32074277cafc80e255e6c33d6bec26613052416b92b629ae6bc8fa336dcb",
       "changedAt": "2026-12-30T03:58:09Z",
+      "contentHash": "074e32074277cafc80e255e6c33d6bec26613052416b92b629ae6bc8fa336dcb",
       "titleKo": "제233화 자이니켓은이",
       "summaryKo": "소년 점프+ 채널에서 제233화가 발매되었다. 이화는 자이니켓은이로 제목이 되었다. 이 작품은 코미кс 채널에서连载되고 있다.",
       "whyKo": "새로운 코미кс 이야기가 추가되었다."
@@ -86,8 +198,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-29T15:00:00Z",
-      "contentHash": "f0615d8ba24e00c94bf1ebb5415f7ba3f1b59a7a43044c34f4c1399abd94a7a8",
       "changedAt": "2026-12-30T03:58:09Z",
+      "contentHash": "f0615d8ba24e00c94bf1ebb5415f7ba3f1b59a7a43044c34f4c1399abd94a7a8",
       "titleKo": "마리지 토클린",
       "summaryKo": "소년 점프+에서 새로운 코미кс 작품 '마리지 토클린'이 발표되었다. 이 작품은 소년 점프+의 코미кс 채널에서 공개되었으며, 새로운 시리즈로 주목받고 있다.",
       "whyKo": "새로운 코미кс 시리즈가 발표되어 관심을 끌고 있다."
@@ -152,8 +264,8 @@
         }
       ],
       "kind": "brief",
-      "contentHash": "6a86c48a42fa71dfa9856ff55beb92042f6dca1e58f676127cd4031604655bb5",
       "changedAt": "2026-12-30T03:58:09Z",
+      "contentHash": "6a86c48a42fa71dfa9856ff55beb92042f6dca1e58f676127cd4031604655bb5",
       "titleKo": "김재중, 내년 1월 23·24일 단독 콘서트 개최",
       "summaryKo": "김재중이 내년 1월 23일과 24일 서울에서 단독 콘서트 'RE:AL'를 개최할 예정이다. 이 콘서트는 김재중의 새해 생일을 맞아 팬들과 함께하는 행사로, 2027 KIM JAE JOONG J-Party Asia Tour Concert의 일환으로 진행된다.",
       "whyKo": "김재중이 내년 1월 23·24일 서울에서 단독 콘서트를 개최할 예정으로, 팬들과의 소통과 소통의 기회를 제공할 예정이다."
@@ -170,8 +282,8 @@
         }
       ],
       "kind": "brief",
-      "contentHash": "4a8c7808dd932ee9d031cf16037dac51f5147f3588c2d77aaf65fc8bd878c355",
       "changedAt": "2026-12-30T03:58:09Z",
+      "contentHash": "4a8c7808dd932ee9d031cf16037dac51f5147f3588c2d77aaf65fc8bd878c355",
       "titleKo": "Baby DONT Cry, 일본 ‘도쿄 걸즈 컬렉션 시즈오카 2027’ 오프닝 & 공식 응원송 주인공 낙점",
       "summaryKo": "Baby DONT Cry가 일본 대표 패션 축제인 도쿄 걸즈 컬렉션 시즈오카 2027에 오프닝 무대를 맡으며 현지 데뷔를 기대감을 높인다. 공식 응원송 주인공으로 선정되어 주목받고 있다.",
       "whyKo": "Baby DONT Cry가 일본 대표 패션 축제에 참가해 현지 데뷔 기대감을 높인다."
@@ -189,10 +301,10 @@
       ],
       "kind": "brief",
       "contentHash": "7cff044e51b7292c30e315d124ce4e12cfd1cd8b198598de5d80b2c8248a50d1",
-      "changedAt": "2026-12-30T03:58:09Z",
       "titleKo": "이더리움 2027년 1월 7일 업데이트로 자동 타이머 스파이크 일시 중단",
       "summaryKo": "이더리움 재단이 2027년 1월 7일 06:27:35 UTC 전에 블록체인 클라이언트를 업데이트해야 하는 안내를 내렸다. 업데이트 후, EIP-8560은 자동 타이머 스파이크를 일시 중지할 예정이다. 이 업데이트는 노드나 검증자 운영자에게 필수적인 조치이며, 일반 사용자는 추가 조치가 필요하지 않다.",
-      "whyKo": "이 업데이트로 자동 타이머 스파이크가 일시 중단되어 검증자 운영자에게 영향을 줄 수 있음"
+      "whyKo": "이 업데이트로 자동 타이머 스파이크가 일시 중단되어 검증자 운영자에게 영향을 줄 수 있음",
+      "changedAt": "2026-12-30T03:58:09Z"
     },
     {
       "title": "CODE KUNST & BTS’s Jungkook Take 2nd Win For “Love is Blind” On “SHOW K-POP”",
@@ -224,10 +336,10 @@
       "kind": "brief",
       "publishedAt": "2026-12-28T08:00:00Z",
       "contentHash": "ae60f06bde1cfcdf0935afc9c797547bad46832cc098f74b6274ab57710bd55e",
-      "changedAt": "2026-12-29T05:08:11Z",
       "titleKo": "2027년 PS5 최신 10개 게임 공개",
       "summaryKo": "2027년 2월 이후 발매 예정인 PS5 게임 10개를 선정, 주목할 점을 소개. 주요 작품에는 'ペルソナ４ リバイバル', 'Wo Long 2: Win' 등이 포함됨.",
-      "whyKo": "2027년 PS5 최신 게임 10개가 공개되며 주요 작품이 포함되어 주목할 만함."
+      "whyKo": "2027년 PS5 최신 게임 10개가 공개되며 주요 작품이 포함되어 주목할 만함.",
+      "changedAt": "2026-12-29T05:08:11Z"
     },
     {
       "title": "年末年始休業のお知らせ",
@@ -242,8 +354,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-28T03:21:26Z",
-      "contentHash": "a85a3b1edbfc4ba7a26221c6e015dd3d7bdee627767b72dc626bfbb5cfcba499",
       "changedAt": "2026-12-28T03:43:29Z",
+      "contentHash": "a85a3b1edbfc4ba7a26221c6e015dd3d7bdee627767b72dc626bfbb5cfcba499",
       "titleKo": "PLAYISM, 2026년 12월 29일부터 2027년 1월 3일까지 휴업 알림",
       "summaryKo": "PLAYISM은 2026년 12월 29일부터 2027년 1월 3일까지 휴업을 진행할 예정입니다. 휴업 기간 동안 서비스가 중단될 수 있으므로 이용객의 혼란을 드려요. 휴업 일정은 공식적으로 발표되었습니다.",
       "whyKo": "PLAYISM이 휴업 기간을 발표해 사용자에게 사전 알림을 제공함"
@@ -309,8 +421,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-27T09:00:00Z",
-      "contentHash": "ccd2ca9dc411a90265dc3c852a5b59e1b9afacf8c84ff8ca21ce45fe23cb7ef3",
-      "changedAt": "2026-12-28T03:43:29Z"
+      "changedAt": "2026-12-28T03:43:29Z",
+      "contentHash": "ccd2ca9dc411a90265dc3c852a5b59e1b9afacf8c84ff8ca21ce45fe23cb7ef3"
     },
     {
       "title": "[第179話]僕の武器は攻撃力１の針しかない",
@@ -1275,117 +1387,6 @@
       "publishedAt": "2026-12-19T15:00:00Z",
       "changedAt": "2026-12-20T02:40:26Z",
       "contentHash": "62b4425e36361af285af8489387b6ac6e3d395c104983cc64951bfe29acdc1ca"
-    },
-    {
-      "title": "[4話]ファンタズマリリィ",
-      "category": "comics",
-      "summary": "12월 20일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-12-20",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191258425837607"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-19T15:00:00Z",
-      "changedAt": "2026-12-20T02:40:26Z",
-      "contentHash": "994844d0a4169dd21039f96b7b6028566d1ca705de2f287dc0391029c57a419c"
-    },
-    {
-      "title": "Watch: Performances From 2026 KBS Song Festival",
-      "category": "idols",
-      "summary": "12월 19일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-12-19",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1898493wpp/watch-performances-from-2026-kbs-song-festival"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-18T17:55:01Z",
-      "changedAt": "2026-12-19T02:54:56Z",
-      "contentHash": "f1aedafcc0397096d10b6f1f1ae63a8b8c4dcfd43926484c48a34754ecb6bfdd"
-    },
-    {
-      "title": "【新着・再配信】「ONE PIECE FILM RED」他、劇場版ONE PIECE5作品が一挙配信開始♪",
-      "category": "anime",
-      "summary": "12월 19일 d애니메스토어에서 공개한 출시·공개 소식입니다.",
-      "date": "2026-12-19",
-      "sources": [
-        {
-          "label": "d애니메스토어",
-          "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13853"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-18T15:00:00Z",
-      "changedAt": "2026-12-19T02:54:56Z",
-      "contentHash": "1bbf1420152b5b4e20dcaca4e6b49428660240a9d6295028ee20b16d01bdc12a"
-    },
-    {
-      "title": "【レンタル開始】劇場版 前橋ウィッチーズ～魔女見習いのエモエモリーズ～",
-      "category": "anime",
-      "summary": "12월 19일 d애니메스토어에서 공개한 애니메이션 배급 소식입니다.",
-      "date": "2026-12-19",
-      "sources": [
-        {
-          "label": "d애니메스토어",
-          "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13852"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-18T15:00:00Z",
-      "changedAt": "2026-12-19T02:54:56Z",
-      "contentHash": "dccd9221d9084b820405d2d62721e22256c3bcbf193d4af9216a36136495291f"
-    },
-    {
-      "title": "[第26歩目]あっ、悪魔ちゃん",
-      "category": "comics",
-      "summary": "12월 19일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-12-19",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191258425837488"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-18T15:00:00Z",
-      "changedAt": "2026-12-19T02:54:56Z",
-      "contentHash": "d90909397c1025561ebe2cd84940fa8a4f040dd8ad95f0f58e309328d7c120bc"
-    },
-    {
-      "title": "[第7話]闇捨て穴",
-      "category": "comics",
-      "summary": "12월 19일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-12-19",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191258425837469"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-18T15:00:00Z",
-      "changedAt": "2026-12-19T02:54:56Z",
-      "contentHash": "73c9a501d7e025b071188fd9711f525e57fe4b845186b8679df1a010fa149397"
-    },
-    {
-      "title": "Council approves EU-UK fishing deal for 2027",
-      "category": "world",
-      "summary": "12월 19일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
-      "date": "2026-12-19",
-      "sources": [
-        {
-          "label": "유럽연합 이사회",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/council-approves-eu-uk-fishing-deal-for-2027/"
-        }
-      ],
-      "kind": "brief",
-      "changedAt": "2026-12-19T02:54:56Z",
-      "contentHash": "9dd842901c2abfb9099f8257b4ed41c15427557e104c61a36a39e3d60a5c8259"
     }
   ]
 }
