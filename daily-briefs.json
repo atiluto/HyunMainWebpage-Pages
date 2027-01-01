@@ -1,36 +1,100 @@
 {
   "records": [
     {
-      "title": "CORTIS, BESTie, ILLIT, And More Top Circle Weekly Charts",
-      "category": "idols",
-      "summary": "12월 31일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-12-31",
+      "title": "【新着】『恋姫†無双』『真・恋姫†無双』『真・恋姫†無双～乙女大乱～』 計3作品のパッケージ版がdアニメストア他にて独占配信開始！いつでも見放題で楽しめるこの機会にチェックしよう♪",
+      "category": "anime",
+      "summary": "1월 1일 d애니메스토어에서 공개한 출시·공개 소식입니다.",
+      "date": "2027-01-01",
       "sources": [
         {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1901686wpp/cortis-bestie-illit-and-more-top-circle-weekly-charts"
+          "label": "d애니메스토어",
+          "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13908"
         }
       ],
       "kind": "brief",
-      "publishedAt": "2026-12-30T21:37:42Z",
-      "contentHash": "b454d3e9e8b62e8edbe9e94052980236d2f99241537a35d46c03e346bc0f4149",
-      "changedAt": "2026-12-31T04:05:58Z"
+      "publishedAt": "2026-12-31T15:00:00Z",
+      "contentHash": "350e45a231e34dcfe5338a1b0f9fffb2b8f340b0e4e77eb161583de82a63b3d2",
+      "changedAt": "2027-01-01T04:24:35Z"
     },
     {
-      "title": "Watch: Performances From 2026 Music Bank Global Festival In Japan Day 2",
+      "title": "【新着】『味方が弱すぎて補助魔法に徹していた宮廷魔法師、追放されて最強を目指す』がdアニメストアにて独占配信開始！いつでも見放題で楽しめるこの機会にチェックしよう♪",
+      "category": "anime",
+      "summary": "1월 1일 d애니메스토어에서 공개한 출시·공개 소식입니다.",
+      "date": "2027-01-01",
+      "sources": [
+        {
+          "label": "d애니메스토어",
+          "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13907"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-31T15:00:00Z",
+      "contentHash": "db098b3ddc84fa7baf879271ebb9d32a621e79052cd54e6b87ae7239fdf4569e",
+      "changedAt": "2027-01-01T04:24:35Z"
+    },
+    {
+      "title": "[イラスト2]世界を繋ぎ尽くすインターネット巫女",
+      "category": "comics",
+      "summary": "1월 1일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2027-01-01",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/14369603304938010468"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-31T15:00:00Z",
+      "contentHash": "ade5451ac08ce5f196d2676896854c86ce2f8ebf757a8b010c2d5ae5712181c8",
+      "changedAt": "2027-01-01T04:24:35Z"
+    },
+    {
+      "title": "[第10話]うつろうカノジョたち",
+      "category": "comics",
+      "summary": "1월 1일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2027-01-01",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/14369603304938010309"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-31T15:00:00Z",
+      "contentHash": "e92e5f6fc92704effa81dd3c6e336ae4671c6e22eeb7a7a20e0fdc48212f8900",
+      "changedAt": "2027-01-01T04:24:35Z"
+    },
+    {
+      "title": "Artists Pose For Photo Wall At 2026 MBC Music Festival",
       "category": "idols",
       "summary": "12월 31일 Soompi에서 공개한 K-pop·음악 소식입니다.",
       "date": "2026-12-31",
       "sources": [
         {
           "label": "Soompi",
-          "url": "https://www.soompi.com/article/1901679wpp/watch-performances-from-2026-music-bank-global-festival-in-japan-day-2"
+          "url": "https://www.soompi.com/article/1901875wpp/artists-pose-for-photo-wall-at-2026-mbc-music-festival"
         }
       ],
       "kind": "brief",
-      "publishedAt": "2026-12-30T20:07:00Z",
-      "contentHash": "6ee32c5c103e72bac1cea1884bfb0558db88f6675689f93a1f1535c70a09a4cd",
-      "changedAt": "2026-12-31T04:05:58Z"
+      "publishedAt": "2026-12-31T13:19:11Z",
+      "contentHash": "8698182176c4ab5bd4053f11c38c3d56648a3e327c9be7f2b7ae84f998b2cca6",
+      "changedAt": "2027-01-01T04:24:35Z"
+    },
+    {
+      "title": "NCT’s Jaehyun Announces First Solo Concert Tour In Asia + New Album Release Date",
+      "category": "idols",
+      "summary": "12월 31일 Soompi에서 공개한 출시·공개 소식입니다.",
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1901763wpp/ncts-jaehyun-announces-first-solo-concert-tour-in-asia-new-album-release-date"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2026-12-31T05:57:05Z",
+      "contentHash": "537aa3814c1ed89f7626a13debb02dd653ad51944ad14e961c32f23899d3bae2",
+      "changedAt": "2027-01-01T04:24:35Z"
     },
     {
       "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
@@ -77,8 +141,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-30T15:00:00Z",
-      "contentHash": "681d37740d6583bcc1f2da9cb1eede35a34c85ed05a941bef9e9d858007376c6",
-      "changedAt": "2026-12-31T04:05:58Z"
+      "changedAt": "2026-12-31T04:05:58Z",
+      "contentHash": "681d37740d6583bcc1f2da9cb1eede35a34c85ed05a941bef9e9d858007376c6"
     },
     {
       "title": "[第152話]幼稚園WARS",
@@ -93,8 +157,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-30T15:00:00Z",
-      "contentHash": "cceab76eca3c4b20e6ea9027b7ac18cf7e6bf545158aed986404c925034f99e7",
-      "changedAt": "2026-12-31T04:05:58Z"
+      "changedAt": "2026-12-31T04:05:58Z",
+      "contentHash": "cceab76eca3c4b20e6ea9027b7ac18cf7e6bf545158aed986404c925034f99e7"
     },
     {
       "title": "[4484回]猫田びより",
@@ -109,8 +173,23 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-30T15:00:00Z",
-      "contentHash": "780ece59b68ec0e8869c09c7b78b08f4d5e294d1b952926ffe3bb36fbd7511aa",
-      "changedAt": "2026-12-31T04:05:58Z"
+      "changedAt": "2026-12-31T04:05:58Z",
+      "contentHash": "780ece59b68ec0e8869c09c7b78b08f4d5e294d1b952926ffe3bb36fbd7511aa"
+    },
+    {
+      "title": "0x00 Validators Are Going Away, Starting with Heze",
+      "category": "crypto",
+      "summary": "12월 31일 이더리움 재단에서 공개한 이더리움 생태계 소식입니다.",
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "label": "이더리움 재단",
+          "url": "https://blog.ethereum.org/en/2026/12/31/disallow-new-0x00-validators"
+        }
+      ],
+      "kind": "brief",
+      "contentHash": "d6fa9a7a8f9f442489fcdae63aee9eeac0854d4ef05ea96441090b39aa2c0f01",
+      "changedAt": "2027-01-01T04:24:35Z"
     },
     {
       "title": "QUIZ: It’s Almost 2027—Tell Us Your Favorite K-Pop Tracks From 2026 And We’ll Predict Your Future Year",
@@ -125,8 +204,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-30T03:00:54Z",
-      "contentHash": "86cc0e9344abd1fb774b7d427a71b641553464e4e936a319f698c42953e41052",
-      "changedAt": "2026-12-30T03:58:09Z"
+      "changedAt": "2026-12-30T03:58:09Z",
+      "contentHash": "86cc0e9344abd1fb774b7d427a71b641553464e4e936a319f698c42953e41052"
     },
     {
       "title": "YG Announces Plans To Debut New Boy Group And Girl Group In 2027",
@@ -217,8 +296,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-28T16:05:00Z",
-      "contentHash": "d255b437787c42b7a55ed3a9165bcc28609a9e68cae190070c0eb4d92079c74a",
-      "changedAt": "2026-12-29T05:08:11Z"
+      "changedAt": "2026-12-29T05:08:11Z",
+      "contentHash": "d255b437787c42b7a55ed3a9165bcc28609a9e68cae190070c0eb4d92079c74a"
     },
     {
       "title": "[第257話]ダンダダン",
@@ -300,11 +379,11 @@
         }
       ],
       "kind": "brief",
+      "changedAt": "2026-12-30T03:58:09Z",
       "contentHash": "7cff044e51b7292c30e315d124ce4e12cfd1cd8b198598de5d80b2c8248a50d1",
       "titleKo": "이더리움 2027년 1월 7일 업데이트로 자동 타이머 스파이크 일시 중단",
       "summaryKo": "이더리움 재단이 2027년 1월 7일 06:27:35 UTC 전에 블록체인 클라이언트를 업데이트해야 하는 안내를 내렸다. 업데이트 후, EIP-8560은 자동 타이머 스파이크를 일시 중지할 예정이다. 이 업데이트는 노드나 검증자 운영자에게 필수적인 조치이며, 일반 사용자는 추가 조치가 필요하지 않다.",
-      "whyKo": "이 업데이트로 자동 타이머 스파이크가 일시 중단되어 검증자 운영자에게 영향을 줄 수 있음",
-      "changedAt": "2026-12-30T03:58:09Z"
+      "whyKo": "이 업데이트로 자동 타이머 스파이크가 일시 중단되어 검증자 운영자에게 영향을 줄 수 있음"
     },
     {
       "title": "CODE KUNST & BTS’s Jungkook Take 2nd Win For “Love is Blind” On “SHOW K-POP”",
@@ -335,11 +414,11 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-28T08:00:00Z",
+      "changedAt": "2026-12-29T05:08:11Z",
       "contentHash": "ae60f06bde1cfcdf0935afc9c797547bad46832cc098f74b6274ab57710bd55e",
       "titleKo": "2027년 PS5 최신 10개 게임 공개",
       "summaryKo": "2027년 2월 이후 발매 예정인 PS5 게임 10개를 선정, 주목할 점을 소개. 주요 작품에는 'ペルソナ４ リバイバル', 'Wo Long 2: Win' 등이 포함됨.",
-      "whyKo": "2027년 PS5 최신 게임 10개가 공개되며 주요 작품이 포함되어 주목할 만함.",
-      "changedAt": "2026-12-29T05:08:11Z"
+      "whyKo": "2027년 PS5 최신 게임 10개가 공개되며 주요 작품이 포함되어 주목할 만함."
     },
     {
       "title": "年末年始休業のお知らせ",
@@ -1307,86 +1386,6 @@
       "publishedAt": "2026-12-20T15:00:00Z",
       "changedAt": "2026-12-21T02:55:52Z",
       "contentHash": "e08a732c5df2c0077ad429658e4226dec1acdbdf9bec0072f6563aee181e24f3"
-    },
-    {
-      "title": "[第219話]ラーメン赤猫",
-      "category": "comics",
-      "summary": "12월 21일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-12-21",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191258425837751"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-20T15:00:00Z",
-      "changedAt": "2026-12-21T02:55:52Z",
-      "contentHash": "909ed3641a9267f3dbfe54f157fab92d4f96e53f01c3be6b32c68758a240af3c"
-    },
-    {
-      "title": "[第68話]ドラゴンクエスト ダイの大冒険 勇者アバンと獄炎の魔王",
-      "category": "comics",
-      "summary": "12월 21일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-12-21",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191258425837795"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-20T15:00:00Z",
-      "changedAt": "2026-12-21T02:55:52Z",
-      "contentHash": "f3246282a6a735a4f8ff9bdac91da63190bd5dfb838751614401c768a494c5b1"
-    },
-    {
-      "title": "【レンタル開始】野生のラスボスが現れた！ 第2期",
-      "category": "anime",
-      "summary": "12월 20일 d애니메스토어에서 공개한 애니메이션 배급 소식입니다.",
-      "date": "2026-12-20",
-      "sources": [
-        {
-          "label": "d애니메스토어",
-          "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13856"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-19T15:00:00Z",
-      "changedAt": "2026-12-20T02:40:26Z",
-      "contentHash": "3ff0e88f8c397457d8c406b1958eb069f7f3e707fdc4bfee887afc4740f84115"
-    },
-    {
-      "title": "【新着】風都探偵 仮面ライダースカルの肖像",
-      "category": "anime",
-      "summary": "12월 20일 d애니메스토어에서 공개한 애니메이션 배급 소식입니다.",
-      "date": "2026-12-20",
-      "sources": [
-        {
-          "label": "d애니메스토어",
-          "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13855"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-19T15:00:00Z",
-      "changedAt": "2026-12-20T02:40:26Z",
-      "contentHash": "748c9e301fb158dc7dc5d7f213085bbde37f0e32bc60f5c64d4c62957db32872"
-    },
-    {
-      "title": "[イラスト10]ルノリータ",
-      "category": "comics",
-      "summary": "12월 20일 소년 점프+에서 공개한 만화 연재 소식입니다.",
-      "date": "2026-12-20",
-      "sources": [
-        {
-          "label": "소년 점프+",
-          "url": "https://shonenjumpplus.com/episode/9253191258425837626"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-19T15:00:00Z",
-      "changedAt": "2026-12-20T02:40:26Z",
-      "contentHash": "62b4425e36361af285af8489387b6ac6e3d395c104983cc64951bfe29acdc1ca"
     }
   ]
 }
