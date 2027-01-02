@@ -1,6 +1,133 @@
 {
   "records": [
     {
+      "title": "【冬アニメ新着】アニメ「ゾンビのあふれた世界で俺だけが襲われない」【健全版】",
+      "category": "anime",
+      "summary": "1월 2일 d애니메스토어에서 공개한 애니메이션 배급 소식입니다.",
+      "date": "2027-01-02",
+      "sources": [
+        {
+          "label": "d애니메스토어",
+          "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13895"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2027-01-01T16:00:00Z",
+      "contentHash": "4c930966253b809a518587c0f9c70750a43cecd49d1f2e4efad92364576d4202",
+      "changedAt": "2027-01-02T03:55:05Z"
+    },
+    {
+      "title": "【冬アニメ新着】おデブ悪女に転生したら、なぜかラスボス王子様に執着されています",
+      "category": "anime",
+      "summary": "1월 2일 d애니메스토어에서 공개한 애니메이션 배급 소식입니다.",
+      "date": "2027-01-02",
+      "sources": [
+        {
+          "label": "d애니메스토어",
+          "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13893"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2027-01-01T16:00:00Z",
+      "contentHash": "417aa4cc61824d60a96239fa0a76306929a4022876849c4cf1d2e82bf521a599",
+      "changedAt": "2027-01-02T03:55:05Z"
+    },
+    {
+      "title": "[第28歩目]あっ、悪魔ちゃん",
+      "category": "comics",
+      "summary": "1월 2일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2027-01-02",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/14369603304938010716"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "contentHash": "d90909397c1025561ebe2cd84940fa8a4f040dd8ad95f0f58e309328d7c120bc",
+      "changedAt": "2027-01-02T03:55:05Z"
+    },
+    {
+      "title": "[第8話]闇捨て穴",
+      "category": "comics",
+      "summary": "1월 2일 소년 점프+에서 공개한 만화 연재 소식입니다.",
+      "date": "2027-01-02",
+      "sources": [
+        {
+          "label": "소년 점프+",
+          "url": "https://shonenjumpplus.com/episode/14369603304938010661"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2027-01-01T15:00:00Z",
+      "contentHash": "73c9a501d7e025b071188fd9711f525e57fe4b845186b8679df1a010fa149397",
+      "changedAt": "2027-01-02T03:55:05Z"
+    },
+    {
+      "title": "Weekly schedule of President António Costa",
+      "category": "world",
+      "summary": "1월 2일 유럽연합 이사회에서 공개한 국제 정책·외교 소식입니다.",
+      "date": "2027-01-02",
+      "sources": [
+        {
+          "label": "유럽연합 이사회",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2027/01/01/weekly-schedule-of-president-antonio-costa/"
+        }
+      ],
+      "kind": "brief",
+      "contentHash": "0ccb343cdfa10f719a2bae8a44253ee816776c1b967644522049afc3c5cf1fa3",
+      "changedAt": "2027-01-02T03:55:05Z"
+    },
+    {
+      "title": "ILLIT Takes 9th Win For “You’re Under Arrest” On “Music Bank”",
+      "category": "idols",
+      "summary": "1월 1일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2027-01-01",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1902087wpp/illit-takes-9th-win-for-youre-under-arrest-on-music-bank"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2027-01-01T11:33:15Z",
+      "contentHash": "011ab31a7228592e1bd65111bd90c2bb180bea8848eb03126a671928b3e52d05",
+      "changedAt": "2027-01-02T03:55:05Z"
+    },
+    {
+      "title": "Watch: Performances From 2026 MBC Music Festival",
+      "category": "idols",
+      "summary": "1월 1일 Soompi에서 공개한 K-pop·음악 소식입니다.",
+      "date": "2027-01-01",
+      "sources": [
+        {
+          "label": "Soompi",
+          "url": "https://www.soompi.com/article/1901951wpp/watch-performances-from-2026-mbc-music-festival"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2027-01-01T10:50:44Z",
+      "contentHash": "6ccfa079eaf78550a52b9472b08b6ac95931e83ceccbe190cfd1fe34300e5f02",
+      "changedAt": "2027-01-02T03:55:05Z"
+    },
+    {
+      "title": "【冬アニメ新着】あたしンちNEXT",
+      "category": "anime",
+      "summary": "1월 1일 d애니메스토어에서 공개한 애니메이션 배급 소식입니다.",
+      "date": "2027-01-01",
+      "sources": [
+        {
+          "label": "d애니메스토어",
+          "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13892"
+        }
+      ],
+      "kind": "brief",
+      "publishedAt": "2027-01-01T09:00:00Z",
+      "contentHash": "78bf7c8f0c91d2ea981f4d6ab714c096b794ff1b855b93a48cafb5b392de703b",
+      "changedAt": "2027-01-02T03:55:05Z"
+    },
+    {
       "title": "【新着】『恋姫†無双』『真・恋姫†無双』『真・恋姫†無双～乙女大乱～』 計3作品のパッケージ版がdアニメストア他にて独占配信開始！いつでも見放題で楽しめるこの機会にチェックしよう♪",
       "category": "anime",
       "summary": "1월 1일 d애니메스토어에서 공개한 출시·공개 소식입니다.",
@@ -13,24 +140,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-31T15:00:00Z",
-      "contentHash": "350e45a231e34dcfe5338a1b0f9fffb2b8f340b0e4e77eb161583de82a63b3d2",
-      "changedAt": "2027-01-01T04:24:35Z"
-    },
-    {
-      "title": "【新着】『味方が弱すぎて補助魔法に徹していた宮廷魔法師、追放されて最強を目指す』がdアニメストアにて独占配信開始！いつでも見放題で楽しめるこの機会にチェックしよう♪",
-      "category": "anime",
-      "summary": "1월 1일 d애니메스토어에서 공개한 출시·공개 소식입니다.",
-      "date": "2027-01-01",
-      "sources": [
-        {
-          "label": "d애니메스토어",
-          "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13907"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-31T15:00:00Z",
-      "contentHash": "db098b3ddc84fa7baf879271ebb9d32a621e79052cd54e6b87ae7239fdf4569e",
-      "changedAt": "2027-01-01T04:24:35Z"
+      "changedAt": "2027-01-01T04:24:35Z",
+      "contentHash": "350e45a231e34dcfe5338a1b0f9fffb2b8f340b0e4e77eb161583de82a63b3d2"
     },
     {
       "title": "[イラスト2]世界を繋ぎ尽くすインターネット巫女",
@@ -45,8 +156,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-31T15:00:00Z",
-      "contentHash": "ade5451ac08ce5f196d2676896854c86ce2f8ebf757a8b010c2d5ae5712181c8",
-      "changedAt": "2027-01-01T04:24:35Z"
+      "changedAt": "2027-01-01T04:24:35Z",
+      "contentHash": "ade5451ac08ce5f196d2676896854c86ce2f8ebf757a8b010c2d5ae5712181c8"
     },
     {
       "title": "[第10話]うつろうカノジョたち",
@@ -61,8 +172,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-31T15:00:00Z",
-      "contentHash": "e92e5f6fc92704effa81dd3c6e336ae4671c6e22eeb7a7a20e0fdc48212f8900",
-      "changedAt": "2027-01-01T04:24:35Z"
+      "changedAt": "2027-01-01T04:24:35Z",
+      "contentHash": "e92e5f6fc92704effa81dd3c6e336ae4671c6e22eeb7a7a20e0fdc48212f8900"
     },
     {
       "title": "Artists Pose For Photo Wall At 2026 MBC Music Festival",
@@ -93,8 +204,8 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-31T05:57:05Z",
-      "contentHash": "537aa3814c1ed89f7626a13debb02dd653ad51944ad14e961c32f23899d3bae2",
-      "changedAt": "2027-01-01T04:24:35Z"
+      "changedAt": "2027-01-01T04:24:35Z",
+      "contentHash": "537aa3814c1ed89f7626a13debb02dd653ad51944ad14e961c32f23899d3bae2"
     },
     {
       "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
@@ -239,11 +350,11 @@
       ],
       "kind": "brief",
       "publishedAt": "2026-12-29T19:00:00Z",
+      "changedAt": "2026-12-30T03:58:09Z",
       "contentHash": "c8baab7d169f4ea3708c66b6b0b556ff6949086fe0deab6e832df1394e4b5ed4",
       "titleKo": "연방준비제도, 연간 자산 규모 기준 공개",
       "summaryKo": "미국 연방준비제도는 커뮤니티 재정복구법에 따라 연간 자산 규모 기준을 공식 발표했다. 이 기준은 금융기관이 지역 사회에 제공해야 하는 최소 자산 수준을 정의하며, 금융 서비스의 접근성과 평등성을 강화하는 데 기여할 것으로 기대된다.",
-      "whyKo": "금융기관의 지역 사회 지원 수준을 평가하는 기준이 업데이트됨으로써 금융 접근성 향상이 기대된다.",
-      "changedAt": "2026-12-30T03:58:09Z"
+      "whyKo": "금융기관의 지역 사회 지원 수준을 평가하는 기준이 업데이트됨으로써 금융 접근성 향상이 기대된다."
     },
     {
       "title": "[第233話]ジャンケットバンク",
@@ -1275,117 +1386,6 @@
       "kind": "brief",
       "publishedAt": "2026-12-21T11:00:00Z",
       "changedAt": "2026-12-22T04:40:40Z"
-    },
-    {
-      "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
-      "category": "stocks",
-      "summary": "12월 21일 유럽중앙은행에서 공개한 경제·금융 정책 소식입니다.",
-      "date": "2026-12-21",
-      "sources": [
-        {
-          "label": "유럽중앙은행",
-          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-21T11:00:00Z",
-      "changedAt": "2026-12-22T04:40:40Z"
-    },
-    {
-      "title": "2026年発売のPS5®ソフトをジャンル別に総まとめ！──①RPG／アクションRPG編",
-      "category": "games",
-      "summary": "12월 21일 PlayStation 일본 블로그에서 공개한 출시·공개 소식입니다.",
-      "date": "2026-12-21",
-      "sources": [
-        {
-          "label": "PlayStation 일본 블로그",
-          "url": "https://blog.ja.playstation.com/2026/12/21/20261221-ps5-rpg-editorial-feature-s/"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-21T08:00:00Z",
-      "changedAt": "2026-12-22T04:40:40Z",
-      "contentHash": "a54971ea43cac13252f7a88adcfffbcb6fe3ecdecd463df9826b7d49c88a2441"
-    },
-    {
-      "title": "Gallup Korea’s Annual Survey Announces Most Beloved Artists And Songs Of 2026",
-      "category": "idols",
-      "summary": "12월 21일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-12-21",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1899043wpp/gallup-koreas-annual-survey-announces-most-beloved-artists-and-songs-of-2026"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-21T07:56:37Z",
-      "changedAt": "2026-12-22T04:40:40Z",
-      "contentHash": "76cb1b6de55c405328c61c9676115ee5068aa4d48b49768e467e4df6dce04297"
-    },
-    {
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "category": "ai",
-      "summary": "12월 21일 OpenAI에서 공개한 AI 제품·연구 소식입니다.",
-      "date": "2026-12-21",
-      "sources": [
-        {
-          "label": "OpenAI",
-          "url": "https://openai.com/index/gpt-ada-physics"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-21T06:00:00Z",
-      "changedAt": "2026-12-22T04:40:40Z",
-      "contentHash": "aaa4dadc28b8bca1fea49911d36c1a64d72282eb951ec54a2b85419e2c49693a"
-    },
-    {
-      "title": "PS5®関連商品の「年末年始セール」をPlayStation®取扱店で本日12月21日より開催！",
-      "category": "games",
-      "summary": "12월 21일 PlayStation 일본 블로그에서 공개한 게임·서비스 소식입니다.",
-      "date": "2026-12-21",
-      "sources": [
-        {
-          "label": "PlayStation 일본 블로그",
-          "url": "https://blog.ja.playstation.com/2026/12/21/20261221-ps5-retail-sale-s/"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-21T03:00:00Z",
-      "changedAt": "2026-12-22T04:40:40Z",
-      "contentHash": "cc523a697ac12997add9bb7dae6c41b63f9080ea5b245113bd95a278eaa7e835"
-    },
-    {
-      "title": "BTS And Silica Gel Make NME’s “The 50 Best Albums Of 2026” List",
-      "category": "idols",
-      "summary": "12월 21일 Soompi에서 공개한 K-pop·음악 소식입니다.",
-      "date": "2026-12-21",
-      "sources": [
-        {
-          "label": "Soompi",
-          "url": "https://www.soompi.com/article/1898852wpp/bts-and-silica-gel-make-nmes-the-50-best-albums-of-2026-list"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-20T22:17:08Z",
-      "changedAt": "2026-12-21T02:55:52Z",
-      "contentHash": "87796c8caf826d3720d8b99c3dc1a5a80ad2da434c74664b612a7197e6a20955"
-    },
-    {
-      "title": "【新着】ギガビルダー",
-      "category": "anime",
-      "summary": "12월 21일 d애니메스토어에서 공개한 애니메이션 배급 소식입니다.",
-      "date": "2026-12-21",
-      "sources": [
-        {
-          "label": "d애니메스토어",
-          "url": "https://animestore.docomo.ne.jp/animestore/CQ/notice-13857"
-        }
-      ],
-      "kind": "brief",
-      "publishedAt": "2026-12-20T15:00:00Z",
-      "changedAt": "2026-12-21T02:55:52Z",
-      "contentHash": "e08a732c5df2c0077ad429658e4226dec1acdbdf9bec0072f6563aee181e24f3"
     }
   ]
 }
